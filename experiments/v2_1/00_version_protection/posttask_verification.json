@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T19:53:15",
+  "checked_at": "2026-11-28T19:57:51",
   "v1_exact_match_with_pretask": true,
   "v2_exact_match_with_pretask": true,
   "v1": {
@@ -53,20 +53,14 @@
   },
   "v2_1": {
     "git": {
-      "head": "6e0542127e198cab216499f30b8cbe41103e22d3",
+      "head": "355735ed0d01f6002879e403b34f071c74866076",
       "branch": "feat/v2.1-targeted-optimization",
       "remote_v": [
         "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (fetch)",
         "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (push)"
       ],
       "status_porcelain": [
-        " M .gitignore",
-        " M PROJECT_STATUS.md",
-        " M README.md",
-        "?? CHANGELOG.md",
-        "?? V2_1_PAPER_HANDOFF.md",
-        "?? experiments/v2_1/",
-        "?? v2_1/"
+        "?? V2_1_GITHUB_RELEASE_ACCEPTANCE.md"
       ]
     },
     "origin_base_commit": "6e0542127e198cab216499f30b8cbe41103e22d3",
