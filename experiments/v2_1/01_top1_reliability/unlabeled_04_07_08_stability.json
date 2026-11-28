@@ -1,0 +1,128 @@
+{
+  "04": {
+    "rows": 3703,
+    "v2_top1_id": 13153,
+    "v2_top1_formula": "LaTiO2N",
+    "variants": {
+      "V21_C5_gap_deep_leaf3": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.009172706286120071,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.92
+      },
+      "V21_A1_58d_bag7": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.00825520185301368,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      },
+      "V21_M4_C5_plus_A1_bag5": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.00849775808172538,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      },
+      "R1_UCB_Vstd5_a1.00": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.010171892781298642,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      },
+      "R4_C5_7seed_q80": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.010266103113498414,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      }
+    }
+  },
+  "07": {
+    "rows": 2704,
+    "v2_top1_id": 13153,
+    "v2_top1_formula": "LaTiO2N",
+    "variants": {
+      "V21_C5_gap_deep_leaf3": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.009172706286120071,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      },
+      "V21_A1_58d_bag7": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.00825520185301368,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      },
+      "V21_M4_C5_plus_A1_bag5": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.00849775808172538,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      },
+      "R1_UCB_Vstd5_a1.00": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.010171892781298642,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 1.0
+      },
+      "R4_C5_7seed_q80": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.010266103113498414,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 1.0
+      }
+    }
+  },
+  "08": {
+    "rows": 8112,
+    "v2_top1_id": 13153,
+    "v2_top1_formula": "LaTiO2N",
+    "variants": {
+      "V21_C5_gap_deep_leaf3": {
+        "top1_id": 14932,
+        "top1_formula": "LiTiO2F",
+        "top1_score": 0.00414186596907078,
+        "rank_13153": 3,
+        "top25_overlap_with_v2": 0.8
+      },
+      "V21_A1_58d_bag7": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.00825520185301368,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.88
+      },
+      "V21_M4_C5_plus_A1_bag5": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.00849775808172538,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      },
+      "R1_UCB_Vstd5_a1.00": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.010171892781298642,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 0.96
+      },
+      "R4_C5_7seed_q80": {
+        "top1_id": 13153,
+        "top1_formula": "LaTiO2N",
+        "top1_score": 0.010266103113498414,
+        "rank_13153": 1,
+        "top25_overlap_with_v2": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "group_seed": 42,
+    "target_coverage": 0.9,
+    "split_conformal_raw_cov": 0.9005998335945511,
+    "split_conformal_raw_width": 10.922104127450847,
+    "normalized_std_conformal_cov": 0.8999787155821288,
+    "normalized_std_conformal_mean_width": 9.252095896715117
+  },
+  {
+    "group_seed": 1729,
+    "target_coverage": 0.9,
+    "split_conformal_raw_cov": 0.8997907492944354,
+    "split_conformal_raw_width": 11.013070019297839,
+    "normalized_std_conformal_cov": 0.9000563898863081,
+    "normalized_std_conformal_mean_width": 9.363292908375744
+  },
+  {
+    "group_seed": 31415,
+    "target_coverage": 0.9,
+    "split_conformal_raw_cov": 0.9002374456487188,
+    "split_conformal_raw_width": 10.885782787997737,
+    "normalized_std_conformal_cov": 0.8996909613093509,
+    "normalized_std_conformal_mean_width": 9.313412184957844
+  }
+]

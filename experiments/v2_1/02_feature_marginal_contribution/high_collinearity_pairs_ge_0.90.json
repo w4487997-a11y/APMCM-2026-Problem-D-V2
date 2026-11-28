@@ -1,0 +1,206 @@
+[
+  {
+    "feat_1": "X_atomic_number_Z_pop_std",
+    "feat_2": "X_atomic_radius_rahm_pm_pop_std",
+    "spearman_r": 1.0,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_period_mean",
+    "feat_2": "X_period_pop_std",
+    "spearman_r": 1.0,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_period_mean",
+    "feat_2": "anion_count_S",
+    "spearman_r": 1.0,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_period_pop_std",
+    "feat_2": "anion_count_S",
+    "spearman_r": 1.0,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_group_iupac_mean",
+    "feat_2": "X_outer_p_electrons_mean",
+    "spearman_r": 1.0,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "X_atomic_weight_ciaaw_abridged_pop_std",
+    "feat_2": "X_covalent_radius_cordero2008_mid_pm_pop_std",
+    "spearman_r": 1.0,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_group_iupac_pop_std",
+    "feat_2": "X_outer_p_electrons_pop_std",
+    "spearman_r": 0.9999999999999999,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "B_atomic_number_Z",
+    "feat_2": "B_atomic_weight_ciaaw_abridged",
+    "spearman_r": 0.9999054817419432,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "A_atomic_number_Z",
+    "feat_2": "A_atomic_weight_ciaaw_abridged",
+    "spearman_r": 0.9998914757718145,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_atomic_number_Z_mean",
+    "feat_2": "X_atomic_weight_ciaaw_abridged_mean",
+    "spearman_r": 0.9910312089651149,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_covalent_radius_cordero2008_mid_pm_mean",
+    "feat_2": "X_atomic_radius_rahm_pm_mean",
+    "spearman_r": 0.9910312089651149,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_atomic_weight_ciaaw_abridged_pop_std",
+    "feat_2": "X_pauling_en_allred1961_pop_std",
+    "spearman_r": 0.9908673886137246,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_pauling_en_allred1961_pop_std",
+    "feat_2": "X_covalent_radius_cordero2008_mid_pm_pop_std",
+    "spearman_r": 0.9908673886137246,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "AB_val_incl_sum",
+    "feat_2": "cell_total_electrons_incl_d10",
+    "spearman_r": 0.9809898837269205,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "X_atomic_number_Z_pop_std",
+    "feat_2": "X_atomic_weight_ciaaw_abridged_pop_std",
+    "spearman_r": 0.9718253158075502,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_atomic_number_Z_pop_std",
+    "feat_2": "X_covalent_radius_cordero2008_mid_pm_pop_std",
+    "spearman_r": 0.9718253158075502,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_atomic_weight_ciaaw_abridged_pop_std",
+    "feat_2": "X_atomic_radius_rahm_pm_pop_std",
+    "spearman_r": 0.9718253158075502,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_covalent_radius_cordero2008_mid_pm_pop_std",
+    "feat_2": "X_atomic_radius_rahm_pm_pop_std",
+    "spearman_r": 0.9718253158075502,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "A_outer_d_electrons",
+    "feat_2": "A_val_incl_d10",
+    "spearman_r": 0.9707732255155057,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "B_outer_d_electrons",
+    "feat_2": "B_val_incl_d10",
+    "spearman_r": 0.9684351283466961,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "AB_val_incl_sum",
+    "feat_2": "AB_outer_d_sum",
+    "spearman_r": 0.9671097873704964,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "X_pauling_en_allred1961_mean",
+    "feat_2": "X_covalent_radius_cordero2008_mid_pm_mean",
+    "spearman_r": -0.9642857142857142,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "B_atomic_number_Z",
+    "feat_2": "B_period",
+    "spearman_r": 0.9630931479976059,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "B_period",
+    "feat_2": "B_atomic_weight_ciaaw_abridged",
+    "spearman_r": 0.9630931479976059,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "A_atomic_number_Z",
+    "feat_2": "A_period",
+    "spearman_r": 0.9629938620520755,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "A_period",
+    "feat_2": "A_atomic_weight_ciaaw_abridged",
+    "spearman_r": 0.9629938620520755,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_atomic_number_Z_pop_std",
+    "feat_2": "X_pauling_en_allred1961_pop_std",
+    "spearman_r": 0.9629500128629355,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_pauling_en_allred1961_pop_std",
+    "feat_2": "X_atomic_radius_rahm_pm_pop_std",
+    "spearman_r": 0.9629500128629355,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "X_pauling_en_allred1961_mean",
+    "feat_2": "X_atomic_radius_rahm_pm_mean",
+    "spearman_r": -0.9549937104572924,
+    "both_in_A1": false
+  },
+  {
+    "feat_1": "cell_total_electrons_incl_d10",
+    "feat_2": "AB_outer_d_sum",
+    "spearman_r": 0.9494071432647707,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "abs_charge_balance_active",
+    "feat_2": "abs_charge_balance_chem",
+    "spearman_r": 0.9471870177706492,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "AB_val_chem_sum",
+    "feat_2": "charge_balance_chem",
+    "spearman_r": 0.9458127606209489,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "AB_val_active_sum",
+    "feat_2": "charge_balance_active",
+    "spearman_r": 0.944063742821607,
+    "both_in_A1": true
+  },
+  {
+    "feat_1": "X_atomic_number_Z_mean",
+    "feat_2": "anion_count_N",
+    "spearman_r": -0.9157465808598504,
+    "both_in_A1": false
+  }
+]

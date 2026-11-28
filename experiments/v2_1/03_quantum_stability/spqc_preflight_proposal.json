@@ -1,0 +1,419 @@
+{
+  "spqc_submission_executed_in_v2_1": false,
+  "authorization_status": "AWAITING_EXPLICIT_USER_AUTHORIZATION",
+  "kaiwu_sdk_version": "1.0.7",
+  "license_verified_spins": 209,
+  "historical_spqc_followup_quota_reference": {
+    "source": "Kaiwu SPQC authenticated console, task details and SPQC-550 resource card",
+    "task_name": "apmcm_q3_gap16_b6",
+    "task_id": "84480e66fc1a4e279ee0c4127e45d9a6",
+    "task_url": "https://platform.qboson.com/taskDetail?id=84480e66fc1a4e279ee0c4127e45d9a6",
+    "status": "COMPLETED",
+    "device": "SPQC-550",
+    "task_mode": "optimization",
+    "matrix_type": "Ising",
+    "platform_created_at": "2026-11-28T15:54:49+08:00",
+    "platform_finished_at": "2026-11-28T15:55:17+08:00",
+    "sdk_completion_observed_at": "2026-11-28T15:55:25+08:00",
+    "platform_single_evolution_ms": 9.464,
+    "observed_optimization_balance_before": 159,
+    "observed_optimization_balance_after": 155,
+    "observed_sampling_balance_after": 0,
+    "new_tasks_submitted_during_followup": 1,
+    "single_task_debit_verified": null
+  },
+  "historical_spqc_sample_diagnostics": {
+    "v2_baseline_gap4_p08": {
+      "samples": 10,
+      "legal": 0,
+      "hits": 0,
+      "occupancy_energy_hist": {
+        "(0,1)@-14306": 2,
+        "(0,0)@-14298": 1,
+        "(1,0)@-14278": 1,
+        "(0,4)@-13946": 1,
+        "(10,0)@-13738": 1,
+        "(24,0)@-11610": 1,
+        "(0,11)@-10866": 1,
+        "(0,12)@-10170": 1,
+        "(34,0)@-9130": 1
+      }
+    },
+    "v2_followup_gap16_p08": {
+      "samples": 10,
+      "legal": 7,
+      "hits": 1,
+      "occupancy_energy_hist": {
+        "(1,1)@-17796": 1,
+        "(0,0)@-17780": 1,
+        "(1,1)@-17780": 6,
+        "(0,1)@-17780": 2
+      }
+    },
+    "v2_followup_gap16_p12": {
+      "samples": 10,
+      "legal": 4,
+      "hits": 1,
+      "occupancy_energy_hist": {
+        "(1,1)@-17796": 1,
+        "(0,0)@-17780": 1,
+        "(1,1)@-17780": 6,
+        "(0,1)@-17780": 2
+      }
+    }
+  },
+  "candidate_preflight_and_barriers": [
+    {
+      "name": "v2_gap16_a1_b6_g-3_u-1_b0_x2",
+      "penalty": "a1_b6_g-3_u-1_b0_x2",
+      "sha256": "5835ea660d4eaa6c0a109d92d3d62a5fba36a567281ae5a4e346b60155573099",
+      "min_coeff": -110,
+      "max_coeff": 14,
+      "max_abs_coeff": 110,
+      "kaiwu_multiplier_bit8": 0.5,
+      "kaiwu_precision_bit8": 7,
+      "sdk_precheck_int64": true,
+      "sdk_precheck_int8": true,
+      "pool08_min_e": -17796,
+      "pool08_opt_ties": 1,
+      "pool08_same_unique_opt": true,
+      "pool12_min_e": -17796,
+      "pool12_opt_ties": 1,
+      "pool12_same_unique_opt": true,
+      "gap_lb": 16,
+      "max_abs_hu": 110,
+      "max_abs_hb": 14,
+      "opt_flip_0_1": 16,
+      "opt_flip_1_0": 48,
+      "opt_flip_2_1_min": 16,
+      "opt_flip_1_2_min": 64,
+      "pool08_lowest_energy_tiers": [
+        [
+          0,
+          1
+        ],
+        [
+          16,
+          8111
+        ]
+      ],
+      "flip_spectrum": {
+        "opt_to_empty_u_0_1": 16,
+        "opt_to_empty_b_1_0": 48,
+        "opt_to_add_u_2_1_min": 16,
+        "opt_to_add_u_2_1_max": 16,
+        "opt_to_add_b_1_2_min": 64,
+        "opt_to_add_b_1_2_max": 64
+      }
+    },
+    {
+      "name": "v21_gap32_a1_b9_g-4_u-1_b1_x4",
+      "penalty": "a1_b9_g-4_u-1_b1_x4",
+      "sha256": "9a0038f7f42948e3372ba76d9d9e0961b70524fac84d708c03ece9d69bdab166",
+      "min_coeff": -36,
+      "max_coeff": 40,
+      "max_abs_coeff": 40,
+      "kaiwu_multiplier_bit8": 0.25,
+      "kaiwu_precision_bit8": 5,
+      "sdk_precheck_int64": true,
+      "sdk_precheck_int8": true,
+      "pool08_min_e": -5016,
+      "pool08_opt_ties": 1,
+      "pool08_same_unique_opt": true,
+      "pool12_min_e": -5016,
+      "pool12_opt_ties": 1,
+      "pool12_same_unique_opt": true,
+      "gap_lb": 32,
+      "max_abs_hu": 20,
+      "max_abs_hb": 40,
+      "opt_flip_0_1": 32,
+      "opt_flip_1_0": 128,
+      "opt_flip_2_1_min": 32,
+      "opt_flip_1_2_min": 192,
+      "pool08_lowest_energy_tiers": [
+        [
+          0,
+          1
+        ],
+        [
+          32,
+          8111
+        ]
+      ],
+      "flip_spectrum": {
+        "opt_to_empty_u_0_1": 32,
+        "opt_to_empty_b_1_0": 128,
+        "opt_to_add_u_2_1_min": 32,
+        "opt_to_add_u_2_1_max": 32,
+        "opt_to_add_b_1_2_min": 192,
+        "opt_to_add_b_1_2_max": 192
+      }
+    },
+    {
+      "name": "v21_sparse_top50_L2_a3_b28_g-11_u1_b5_x4",
+      "penalty": "a3_b28_g-11_u1_b5_x4",
+      "sha256": "aa21015fd4f04799bb599d0a1aa652a9b0eac5aa134db1645e5bd0e215a6793d",
+      "min_coeff": -112,
+      "max_coeff": 44,
+      "max_abs_coeff": 112,
+      "kaiwu_multiplier_bit8": 0.25,
+      "kaiwu_precision_bit8": 6,
+      "sdk_precheck_int64": true,
+      "sdk_precheck_int8": false,
+      "pool08_min_e": -27304,
+      "pool08_opt_ties": 1,
+      "pool08_same_unique_opt": true,
+      "pool12_min_e": -27304,
+      "pool12_opt_ties": 1,
+      "pool12_same_unique_opt": true,
+      "gap_lb": 32,
+      "max_abs_hu": 68,
+      "max_abs_hb": 92,
+      "opt_flip_0_1": 32,
+      "opt_flip_1_0": 368,
+      "opt_flip_2_1_min": 96,
+      "opt_flip_1_2_min": 560,
+      "pool08_lowest_energy_tiers": [
+        [
+          0,
+          1
+        ],
+        [
+          32,
+          49
+        ],
+        [
+          64,
+          8062
+        ]
+      ],
+      "flip_spectrum": {
+        "opt_to_empty_u_0_1": 32,
+        "opt_to_empty_b_1_0": 368,
+        "opt_to_add_u_2_1_min": 96,
+        "opt_to_add_u_2_1_max": 128,
+        "opt_to_add_b_1_2_min": 560,
+        "opt_to_add_b_1_2_max": 592
+      }
+    },
+    {
+      "name": "v21_sparse_top50_L3_a4_b32_g-13_u-1_b6_x1",
+      "penalty": "a4_b32_g-13_u-1_b6_x1",
+      "sha256": "d03b9298ccf688918fb10cb534923634391eebb2f40600202dcde947ba6e1124",
+      "min_coeff": -121,
+      "max_coeff": 13,
+      "max_abs_coeff": 121,
+      "kaiwu_multiplier_bit8": 1.0,
+      "kaiwu_precision_bit8": 8,
+      "sdk_precheck_int64": true,
+      "sdk_precheck_int8": true,
+      "pool08_min_e": -25764,
+      "pool08_opt_ties": 1,
+      "pool08_same_unique_opt": true,
+      "pool12_min_e": -25764,
+      "pool12_opt_ties": 1,
+      "pool12_same_unique_opt": true,
+      "gap_lb": 20,
+      "max_abs_hu": 121,
+      "max_abs_hb": 72,
+      "opt_flip_0_1": 20,
+      "opt_flip_1_0": 104,
+      "opt_flip_2_1_min": 20,
+      "opt_flip_1_2_min": 160,
+      "pool08_lowest_energy_tiers": [
+        [
+          0,
+          1
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          24,
+          8062
+        ]
+      ],
+      "flip_spectrum": {
+        "opt_to_empty_u_0_1": 20,
+        "opt_to_empty_b_1_0": 104,
+        "opt_to_add_u_2_1_min": 20,
+        "opt_to_add_u_2_1_max": 36,
+        "opt_to_add_b_1_2_min": 160,
+        "opt_to_add_b_1_2_max": 176
+      }
+    },
+    {
+      "name": "v21_sparse_top50_L4_a4_b33_g-14_u1_b5_x1",
+      "penalty": "a4_b33_g-14_u1_b5_x1",
+      "sha256": "d43b90783b750c44605a659835e44b2970ab9543d681f8f1f0bdb44e0549087d",
+      "min_coeff": -125,
+      "max_coeff": 14,
+      "max_abs_coeff": 125,
+      "kaiwu_multiplier_bit8": 1.0,
+      "kaiwu_precision_bit8": 8,
+      "sdk_precheck_int64": true,
+      "sdk_precheck_int8": true,
+      "pool08_min_e": -29606,
+      "pool08_opt_ties": 1,
+      "pool08_same_unique_opt": true,
+      "pool12_min_e": -29606,
+      "pool12_opt_ties": 1,
+      "pool12_same_unique_opt": true,
+      "gap_lb": 12,
+      "max_abs_hu": 125,
+      "max_abs_hb": 123,
+      "opt_flip_0_1": 12,
+      "opt_flip_1_0": 112,
+      "opt_flip_2_1_min": 28,
+      "opt_flip_1_2_min": 160,
+      "pool08_lowest_energy_tiers": [
+        [
+          0,
+          1
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          24,
+          17
+        ],
+        [
+          32,
+          8062
+        ]
+      ],
+      "flip_spectrum": {
+        "opt_to_empty_u_0_1": 12,
+        "opt_to_empty_b_1_0": 112,
+        "opt_to_add_u_2_1_min": 28,
+        "opt_to_add_u_2_1_max": 52,
+        "opt_to_add_b_1_2_min": 160,
+        "opt_to_add_b_1_2_max": 184
+      }
+    },
+    {
+      "name": "v21_oracle_free_vcap0.02_L2_a1_b9_g-5_u-1_b-1_x10",
+      "penalty": "a1_b9_g-5_u-1_b-1_x10",
+      "sha256": "ac04c3fb4ad59edd4da8624fc91d0078045af216877156d70b111666bc006639",
+      "min_coeff": -90,
+      "max_coeff": 120,
+      "max_abs_coeff": 120,
+      "kaiwu_multiplier_bit8": 0.1,
+      "kaiwu_precision_bit8": 5,
+      "sdk_precheck_int64": true,
+      "sdk_precheck_int8": true,
+      "pool08_min_e": -18680,
+      "pool08_opt_ties": 1,
+      "pool08_same_unique_opt": true,
+      "pool12_min_e": -18680,
+      "pool12_opt_ties": 1,
+      "pool12_same_unique_opt": true,
+      "gap_lb": 80,
+      "max_abs_hu": 70,
+      "max_abs_hb": 120,
+      "opt_flip_0_1": 80,
+      "opt_flip_1_0": 400,
+      "opt_flip_2_1_min": 80,
+      "opt_flip_1_2_min": 480,
+      "pool08_lowest_energy_tiers": [
+        [
+          0,
+          1
+        ],
+        [
+          80,
+          4
+        ],
+        [
+          160,
+          8107
+        ]
+      ],
+      "flip_spectrum": {
+        "opt_to_empty_u_0_1": 80,
+        "opt_to_empty_b_1_0": 400,
+        "opt_to_add_u_2_1_min": 80,
+        "opt_to_add_u_2_1_max": 160,
+        "opt_to_add_b_1_2_min": 480,
+        "opt_to_add_b_1_2_max": 480
+      }
+    },
+    {
+      "name": "v21_oracle_free_vcap0.05_L2_a3_b28_g-11_u0_b7_x4",
+      "penalty": "a3_b28_g-11_u0_b7_x4",
+      "sha256": "7c8acb59e5578539e8168cdddf78f529786dc77f401a0a579f803ad6d255e866",
+      "min_coeff": -112,
+      "max_coeff": 44,
+      "max_abs_coeff": 112,
+      "kaiwu_multiplier_bit8": 0.25,
+      "kaiwu_precision_bit8": 6,
+      "sdk_precheck_int64": true,
+      "sdk_precheck_int8": false,
+      "pool08_min_e": -27144,
+      "pool08_opt_ties": 5,
+      "pool08_same_unique_opt": false,
+      "pool12_min_e": -27144,
+      "pool12_opt_ties": 4,
+      "pool12_same_unique_opt": false,
+      "gap_lb": 32,
+      "max_abs_hu": 64,
+      "max_abs_hb": 100,
+      "opt_flip_0_1": 48,
+      "opt_flip_1_0": 336,
+      "opt_flip_2_1_min": 48,
+      "opt_flip_1_2_min": 624,
+      "pool08_lowest_energy_tiers": [
+        [
+          0,
+          5
+        ],
+        [
+          32,
+          7
+        ],
+        [
+          64,
+          8100
+        ]
+      ],
+      "flip_spectrum": {
+        "opt_to_empty_u_0_1": 48,
+        "opt_to_empty_b_1_0": 336,
+        "opt_to_add_u_2_1_min": 48,
+        "opt_to_add_u_2_1_max": 112,
+        "opt_to_add_b_1_2_min": 624,
+        "opt_to_add_b_1_2_max": 624
+      }
+    }
+  ],
+  "recommended_hardware_submission_package": {
+    "primary_candidate": {
+      "name": "v21_sparse_top50_L3_a4_b32_g-13_u-1_b6_x1",
+      "task_name_proposed": "apmcm_v21_q3_L3_08",
+      "pool": "08 (also shared 209-spin axis for 12 blind subset)",
+      "why_selected": "Highest strictly valid 4-tier Top-50 fidelity (4/5 nonzero SA optimal-hit batches, top-10 overlap=100%, gap_lb=20 > V2's 16), cleanly separates cost=0 optimum (-25764) and Top-50 tiers (+8, +16) from bulk suboptimal/illegal states (+20..+24) while keeping SA legality=36.8%+/-4.0% and 10/12,800 optimal hits.",
+      "caveat": "Sparse Top-50 multi-level cost relies on V_hat quantiles (oracle-informed) inside int8 dynamic range."
+    },
+    "ablation_backup_candidate_1": {
+      "name": "v21_sparse_top50_L2_a3_b28_g-11_u1_b5_x4",
+      "task_name_proposed": "apmcm_v21_q3_L2_08",
+      "why_selected": "Tests pure illegal-gap enlargement (gap_lb=32 vs V2 16) with unique optimum (-27304) separated from Top-2..50 (+32) and rest (+64), 5/5 SA batches hitting optimum (10/12,800), top-10 SA legality=45.6%+/-10.9%."
+    },
+    "ablation_backup_candidate_2_oracle_free": {
+      "name": "v21_oracle_free_vcap0.02_L2_a1_b9_g-5_u-1_b-1_x10",
+      "task_name_proposed": "apmcm_v21_q3_free02",
+      "why_selected": "Tests strictly oracle-free fixed-threshold encoding (V_cap=0.02 eV/atom) with maximum gap_lb=80 and highest SA optimal hits (32/12,800 across 5/5 batches), paired with low broad-sample legality (1.6%)."
+    }
+  }
+}

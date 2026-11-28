@@ -1,0 +1,132 @@
+{
+  "checked_at": "2026-11-28T19:53:15",
+  "v1_exact_match_with_pretask": true,
+  "v2_exact_match_with_pretask": true,
+  "v1": {
+    "git": {
+      "head": "6c1590955c4fdfa9875640a119996888cb31a4e2",
+      "branch": "main",
+      "remote_v": [
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D.git (fetch)",
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D.git (push)"
+      ],
+      "status_porcelain": [
+        " D APMCM_D_final_execution.md",
+        " M EXPERIMENT_LOG.md",
+        " M PROJECT_STATUS.md",
+        " M README.md",
+        "?? experiments/q2/",
+        "?? experiments/q3/",
+        "?? q2/",
+        "?? q3/"
+      ]
+    },
+    "hashes": {
+      "DATA_CONTRACT.md": "413502dd9e4f33135cf156be9ca5dac96b561b7c79dbb83f945eafa7a3e8c6ac",
+      "audit/v12_acceptance.json": "d4729ee4f42dfe457aefa5cb3de01974968d521151e08f88c1ba21806d8b5148",
+      "handoff/v1_2/manifest.json": "48c52c11cd738f355ab4fcf86b9d7119e99f51b8ebeef66bfbe5d363a278f36f",
+      "handoff/v1_2/output_hashes.json": null,
+      "handoff/v1_2/ACCEPTANCE.md": "eb7804da9bf9b293c60e0adcbb369762567433790300a46743802d378bd1bad6"
+    }
+  },
+  "v2": {
+    "git": {
+      "head": "6e0542127e198cab216499f30b8cbe41103e22d3",
+      "branch": "main",
+      "remote_v": [
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (fetch)",
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (push)"
+      ],
+      "status_porcelain": []
+    },
+    "hashes": {
+      "DATA_CONTRACT.md": "57bd630227b0f9903c2ac019d9e7474a0d96b5ae70519d368108b370e7c0d11b",
+      "audit/v2_acceptance.json": "3fcd36cb7eec07f9eecde7cbf0831726d497862e5b25de72682c83383becf8ab",
+      "handoff/v2/manifest.json": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
+      "handoff/v2/output_hashes.json": "76afee6037031c70fb0e97287fde8777aa456ca32ea6e5bc4723c8735b561abc",
+      "handoff/v2/ACCEPTANCE.md": "c410aed7d079297633dce68797773892f24090194a99188f2c92524462816183",
+      "handoff/v2/models/q1_v2_final.joblib": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+      "handoff/v2/models/q1_v2_backup_b2.joblib": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+      "handoff/v2/models/q23_v2_final.joblib": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+      "handoff/q1_v2/q1_v2_acceptance.json": "2ce4c0c94373278c12add7ed998ba2ae2cf8143f862340c8a7dca55f2411c6a1"
+    }
+  },
+  "v2_1": {
+    "git": {
+      "head": "6e0542127e198cab216499f30b8cbe41103e22d3",
+      "branch": "feat/v2.1-targeted-optimization",
+      "remote_v": [
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (fetch)",
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (push)"
+      ],
+      "status_porcelain": [
+        " M .gitignore",
+        " M PROJECT_STATUS.md",
+        " M README.md",
+        "?? CHANGELOG.md",
+        "?? V2_1_PAPER_HANDOFF.md",
+        "?? experiments/v2_1/",
+        "?? v2_1/"
+      ]
+    },
+    "origin_base_commit": "6e0542127e198cab216499f30b8cbe41103e22d3",
+    "artifact_count": 55,
+    "artifact_hashes": {
+      "experiments/v2_1/00_version_protection/VERSION_ISOLATION_VERIFICATION.md": "39f56ce4228c5b72b96d425974f172d9bf71d0bccdf4e722043707b17650ebec",
+      "experiments/v2_1/00_version_protection/pretask_verification.json": "f507fcd1e089bfbd4e794829995843312090a8896a6ed02c3f466096a4d35b3b",
+      "experiments/v2_1/01_top1_reliability/TOP1_RELIABILITY_REPORT.md": "1f8afd327b0f3c7f92694bd7861ced4d24758ed694242ecb3e340c2dda4232cf",
+      "experiments/v2_1/01_top1_reliability/conformal_calibration_02.json": "58107ae058f8ee41246b483eca942dae4a6816c9df85a4c9b3a973f9a59e09ae",
+      "experiments/v2_1/01_top1_reliability/diag_top100_false_positives_02.csv": "f4404e76812e6d45dd8857fd08059f8dc4dbdd6bbfa1760e44b5f4646fe78e76",
+      "experiments/v2_1/01_top1_reliability/diag_widegap_bands_02.csv": "7f0fd6c9c6a01ecf932c0fc7160e34daab4424f49c62c5c0f071ac4a9afea6c3",
+      "experiments/v2_1/01_top1_reliability/oof_member_cache_02.npz": "110bc94f1b024f44a56ee4b45e3a71607deb9fc1b5d1cfa6c0104aeb9abeb619",
+      "experiments/v2_1/01_top1_reliability/oof_member_cache_meta.json": "5d23c8a0a89539bd42d3793c0d3cd719262f60e5ce4006d198c8df7b9924c15f",
+      "experiments/v2_1/01_top1_reliability/posthoc_03_historical_summary.csv": "4fd4e5c565bfc76d1c7dca2d904871aa07a109f0aac660b37ff81f5dfc3d579f",
+      "experiments/v2_1/01_top1_reliability/risk_signal_diagnostics_02.csv": "2660a345d5141afdea28c315966c1f688802c2b20c025545b5e92dcf9fc1c062",
+      "experiments/v2_1/01_top1_reliability/track1_candidates_02_summary.csv": "c03b3db4d0f7a576d31edce91ad1c3bbacb1fd2e6b3d2b4c3eb3c47b2ff7035e",
+      "experiments/v2_1/01_top1_reliability/track1_extra_model_oof_02.npz": "c4f197751e93b1c548603983db8c5e5307ee31a5a2f6577683b65d45d53eb115",
+      "experiments/v2_1/01_top1_reliability/track1_extra_model_variants_02.csv": "7947f17a62f27e5261f5420784a87d8e7c91fd3a0dd69b4f2d82dbe1dc5c8460",
+      "experiments/v2_1/01_top1_reliability/unlabeled_04_07_08_stability.json": "561907bc9194f3d9532e0cf8932b71ac0667fe9d0ec5edfea2b167f4ecdee3e8",
+      "experiments/v2_1/02_feature_marginal_contribution/FEATURE_MARGINAL_CONTRIBUTION.md": "1142a02d825d6595ea617bbae1e5995f2bcd5101e2bb2a0bffee1fd04132d4ab",
+      "experiments/v2_1/02_feature_marginal_contribution/controlled_3split_metrics.csv": "05cae1d1023bd24abaa4c6a36994757a5c5ac857abb7cc3798a372252e8115c9",
+      "experiments/v2_1/02_feature_marginal_contribution/controlled_bootstrap_summary.json": "d886dd2e133ed1f19e6131b60760c8bf9c07a39a9c60df847d6a5fde8db7e976",
+      "experiments/v2_1/02_feature_marginal_contribution/controlled_mean_summary.csv": "4b8086ae6b4c678372a1f0e1f1cc0b7a8fd68b037acebc5cf82a3840be07dc33",
+      "experiments/v2_1/02_feature_marginal_contribution/controlled_submodel_metrics.csv": "073bafd2d3140bec92cc7eb2d7956cc13fa7e410097303acf3cbb4c06d4ac844",
+      "experiments/v2_1/02_feature_marginal_contribution/extra_16_redundancy_audit.csv": "b9146378ce23805af3cbd8233e1665efc8ba479f00a96e4cd5f6b400c60e1b84",
+      "experiments/v2_1/02_feature_marginal_contribution/high_collinearity_pairs_ge_0.90.json": "81651d0106885e50a2e6d100b72980055756ac1533f158e36153139c3990dd65",
+      "experiments/v2_1/02_feature_marginal_contribution/track2_bootstrap_table.csv": "febee37fc7aee450f36aa370997c531d69c426f89e24b70acaed84a37ab3fcf4",
+      "experiments/v2_1/02_feature_marginal_contribution/track2_submodel_table.csv": "ef5be94f1d04546e107daa85eee5a1f159d5e7ac4fe8550270fda54df38abc88",
+      "experiments/v2_1/03_quantum_stability/08_12_matrix_verification.csv": "e900c7b1c65a88924a12ed7e5823ee5b4a226ebe6742a2deb5f65b3a09c3a081",
+      "experiments/v2_1/03_quantum_stability/QUANTUM_STABILITY_REPORT.md": "43855a00e45f468dc844c7ec3d3483f531ffa977c8ca621fc78d1d4af8f1d864",
+      "experiments/v2_1/03_quantum_stability/candidates/candidates_manifest.json": "11911fb59702780f94f4060606ba47d3dfa856e819e84923dfa55e425b6d9351",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_gap16_a1_b9_g-4_u-1_b1_x2.csv": "b8df95a9f41831ddc3e2084165985f465db98c940943e94559705abe2c220934",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_gap24_a1_b9_g-4_u-1_b1_x3.csv": "6a36f545434b7e438b477d41401e96f13ead92f342c847bfd42c9afe078341c9",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_gap32_a1_b9_g-4_u-1_b0_x4.csv": "691da8be360457a6eb0c234473f534d66684c7bf7711c35f800cdfd2f94eb8ff",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_gap32_a1_b9_g-4_u-1_b1_x4.csv": "9a0038f7f42948e3372ba76d9d9e0961b70524fac84d708c03ece9d69bdab166",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_oracle_free_vcap0.015_L1_a2_b18_g-7_u0_b4_x6.csv": "f8cc4c70528fb80d1dde5e5f12e4f7a6c25488d3b7ebc8a2190f80cca6b104fd",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_oracle_free_vcap0.015_L2_a2_b18_g-8_u-2_b2_x6.csv": "f8cc4c70528fb80d1dde5e5f12e4f7a6c25488d3b7ebc8a2190f80cca6b104fd",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_oracle_free_vcap0.01_L1_a1_b9_g-4_u-1_b1_x12.csv": "4e33a481e9a9312b142ab5b0aacade7543bb5765ba8ddcd6da0fc5daafd108e4",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_oracle_free_vcap0.01_L2_a1_b9_g-5_u-3_b-1_x12.csv": "4e33a481e9a9312b142ab5b0aacade7543bb5765ba8ddcd6da0fc5daafd108e4",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_oracle_free_vcap0.02_L2_a1_b9_g-5_u-1_b-1_x10.csv": "ac04c3fb4ad59edd4da8624fc91d0078045af216877156d70b111666bc006639",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_oracle_free_vcap0.05_L1_a3_b28_g-10_u0_b8_x4.csv": "f91442c7df74d35a952616088be02e738dd45ec04076119b36c55def13c2cbcb",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_oracle_free_vcap0.05_L2_a3_b28_g-11_u0_b7_x4.csv": "7c8acb59e5578539e8168cdddf78f529786dc77f401a0a579f803ad6d255e866",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_sparse_top50_L2_a3_b28_g-11_u1_b5_x4.csv": "aa21015fd4f04799bb599d0a1aa652a9b0eac5aa134db1645e5bd0e215a6793d",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_sparse_top50_L3_a4_b32_g-13_u-1_b6_x1.csv": "d03b9298ccf688918fb10cb534923634391eebb2f40600202dcde947ba6e1124",
+      "experiments/v2_1/03_quantum_stability/candidates/v21_sparse_top50_L4_a4_b33_g-14_u1_b5_x1.csv": "d43b90783b750c44605a659835e44b2970ab9543d681f8f1f0bdb44e0549087d",
+      "experiments/v2_1/03_quantum_stability/candidates/v2_gap16_a1_b6_g-3_u-1_b0_x2.csv": "5835ea660d4eaa6c0a109d92d3d62a5fba36a567281ae5a4e346b60155573099",
+      "experiments/v2_1/03_quantum_stability/existing_gap16_deep_audit.json": "89992b97d4363fa1e465dd983181fd91585af11bee8c8d865678cf8799088a24",
+      "experiments/v2_1/03_quantum_stability/kaiwu_sa_multibatch_batches.csv": "4c1499c6cfc20d36b13278ee42d9bde3b3cfbd8e1da414a0c24010fca952cff5",
+      "experiments/v2_1/03_quantum_stability/kaiwu_sa_multibatch_summary.csv": "482188afce63020368d02b8af7b7f0682837041886bbad8a1f9d269867547369",
+      "experiments/v2_1/03_quantum_stability/kaiwu_scale_sensitivity.csv": "d76a2c1cce2ea924c91b361ee4acb4f90f6b1c6ab4f78dfcc8729486c8a4c3b2",
+      "experiments/v2_1/03_quantum_stability/penalty_search_gap_ge_16.csv": "40f0910cc0cc3d06d6d5bc075b6acd3fb68dfdf10d23467a0562514e6010b90d",
+      "experiments/v2_1/03_quantum_stability/rank_fidelity_and_oracle_free_audit.json": "0ce4890b71b3bf32a0250199b0f354610ce6d71598c1e6c536ef69bae1f4925e",
+      "experiments/v2_1/03_quantum_stability/rank_fidelity_comparison.csv": "e6639a852da992bd18409450635d3a7cbbcc1de3b2bf86e42f4206c730a24d6c",
+      "experiments/v2_1/03_quantum_stability/sa_failure_occupancy_diag.json": "86fd378d764b371373256bf50bad50e7d7093d66c201e8d02535fcb6e89124f7",
+      "experiments/v2_1/03_quantum_stability/spqc_preflight_proposal.json": "17d0bb4fb4f70cd3130e3cc0b0daaf3abd70b6131bb7dd204ddb347b8d10fc6b",
+      "experiments/v2_1/04_integrated_evaluation/PAPER_SUPPLEMENT_FOR_WRITERS.md": "cf07d0b16b3e9a4edd8a7c698cd8a4cde074dddf53d6db350c44532d4143c43f",
+      "experiments/v2_1/FAILED_EXPERIMENTS.md": "bc8f7a3516cd1ce852812f956dad4acd243a8003a0cf6e2bbb3d7868d9de3d50",
+      "experiments/v2_1/V2_1_REPRODUCIBILITY.md": "3734efe840e4f1926d0ba770c206cb771ab476b71b41724753d475b9b900ed02",
+      "experiments/v2_1/V2_1_RESEARCH_SUMMARY.md": "040ad0bd94cb22e3604a1aa3c4f0200ac77427333d2403ea3068cc8efe1d4fcd",
+      "experiments/v2_1/V2_VS_V2_1_COMPARISON.csv": "f9b5abad5803cf4c14bf9fdfa393f658fafb529af06825412b014e5ba0176898"
+    }
+  }
+}

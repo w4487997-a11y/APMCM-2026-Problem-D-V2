@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-11-28T18:44:22",
+  "v1": {
+    "git": {
+      "head": "6c1590955c4fdfa9875640a119996888cb31a4e2",
+      "branch": "main",
+      "remote_v": [
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D.git (fetch)",
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D.git (push)"
+      ],
+      "status_porcelain": [
+        " D APMCM_D_final_execution.md",
+        " M EXPERIMENT_LOG.md",
+        " M PROJECT_STATUS.md",
+        " M README.md",
+        "?? experiments/q2/",
+        "?? experiments/q3/",
+        "?? q2/",
+        "?? q3/"
+      ]
+    },
+    "hashes": {
+      "DATA_CONTRACT.md": "413502dd9e4f33135cf156be9ca5dac96b561b7c79dbb83f945eafa7a3e8c6ac",
+      "audit/v12_acceptance.json": "d4729ee4f42dfe457aefa5cb3de01974968d521151e08f88c1ba21806d8b5148",
+      "handoff/v1_2/manifest.json": "48c52c11cd738f355ab4fcf86b9d7119e99f51b8ebeef66bfbe5d363a278f36f",
+      "handoff/v1_2/output_hashes.json": null,
+      "handoff/v1_2/ACCEPTANCE.md": "eb7804da9bf9b293c60e0adcbb369762567433790300a46743802d378bd1bad6"
+    }
+  },
+  "v2": {
+    "git": {
+      "head": "6e0542127e198cab216499f30b8cbe41103e22d3",
+      "branch": "main",
+      "remote_v": [
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (fetch)",
+        "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (push)"
+      ],
+      "status_porcelain": []
+    },
+    "hashes": {
+      "DATA_CONTRACT.md": "57bd630227b0f9903c2ac019d9e7474a0d96b5ae70519d368108b370e7c0d11b",
+      "audit/v2_acceptance.json": "3fcd36cb7eec07f9eecde7cbf0831726d497862e5b25de72682c83383becf8ab",
+      "handoff/v2/manifest.json": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
+      "handoff/v2/output_hashes.json": "76afee6037031c70fb0e97287fde8777aa456ca32ea6e5bc4723c8735b561abc",
+      "handoff/v2/ACCEPTANCE.md": "c410aed7d079297633dce68797773892f24090194a99188f2c92524462816183",
+      "handoff/v2/models/q1_v2_final.joblib": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+      "handoff/v2/models/q1_v2_backup_b2.joblib": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+      "handoff/v2/models/q23_v2_final.joblib": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+      "handoff/q1_v2/q1_v2_acceptance.json": "2ce4c0c94373278c12add7ed998ba2ae2cf8143f862340c8a7dca55f2411c6a1"
+    }
+  }
+}

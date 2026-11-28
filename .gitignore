@@ -55,3 +55,6 @@ credentials.json
 secrets.json
 kaiwu_credentials.*
 kaiwu_secrets.*
+
+# Large regenerable intermediate OOF cache (>50 MB GitHub threshold; rebuild via v2_1/track1_track2_cache.py --rebuild)
+experiments/v2_1/01_top1_reliability/oof_member_cache_02.npz
