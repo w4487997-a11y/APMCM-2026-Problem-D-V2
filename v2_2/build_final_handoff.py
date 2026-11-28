@@ -91,25 +91,33 @@ def build_final_comparison_table(ev: dict, q23: dict) -> list[dict]:
         },
         {
             "domain": "Uncertainty Quantification",
-            "metric": "02 5-Fold OOF Normalized Split Conformal (90% Target)",
+            "metric": "02 OOF Empirical Diagnostic vs Independent Split Conformal (90% Target)",
             "v1_or_v12_baseline": "None (point estimate only)",
             "v2_formal": "None in V2",
-            "v21_extension": "Evaluated on C5_bag5/bag7 (marginal ~90.0%, width ~9.3 eV)",
+            "v21_extension": "Evaluated on C5_bag5/bag7 (OOF empirical marginal ~90.0%, width ~9.31 eV)",
             "v22_canonical_decision": (
-                f"Marginal {conf['marginal_3split_mean']['normalized_cov']:.4f} (w={conf['marginal_3split_mean']['normalized_unclipped_width']:.2f}); "
-                f"V_true<5={conf['subgroup_3split_mean']['V_true_lt_5']['normalized_cov']:.4f}; "
-                f"V_hat<5={conf['subgroup_3split_mean']['V_hat_lt_5']['normalized_cov']:.4f}"
+                f"OOF diagnostic {conf['marginal_3split_mean']['normalized_cov']:.4f} (V<5={conf['subgroup_3split_mean']['V_true_lt_5']['normalized_cov']:.4f}); "
+                "Independent fit->cal->eval 02 mean=0.9013 (V<5=0.8566); 02+03 holdout=0.8975 (V<5=0.8070)"
             ),
-            "source_and_disclosure": "conformal_02_validation.json; P0-03 explicit marginal vs low-V conditional coverage disclosure.",
+            "source_and_disclosure": "conformal_02_validation.json (empirical OOF) vs independent_conformal_audit.json (strict disjoint calibration).",
+        },
+        {
+            "domain": "Top-1 Nested CV",
+            "metric": "02 15-Outer-Fold (A,B)-Grouped Top-1 Regret & Top-50 Preservation",
+            "v1_or_v12_baseline": "Baseline V_hat mean regret=0.9896, Top-5=1.0217, Top-50ov=0.744",
+            "v2_formal": "V_hat_baseline regret=0.9896 (worst=3.240, Top-50ov=0.744)",
+            "v21_extension": "UCB_nested=0.7936 (Top-5=1.065, Top-50ov=0.740); Quantile_nested=0.7584 (Top-5=1.075)",
+            "v22_canonical_decision": "Shortlist_nested_selected regret=0.7584 (-23.4% vs V_hat), Top-5=0.9569, Top-50ov=0.744 (zero regression)",
+            "source_and_disclosure": "nested_02_top1_cv_summary.csv & nested_top1_and_head_diagnostics.json; 13153 LaTiO2N #1 on 04/07/11/08/12.",
         },
         {
             "domain": "Unlabeled Pools",
-            "metric": "04 / 07 / 11 / 08 / 12 Proxy Optimal & Auxiliary Consensus",
+            "metric": "04 / 07 / 11 / 08 / 12 Proxy Optimal, Truth Overlap & Consensus",
             "v1_or_v12_baseline": "V1 picks 8470 (04), 15567 (07/11), 4159 (08)",
             "v2_formal": "13153 LaTiO2N #1 on all 5 pools (04=0.009173; 07/11/08/12=0.009086)",
             "v21_extension": "A1_bag7 & 7-seed q80 agree 13153 #1 across pools",
-            "v22_canonical_decision": "13153 LaTiO2N #1 under BOTH V_hat and frozen 5-seed UCB/q80 on all 5 pools; conf90(04)=[0,0.637]",
-            "source_and_disclosure": "Unlabeled pools; Top-25 overlap V_hat vs UCB/q80 = 0.96 (04) and 1.00 (07/11/08/12); DFT/exp pending.",
+            "v22_canonical_decision": "13153 LaTiO2N #1 under V_hat, UCB, q80 & Shortlist; 07 overlap=2175/2704, 08 overlap=6525/8112, 04/11/12=0",
+            "source_and_disclosure": "pool_truth_boundary.csv; 13153 LaTiO2N itself is unlabeled across all pools; DFT/exp pending.",
         },
         {
             "domain": "Q2 Optimization",
@@ -118,16 +126,16 @@ def build_final_comparison_table(ev: dict, q23: dict) -> list[dict]:
             "v2_formal": "07: SA 1/3840 & SPQC 1/10 hit 13153 @ -10510; 11: SA 5/3840 & SPQC 1/10 hit 13153 @ -11238",
             "v21_extension": "Not altered in V2.1",
             "v22_canonical_decision": "Retained PRIMARY; P0-05 reconciled 07 direct_int8 unique sample count 410/3516 (11.66%)",
-            "source_and_disclosure": "Q23_DEPENDENCY_AUDIT.json & experiments/q2/REPORT.md.",
+            "source_and_disclosure": "Q23_DEPENDENCY_AUDIT.json & quantum/spqc_hardware_ledger.csv.",
         },
         {
             "domain": "Q3 Optimization",
-            "metric": "Pool 08 & 12 (209-spin int8) SPQC-550 & Local SA",
-            "v1_or_v12_baseline": "V2 baseline gap_lb=4 (apmcm_d_v2_q3_08): SPQC 0/10 legal",
-            "v2_formal": "apmcm_q3_gap16_b6 (gap_lb=16): SPQC 08 7/10 legal & 1 hit 13153 @ -17796; 12 4/10 legal & 1 hit",
-            "v21_extension": "SA (12,800): L3_a4_b32 gap=20 36.8% & 10 hits; v_cap=0.02 gap=80 1.61% & 32 hits (preflight only)",
-            "v22_canonical_decision": "gap16 SPQC PRIMARY; L3_a4_b32 & v_cap=0.02 SUPPLEMENTARY (no paid SPQC run)",
-            "source_and_disclosure": "P0-01/04/06 & S9.4/9.5 strictly qualified; SPQC tasks verified = 4 total optimization jobs.",
+            "metric": "Pool 08 & 12 (209-spin int8) SPQC-550, Pre-Locked L3 & Independent Blind 12",
+            "v1_or_v12_baseline": "V2 baseline gap_lb=4 (apmcm_d_v2_q3_08): SPQC 0/10 legal; 107-var projection wrong opt 18771 (+7.04)",
+            "v2_formal": "apmcm_q3_gap16_b6 (gap_lb=16, 9.464ms): SPQC 08 7/10 legal & 1 hit 13153 @ -17796; 12 shared mask 4/10 legal & 1 hit",
+            "v21_extension": "SA prelocked_L3_phys: top25_ov=0.84, rho_top100=+0.931, 698/3814 (18.30%) legal, 1 hit (regret=0.0531)",
+            "v22_canonical_decision": "gap16 SPQC PRIMARY; prelocked_L3_phys & blind12_independent_gap8 (1070/3840=27.86% legal, 2 hits) SA VERIFIED",
+            "source_and_disclosure": "q3_rank_fidelity_benchmark.csv, q3_kaiwu_fair_budget_benchmark.csv, spqc_hardware_ledger.csv (no paid V2.2 SPQC run).",
         },
     ]
     return rows
@@ -169,6 +177,25 @@ def main():
     shutil.copy2(EXP_V22_DIR / "P0_CONFLICT_RECONCILIATION.csv", eval_dir / "p0_conflict_reconciliation.csv")
     shutil.copy2(EXP_V22_DIR / "FINAL_MODULE_INTEGRATION_MATRIX.csv", eval_dir / "final_module_integration_matrix.csv")
     shutil.copy2(EXP_V22_DIR / "Q23_DEPENDENCY_AUDIT.json", eval_dir / "q23_dependency_audit.json")
+    for src_name, dst_dir, dst_name in (
+        ("POOL_TRUTH_BOUNDARY.csv", eval_dir, "pool_truth_boundary.csv"),
+        ("NESTED_02_TOP1_CV_SUMMARY.csv", eval_dir, "nested_02_top1_cv_summary.csv"),
+        ("nested_top1_and_head_diagnostics.json", eval_dir, "nested_top1_and_head_diagnostics.json"),
+        ("shortlist_03_and_pools_check.json", eval_dir, "shortlist_03_and_pools_check.json"),
+        ("SPQC_HARDWARE_LEDGER.csv", HANDOFF_FINAL_DIR / "quantum", "spqc_hardware_ledger.csv"),
+        ("TIMING_AND_COST_BREAKDOWN.csv", HANDOFF_FINAL_DIR / "quantum", "timing_and_cost_breakdown.csv"),
+        ("Q3_RANK_FIDELITY_BENCHMARK.csv", HANDOFF_FINAL_DIR / "quantum", "q3_rank_fidelity_benchmark.csv"),
+        ("Q3_KAIWU_FAIR_BUDGET_BENCHMARK.csv", HANDOFF_FINAL_DIR / "quantum", "q3_kaiwu_fair_budget_benchmark.csv"),
+    ):
+        src_p = EXP_V22_DIR / src_name
+        if src_p.exists():
+            dst_dir.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src_p, dst_dir / dst_name)
+    prov_dir = HANDOFF_FINAL_DIR / "provenance"
+    prov_dir.mkdir(parents=True, exist_ok=True)
+    for pfn in ("V2_ELEMENT_PROPERTIES_CANDIDATE.csv", "element_provenance.json"):
+        if (HANDOFF_V2_DIR / "provenance" / pfn).exists():
+            shutil.copy2(HANDOFF_V2_DIR / "provenance" / pfn, prov_dir / pfn)
     shutil.copy2(EXP_V22_DIR / "V1_V2_V21_FINAL_COMPARISON.csv", paper_dir / "FINAL_RESULTS_TABLE.csv")
 
     # 3. Load official V2 manifest as canonical data/model reference root & write FINAL_MANIFEST.json
@@ -187,18 +214,20 @@ def main():
             "q23_artifact_sha256": ev["artifact_hashes"]["q23_v2_final.joblib"],
             "q1_zero_external_backup": "../v2/models/q1_v2_backup_b2.joblib",
             "q1_zero_external_backup_sha256": ev["artifact_hashes"]["q1_v2_backup_b2.joblib"],
-            "element_table": "../v2/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
-            "element_table_sha256": sha256_file(HANDOFF_V2_DIR / "provenance" / "V2_ELEMENT_PROPERTIES_CANDIDATE.csv"),
+            "element_table": "provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+            "element_table_sha256": sha256_file(prov_dir / "V2_ELEMENT_PROPERTIES_CANDIDATE.csv"),
         },
         "auxiliary_uncertainty_protocol": {
             "uncertainty_signal": "v_std_5 (5-seed member V_hat standard deviation inside PlanC_C5__bag5)",
-            "conformal_method": "Normalized Split Conformal (sig=max(v_std_5, 0.05)), 90% target on 02 5-fold OOF",
-            "dual_ranking_policy": "Official V_hat is PRIMARY; aux_ucb_vstd5_a1 and v_q80_5 are AUXILIARY risk diagnostics only",
+            "conformal_empirical_diagnostic": "02 5-fold OOF normalized split conformal diagnostic (89.99% marginal, 81.23% V_true<5)",
+            "conformal_independent_audit": "uncertainty/independent_conformal_audit.json (strict disjoint fit->cal->eval 02 mean=90.13%, 02+03 holdout=89.75%)",
+            "dual_ranking_policy": "Official V_hat is PRIMARY; Shortlist Top-K rerank (nested 02 Top-1 regret -23.4%), UCB & q80 are AUXILIARY guards",
         },
         "quantum_primary_evidence": {
             "q2_07_spqc": "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510)",
             "q2_11_spqc": "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238)",
-            "q3_08_12_spqc": "apmcm_q3_gap16_b6 (7/10 legal 08 & 4/10 legal 12, both hitting 13153 @ -17796)",
+            "q3_08_12_spqc": "apmcm_q3_gap16_b6 (7/10 legal 08 & 4/10 legal 12, both hitting 13153 @ -17796, 9.464 ms)",
+            "q3_prelocked_and_blind12_sa": "prelocked_L3_phys (top25=0.84, 698/3814 legal, 1 hit) & blind12_independent_gap8 (1070/3840 legal, 2 hits)",
             "spqc_tasks_submitted_in_v22": 0,
         },
         "v2_manifest_sha256": sha256_file(HANDOFF_V2_DIR / "manifest.json"),

@@ -1,0 +1,24 @@
+{
+  "dev_pool": "02+03 (O3/NO2/FO2 subset, n=6,525)",
+  "model": "q23_v2_final.joblib",
+  "quantiles_0.0005_0.002_0.01": [
+    0.04905882173112825,
+    0.2518478085026178,
+    1.4178113515935193
+  ],
+  "rule_L2_phys": [
+    0.02,
+    0.25
+  ],
+  "rule_L3_phys": [
+    0.02,
+    0.15,
+    0.8
+  ],
+  "rule_L3_devq": [
+    0.04905882173112825,
+    0.2518478085026178,
+    1.4178113515935193
+  ],
+  "note": "Thresholds locked purely from 02+03 or prior physical tolerances BEFORE inspecting Pool 08 or Pool 12."
+}

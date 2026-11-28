@@ -1,0 +1,125 @@
+{
+  "table_path": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+  "table_filename": "V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+  "table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "table_shape": "56 elements x 37 columns",
+  "convention_doc": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_ELEMENT_SOURCE_AND_CONVENTION.md",
+  "p08_doc": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_P08_ATOMIC_RADIUS_VERIFICATION.md",
+  "property_definitions": {
+    "P01": {
+      "csv_col": "atomic_number_Z",
+      "unit": "dimensionless (int 3-83)",
+      "source": "IUPAC/CIAAW & NIST ASD",
+      "verification": "primary_open_verified (56/56)"
+    },
+    "P02": {
+      "csv_col": "period",
+      "unit": "dimensionless (int 2-6)",
+      "source": "IUPAC Periodic Table (standard Aufbau row; distinct from Pd 4d10 n=4 max occupied)",
+      "verification": "primary_open_verified (56/56)"
+    },
+    "P03": {
+      "csv_col": "group_iupac",
+      "unit": "dimensionless (int 1-18)",
+      "source": "IUPAC Periodic Table (La assigned group 3 convention)",
+      "verification": "primary_open_verified (56/56)"
+    },
+    "P04": {
+      "csv_col": "atomic_weight_ciaaw_abridged",
+      "unit": "Da",
+      "source": "IUPAC CIAAW abridged standard weights (ciaaw.org)",
+      "verification": "primary_open_verified (56/56)"
+    },
+    "P05": {
+      "csv_col": "pauling_en_allred1961",
+      "unit": "Pauling scale (dimensionless)",
+      "source": "Allred (1961) J. Inorg. Nucl. Chem. DOI:10.1016/0022-1902(61)80142-5; cross-checked vs mendeleev",
+      "verification": "PAYWALLED_PRIMARY_JOURNAL_BOUNDARY: original 1961 PDF behind paywall; exact 0-diff match with mendeleev for Z<=52, documented intentional divergence at 7 elements Z>=74 (W,Pt,Au,Hg,Tl,Pb,Bi) where mendeleev falls back to Pauling 1960."
+    },
+    "P06": {
+      "csv_col": "first_ie_nist_eV",
+      "unit": "eV",
+      "source": "NIST ASD SRD 78 (physics.nist.gov)",
+      "verification": "primary_open_verified (<0.001 eV, 56/56)"
+    },
+    "P07": {
+      "csv_col": "covalent_radius_cordero2008_mid_pm",
+      "unit": "pm",
+      "source": "Cordero et al. (2008) Dalton Trans. DOI:10.1039/b801115j mid-point spin convention (Mn=150, Fe=142, Co=138, Ir=141 pm)",
+      "verification": "PAYWALLED_PRIMARY_JOURNAL_BOUNDARY: original 2008 PDF behind paywall; locked 56/56 with 0 diff against mendeleev covalent_radius_cordero."
+    },
+    "P08": {
+      "csv_col": "atomic_radius_rahm_pm",
+      "unit": "pm",
+      "source": "Rahm et al. (2016) + 2017 Corrigendum Chem. Eur. J. 23,4017 DOI:10.1002/chem.201602949 author Excel neutral E=0",
+      "verification": "primary_open_verified (56/56 incl. 2017 fixes for Fe,Co,Ni,Zr,Ir)"
+    },
+    "P09": {
+      "csv_cols": [
+        "outer_s_electrons",
+        "outer_p_electrons",
+        "outer_d_electrons",
+        "inner_4f_electrons",
+        "valence_electrons_incl_d10",
+        "valence_electrons_active_excl_d10"
+      ],
+      "unit": "electron counts (int)",
+      "source": "NIST ASD Ground Shells (a) + Ward et al. (2016) Magpie convention (56/56 electron-conservation verified)",
+      "verification": "primary_open_verified (56/56)"
+    }
+  },
+  "columns_used_by_model": {
+    "V1_2__hgb_gap_mix": [],
+    "PlanB_B2__single": [],
+    "A1__F2A_D4_C3_G2_N2_N7": [
+      "group_iupac",
+      "pauling_en_allred1961",
+      "first_ie_nist_eV",
+      "covalent_radius_cordero2008_mid_pm",
+      "outer_s_electrons",
+      "outer_p_electrons",
+      "outer_d_electrons",
+      "inner_4f_electrons",
+      "valence_electrons_incl_d10",
+      "valence_electrons_active_excl_d10"
+    ],
+    "PlanC_C5__bag5": [
+      "atomic_number_Z",
+      "period",
+      "group_iupac",
+      "atomic_weight_ciaaw_abridged",
+      "pauling_en_allred1961",
+      "first_ie_nist_eV",
+      "covalent_radius_cordero2008_mid_pm",
+      "atomic_radius_rahm_pm",
+      "outer_s_electrons",
+      "outer_p_electrons",
+      "outer_d_electrons",
+      "inner_4f_electrons",
+      "valence_electrons_incl_d10",
+      "valence_electrons_active_excl_d10"
+    ]
+  },
+  "property_groups_used": {
+    "V1_2__hgb_gap_mix": [],
+    "PlanB_B2__single": [],
+    "A1__F2A_D4_C3_G2_N2_N7": [
+      "P03",
+      "P05",
+      "P06",
+      "P07",
+      "P09"
+    ],
+    "PlanC_C5__bag5": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09"
+    ]
+  }
+}

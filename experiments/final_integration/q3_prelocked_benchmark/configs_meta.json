@@ -1,0 +1,87 @@
+{
+  "float_joint_qubo": {
+    "type": "npz",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/float_joint_qubo_08.npz",
+    "scale": 1.0,
+    "pool": "08"
+  },
+  "direct_int8_linear": {
+    "type": "csv",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/direct_int8_linear_08.csv",
+    "scale": 1.5746798864304092,
+    "pool": "08"
+  },
+  "v2_gap4_a1_b8_x1": {
+    "type": "csv",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/v2_gap4_a1_b8_x1_08.csv",
+    "scale": 1.0,
+    "pool": "08",
+    "penalty": "a1_b8_g-3_u0_b0_x1"
+  },
+  "v2_gap8_a1_b6_x1": {
+    "type": "csv",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/v2_gap8_a1_b6_x1_08.csv",
+    "scale": 1.0,
+    "pool": "08",
+    "penalty": "a1_b6_g-3_u-1_b0_x1"
+  },
+  "v2_gap16_a1_b6_x2": {
+    "type": "csv",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/v2_gap16_a1_b6_x2_08.csv",
+    "scale": 2.0,
+    "pool": "08",
+    "penalty": "a1_b6_g-3_u-1_b0_x2"
+  },
+  "prelocked_L2_phys": {
+    "type": "csv",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/prelocked_L2_phys_08.csv",
+    "scale": 4.0,
+    "pool": "08",
+    "penalty": "a3_b28_g-11_u0_b7_x4",
+    "gap_lb": 32,
+    "tiers": {
+      "0": 5,
+      "1": 24,
+      "2": 8083
+    }
+  },
+  "prelocked_L3_phys": {
+    "type": "csv",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/prelocked_L3_phys_08.csv",
+    "scale": 1.0,
+    "pool": "08",
+    "penalty": "a4_b33_g-13_u0_b7_x1",
+    "gap_lb": 16,
+    "tiers": {
+      "0": 5,
+      "1": 15,
+      "2": 43,
+      "3": 8049
+    }
+  },
+  "prelocked_L3_devq": {
+    "type": "csv",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/prelocked_L3_devq_08.csv",
+    "scale": 1.0,
+    "pool": "08",
+    "penalty": "a4_b32_g-13_u2_b6_x1",
+    "gap_lb": 8,
+    "tiers": {
+      "0": 12,
+      "1": 18,
+      "2": 58,
+      "3": 8024
+    }
+  },
+  "blind12_independent_gap8": {
+    "type": "csv",
+    "path": "experiments/final_integration/q3_prelocked_benchmark/matrices/blind12_independent_gap8.csv",
+    "scale": 1.0,
+    "pool": "12",
+    "penalty": "a1_b4_g-3_u-1_b-2_x1",
+    "gap_lb": 8,
+    "opt_12_energy": -16644,
+    "worst_legal_12_energy": -16636,
+    "min_forbidden_out_of_pool_energy": -16628
+  }
+}

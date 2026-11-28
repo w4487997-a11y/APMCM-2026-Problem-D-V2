@@ -18,18 +18,20 @@
     "q23_artifact_sha256": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
     "q1_zero_external_backup": "../v2/models/q1_v2_backup_b2.joblib",
     "q1_zero_external_backup_sha256": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
-    "element_table": "../v2/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+    "element_table": "provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
     "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84"
   },
   "auxiliary_uncertainty_protocol": {
     "uncertainty_signal": "v_std_5 (5-seed member V_hat standard deviation inside PlanC_C5__bag5)",
-    "conformal_method": "Normalized Split Conformal (sig=max(v_std_5, 0.05)), 90% target on 02 5-fold OOF",
-    "dual_ranking_policy": "Official V_hat is PRIMARY; aux_ucb_vstd5_a1 and v_q80_5 are AUXILIARY risk diagnostics only"
+    "conformal_empirical_diagnostic": "02 5-fold OOF normalized split conformal diagnostic (89.99% marginal, 81.23% V_true<5)",
+    "conformal_independent_audit": "uncertainty/independent_conformal_audit.json (strict disjoint fit->cal->eval 02 mean=90.13%, 02+03 holdout=89.75%)",
+    "dual_ranking_policy": "Official V_hat is PRIMARY; Shortlist Top-K rerank (nested 02 Top-1 regret -23.4%), UCB & q80 are AUXILIARY guards"
   },
   "quantum_primary_evidence": {
     "q2_07_spqc": "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510)",
     "q2_11_spqc": "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238)",
-    "q3_08_12_spqc": "apmcm_q3_gap16_b6 (7/10 legal 08 & 4/10 legal 12, both hitting 13153 @ -17796)",
+    "q3_08_12_spqc": "apmcm_q3_gap16_b6 (7/10 legal 08 & 4/10 legal 12, both hitting 13153 @ -17796, 9.464 ms)",
+    "q3_prelocked_and_blind12_sa": "prelocked_L3_phys (top25=0.84, 698/3814 legal, 1 hit) & blind12_independent_gap8 (1070/3840 legal, 2 hits)",
     "spqc_tasks_submitted_in_v22": 0
   },
   "v2_manifest_sha256": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",

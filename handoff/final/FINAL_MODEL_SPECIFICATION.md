@@ -28,11 +28,11 @@
    - 标准化残差尺度 $\sigma(x) = \max(v_{\text{std},5}(x), 0.05)$；
    - `02` 三划分五折均值校准分位 `q90_norm = 12.556834`（非对称裁剪下界 $\ge 0$）：
      $$\text{PI}_{90\%}(x) = \left[\max\!\big(0,\; \hat{V}(x) - q_{90}^{\text{norm}} \sigma(x)\big),\;\; \hat{V}(x) + q_{90}^{\text{norm}} \sigma(x)\right]$$
-   - **区间适用域与条件覆盖率披露**：在 `02` CV 上边际覆盖率为 `89.99%`（均值宽度 `9.31` eV，较非归一化 `10.94` eV 缩窄约 14.9%）；但在 `V_true < 5` 与 `V_hat < 5` 子区间条件覆盖率分别为 `81.23%` 与 `81.93%`（已如实披露于 [conformal_02_validation.json](uncertainty/conformal_02_validation.json)）。对 `07/11/08/12`（来自 `02+03` 重训权重），所附区间沿用 `02` OOF 尺度作为诊断参考（标注 `INHERITED_02_OOF_DIAGNOSTIC_ON_02_03_RETRAIN`），不宣称为独立重训校准集结果。
+   - **统计保证与独立校准区隔**：`02` 五折 OOF 区间边际覆盖 `89.99%`（宽度 `9.31` eV，`V_true<5` `81.23%`）属于**经验风险诊断**；严格 `fit -> cal -> eval` 独立校准实验（[independent_conformal_audit.json](uncertainty/independent_conformal_audit.json)）得到 `02` 三划分均值总体 `90.13%`（`V_true<5` `85.66%`）、`02+03` 独立验证总体 `89.75%`（`V_true<5` `80.70%`）。在 `02` 嵌套 15 折按 `(A,B)` 分组 CV 中，**`Shortlist_nested_selected`** 将 Top-1 平均后悔由 `0.9896` 降至 `0.7584`（`-23.4%`）且实现 `Top-50 overlap = 0.744` 零退化（[nested_02_top1_cv_summary.csv](evaluation/nested_02_top1_cv_summary.csv)）。
 
 ---
 
 ## 三、Q2 / Q3 量子优化规范边界
 
-- **正式量子证据 (`PRIMARY`)**：Q2 `07/11`（105 spin）与 Q3 `a1_b6_g-3_u-1_b0_x2`（209 spin，`gap_lb=16`，SPQC 任务 `apmcm_q3_gap16_b6`）。所有矩阵均为面向 SPQC 硬件的 `int8` 整数尺度耦合与先验/分层代价构建，**唯一作用在于验证硬件热力学可执行性与最优态可达性**，而不是宣称无需代理筛选的“量子发现”。
-- **补充探索证据 (`SUPPLEMENTARY`)**：V2.1 多级 Top-50 编码 `L3_a4_b32`（`gap_lb=20`, 本地 SA `10/12,800`）与固定门槛探索编码 `v_cap=0.02`（`gap_lb=80`, 本地 SA `32/12,800`, 合法率 `1.61%`），均**未在 SPQC 真机执行**，已提交人工授权预检队列，禁止与真机结果混淆。
+- **正式量子证据 (`PRIMARY`)**：Q2 `07/11`（105 spin）与 Q3 `a1_b6_g-3_u-1_b0_x2`（209 spin，`gap_lb=16`，SPQC 任务 `apmcm_q3_gap16_b6`）。所有 4 项真机任务全账本归档于 [spqc_hardware_ledger.csv](quantum/spqc_hardware_ledger.csv)，唯一作用在于验证硬件热力学可执行性与最优态可达性。
+- **V2.2 预锁定与独立盲池验证（本地 SA / 8-bit 已测，未上真机）**：严格基于 `02+03` 先验阈值的 `prelocked_L3_phys`（`[0.02, 0.15, 0.80]`, `a4_b33_g-13_u0_b7_x1`, `gap_lb=16`）将原始 `V_hat` Top-25 重合率升至 **`0.84`**、`Spearman Top-100` 升至 **`+0.931`**，在 Kaiwu 公平 SA 预算下获 **`698/3,814`（`18.30%`）合法与 `1` 命中（`regret=0.0531 eV`）**；独立构建的 `blind12_independent_gap8` 获 **`1,070/3,840`（`27.86%`）合法与 `2` 命中 `13153`**。V2.1 `L3_a4_b32`（`gap_lb=20`）与 `v_cap=0.02`（`gap_lb=80`, 1.61% 合法率）列为 `SUPPLEMENTARY`，均未提交 SPQC 付费任务。

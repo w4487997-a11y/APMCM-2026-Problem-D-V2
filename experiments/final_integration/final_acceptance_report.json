@@ -18,7 +18,7 @@
     "source_bundle_commit": "5e07a00b998cd9298fcbbe957b4b05ce30b8993e"
   },
   "handoff_final_verification": {
-    "hashed_files": 34,
+    "hashed_files": 47,
     "replay_diffs": {
       "q1_holdout_predictions.csv": 0.0,
       "q1_holdout_predictions_b2_backup.csv": 0.0,
@@ -30,7 +30,7 @@
     "status": "PASS"
   },
   "security_and_file_size_audit": {
-    "checked_files": 893,
+    "checked_files": 929,
     "oversized_gt_50mb": [],
     "forbidden_names": [],
     "status": "PASS"

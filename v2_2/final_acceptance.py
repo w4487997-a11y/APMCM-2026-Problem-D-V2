@@ -55,6 +55,8 @@ def verify_protection() -> dict:
 
     base = json.loads(baseline_path.read_text(encoding="utf-8"))
     ws_root = V22_ROOT.parent
+    if not (ws_root / "apmcmdq1").exists() or not (ws_root / "apmcmdq1-v2").exists():
+        return {"status": "SKIPPED_STANDALONE_CLONE", "reason": "Sibling apmcmdq1/apmcmdq1-v2 directories not present in isolated clone."}
     results = {}
     for key, dirname in (("v1", "apmcmdq1"), ("v2", "apmcmdq1-v2"), ("v2_1", "apmcmdq1-v2.1")):
         repo_dir = ws_root / dirname
@@ -107,7 +109,10 @@ def verify_final_handoff_replay() -> dict:
     q1_art = joblib.load(HANDOFF_V2_DIR / "models" / "q1_v2_final.joblib")
     b2_art = joblib.load(HANDOFF_V2_DIR / "models" / "q1_v2_backup_b2.joblib")
     q23_art = joblib.load(HANDOFF_V2_DIR / "models" / "q23_v2_final.joblib")
-    elem_table = HANDOFF_V2_DIR / "provenance" / "V2_ELEMENT_PROPERTIES_CANDIDATE.csv"
+    # Check both handoff/final provenance and handoff/v2 provenance
+    elem_table = HANDOFF_FINAL_DIR / "provenance" / "V2_ELEMENT_PROPERTIES_CANDIDATE.csv"
+    if not elem_table.exists():
+        elem_table = HANDOFF_V2_DIR / "provenance" / "V2_ELEMENT_PROPERTIES_CANDIDATE.csv"
 
     replay_diffs = {}
     for pcode, fname, art, tbl in (
