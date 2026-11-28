@@ -1,0 +1,111 @@
+{
+  "handoff_version": "v2.2-final",
+  "entrypoint": "handoff/final/",
+  "formal_primary_model": {
+    "name": "PlanC_C5__bag5",
+    "features": 74,
+    "seeds": [
+      42,
+      1729,
+      31415,
+      2026,
+      777
+    ],
+    "max_features": 0.85,
+    "q1_artifact": "../v2/models/q1_v2_final.joblib",
+    "q1_artifact_sha256": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+    "q23_artifact": "../v2/models/q23_v2_final.joblib",
+    "q23_artifact_sha256": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+    "q1_zero_external_backup": "../v2/models/q1_v2_backup_b2.joblib",
+    "q1_zero_external_backup_sha256": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+    "element_table": "../v2/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+    "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84"
+  },
+  "auxiliary_uncertainty_protocol": {
+    "uncertainty_signal": "v_std_5 (5-seed member V_hat standard deviation inside PlanC_C5__bag5)",
+    "conformal_method": "Normalized Split Conformal (sig=max(v_std_5, 0.05)), 90% target on 02 5-fold OOF",
+    "dual_ranking_policy": "Official V_hat is PRIMARY; aux_ucb_vstd5_a1 and v_q80_5 are AUXILIARY risk diagnostics only"
+  },
+  "quantum_primary_evidence": {
+    "q2_07_spqc": "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510)",
+    "q2_11_spqc": "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238)",
+    "q3_08_12_spqc": "apmcm_q3_gap16_b6 (7/10 legal 08 & 4/10 legal 12, both hitting 13153 @ -17796)",
+    "spqc_tasks_submitted_in_v22": 0
+  },
+  "v2_manifest_sha256": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
+  "v2_source_bundle_commit": "5e07a00b998cd9298fcbbe957b4b05ce30b8993e",
+  "inputs": {
+    "02": {
+      "file": "02_castelli_train.csv",
+      "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+      "rows": 11256
+    },
+    "03": {
+      "file": "03_castelli_val.csv",
+      "sha256": "42a62b0fa114a736ea5003ad48615359d8d1046bf73286c8ccefc5a386df2d3d",
+      "rows": 3969
+    },
+    "04": {
+      "file": "04_castelli_test_holdout.csv",
+      "sha256": "8ed9d46b8c134ce55a633df768acbd0ce2beff4e49df4ee5bc41f06d71c58d52",
+      "rows": 3703
+    },
+    "07": {
+      "file": "07_castelli_q2_pool.csv",
+      "sha256": "a0cd72b4b0ca52269277d4e8287da92d8d8751a291733586fba8a08d8d3f91fe",
+      "rows": 2704
+    },
+    "08": {
+      "file": "08_castelli_q3_pool.csv",
+      "sha256": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b",
+      "rows": 8112
+    },
+    "11": {
+      "file": "11_castelli_q2_pool_blind.csv",
+      "sha256": "8227db4320dd5a435e993a261ede446ee2068382ee8e4648152fd42a593c0721",
+      "rows": 529
+    },
+    "12": {
+      "file": "12_castelli_q3_pool_blind.csv",
+      "sha256": "321cef2c4fafcf66b7141360e7dc247b9f6f71ac60c6206c0f910303a3f67868",
+      "rows": 1587
+    }
+  },
+  "official_predictions": {
+    "q1_holdout_predictions.csv": {
+      "path": "predictions/q1_holdout_predictions.csv",
+      "sha256": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+      "identical_to_v2": true
+    },
+    "q1_holdout_predictions_b2_backup.csv": {
+      "path": "predictions/q1_holdout_predictions_b2_backup.csv",
+      "sha256": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+      "identical_to_v2": true
+    },
+    "q2_pool_predictions.csv": {
+      "path": "predictions/q2_pool_predictions.csv",
+      "sha256": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+      "identical_to_v2": true
+    },
+    "q2_blind_predictions.csv": {
+      "path": "predictions/q2_blind_predictions.csv",
+      "sha256": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+      "identical_to_v2": true
+    },
+    "q3_pool_predictions.csv": {
+      "path": "predictions/q3_pool_predictions.csv",
+      "sha256": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+      "identical_to_v2": true
+    },
+    "q3_blind_predictions.csv": {
+      "path": "predictions/q3_blind_predictions.csv",
+      "sha256": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719",
+      "identical_to_v2": true
+    },
+    "candidate_predictions.csv": {
+      "path": "predictions/candidate_predictions.csv",
+      "sha256": "be5d3a4f5966c29fc0f60cce29c4f81b6a99c9ef5ca623039e12190b0dd5e0fc",
+      "identical_to_v2": true
+    }
+  }
+}

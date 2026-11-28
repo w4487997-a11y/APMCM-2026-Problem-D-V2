@@ -1,0 +1,31 @@
+{
+  "spqc_submission_executed_in_v2_2": false,
+  "authorization_status": "AWAITING_EXPLICIT_USER_AUTHORIZATION",
+  "note": "Per V2.2 Final Integration Section 14, no paid SPQC tasks were submitted during V2.2. If future hardware verification of V2.1 supplementary matrices is authorized, submit in minimal priority order: (1) apmcm_v21_q3_L3_08 (primary 4-tier L=3 balanced mult=1.0), optionally (2) apmcm_v21_q3_free02 (fixed-threshold v_cap=0.02 exploratory) & (3) L2_x4 (gap_lb=32).",
+  "primary_already_executed_v2_spqc_tasks": [
+    "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510)",
+    "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238)",
+    "apmcm_d_v2_q3_08 (baseline gap_lb=4: 0/10 legal)",
+    "apmcm_q3_gap16_b6 (gap_lb=16: 7/10 legal 08 & 4/10 legal 12, both 1/10 hit 13153 @ -17796)"
+  ],
+  "recommended_queue": [],
+  "observed_account_reference": {
+    "source": "Kaiwu SPQC authenticated console, task details and SPQC-550 resource card",
+    "task_name": "apmcm_q3_gap16_b6",
+    "task_id": "84480e66fc1a4e279ee0c4127e45d9a6",
+    "task_url": "https://platform.qboson.com/taskDetail?id=84480e66fc1a4e279ee0c4127e45d9a6",
+    "status": "COMPLETED",
+    "device": "SPQC-550",
+    "task_mode": "optimization",
+    "matrix_type": "Ising",
+    "platform_created_at": "2026-11-28T15:54:49+08:00",
+    "platform_finished_at": "2026-11-28T15:55:17+08:00",
+    "sdk_completion_observed_at": "2026-11-28T15:55:25+08:00",
+    "platform_single_evolution_ms": 9.464,
+    "observed_optimization_balance_before": 159,
+    "observed_optimization_balance_after": 155,
+    "observed_sampling_balance_after": 0,
+    "new_tasks_submitted_during_followup": 1,
+    "single_task_debit_verified": null
+  }
+}

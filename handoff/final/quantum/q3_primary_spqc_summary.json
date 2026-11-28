@@ -1,0 +1,53 @@
+{
+  "primary_pools": {
+    "08": {
+      "rows": 8112,
+      "opt_id": 13153,
+      "opt_v_hat": 0.009086168073952993
+    },
+    "12": {
+      "rows": 1587,
+      "opt_id": 13153,
+      "opt_v_hat": 0.009086168073952993
+    }
+  },
+  "v2_baseline_spqc": {
+    "task_name": "apmcm_d_v2_q3_08",
+    "status": "COMPLETED",
+    "matrix_sha256": "3cfd67dc209b6b8273cf98d138287541d90f109c99aae393e4c8094b755bed8e",
+    "opt_ising_energy": -14302,
+    "gap_lb": 4,
+    "samples": 10,
+    "legal_08": 0,
+    "hits_08": 0,
+    "min_sample_energy": -14306
+  },
+  "v2_followup_spqc_primary": {
+    "task_name": "apmcm_q3_gap16_b6",
+    "task_id": "84480e66fc1a4e279ee0c4127e45d9a6",
+    "task_url": "https://platform.qboson.com/taskDetail?id=84480e66fc1a4e279ee0c4127e45d9a6",
+    "device": "SPQC-550",
+    "status": "COMPLETED",
+    "platform_single_evolution_ms": 9.464,
+    "observed_opt_balance_before": 159,
+    "observed_opt_balance_after": 155,
+    "observed_sampling_balance_after": 0,
+    "single_task_debit_verified": null,
+    "matrix_sha256": "5835ea660d4eaa6c0a109d92d3d62a5fba36a567281ae5a4e346b60155573099",
+    "opt_ising_energy": -17796,
+    "gap_lb": 16,
+    "samples_08": 10,
+    "legal_08": 7,
+    "hits_08": 1,
+    "samples_12_shared_mask_decode": 10,
+    "legal_12": 4,
+    "hits_12": 1,
+    "max_spin_energy_residual": 0.0,
+    "followup_status": "PASS"
+  },
+  "v2_1_local_extension_matrix_checks": {
+    "verified_against_enumerated_pool08_pool12": true,
+    "l5_formulation_scope": "Algebraic infeasibility of L >= 5 holds strictly within the Top-50 sparse tiered integer-cost encoding (cost=0 for Top-1, 1..L-1 for Top-2..50, cost=L for remaining 8,062) mapped directly into symmetric zero-bias signed int8 Ising matrices [-128, 127]. It does not preclude alternative binary bit-splitting or higher-precision QUBO encodings.",
+    "vcap002_independence_audit": "v_cap = 0.02 eV/atom is set purely as an engineering screening tolerance without supplying 13153 LaTiO2N identity, so cost assignment is label/oracle-free. However, the threshold choice was evaluated post-hoc after observing Pool 08 low-V tail count (1 cell at cost=0) and ground-state degeneracy ties (5-29 ties) for v_cap >= 0.05, and incurs a low 1.61% SA legality rate; therefore it is classified as FIXED_THRESHOLD_EXPLORATORY rather than unconditional production solution."
+  }
+}

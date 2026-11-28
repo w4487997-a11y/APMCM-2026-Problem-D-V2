@@ -1,0 +1,221 @@
+{
+  "model": "PlanC_C5__bag5 (frozen 5-seed ensemble std floor=0.05)",
+  "oof_source": "oof_member_cache_02.npz",
+  "target_coverage": 0.9,
+  "q90_norm_3split_mean_of_5fold_means": 12.556833631455163,
+  "q90_norm_3split_mean_full_oof": 12.538993588112339,
+  "q90_raw_3split_mean_of_5fold_means": 5.470159489124403,
+  "marginal_3split_mean": {
+    "normalized_cov": 0.8999086889259292,
+    "normalized_unclipped_width": 9.311337849267455,
+    "raw_cov": 0.9002093428459018,
+    "raw_unclipped_width": 10.940318978248806
+  },
+  "subgroup_3split_mean": {
+    "ALL_02": {
+      "count_mean": 11256.0,
+      "normalized_cov": 0.8999052357261313,
+      "normalized_clipped_width": 9.236737294503346,
+      "raw_cov": 0.9002013740819711,
+      "raw_clipped_width": 10.887157657868181
+    },
+    "V_true_lt_5": {
+      "count_mean": 222.0,
+      "normalized_cov": 0.8123123123123123,
+      "normalized_clipped_width": 9.184204338287755,
+      "raw_cov": 0.7492492492492492,
+      "raw_clipped_width": 8.575239036221284
+    },
+    "V_true_ge_5": {
+      "count_mean": 11034.0,
+      "normalized_cov": 0.9016675729563168,
+      "normalized_clipped_width": 9.237794238157496,
+      "raw_cov": 0.9032384750166154,
+      "raw_clipped_width": 10.933672605666409
+    },
+    "V_hat_lt_5": {
+      "count_mean": 173.33333333333334,
+      "normalized_cov": 0.8193042725321119,
+      "normalized_clipped_width": 5.399729398822429,
+      "raw_cov": 0.8923917777197108,
+      "raw_clipped_width": 7.5117652449012695
+    },
+    "V_hat_lt_1": {
+      "count_mean": 52.0,
+      "normalized_cov": 0.8013798111837328,
+      "normalized_clipped_width": 2.0048057507944805,
+      "raw_cov": 0.94880174291939,
+      "raw_clipped_width": 5.9806854375954295
+    }
+  },
+  "by_split": {
+    "42": {
+      "target_coverage": 0.9,
+      "q90_norm_mean_5fold": 12.49485725877891,
+      "q90_raw_mean_5fold": 5.461052063725424,
+      "q90_norm_full_oof": 12.466552196517013,
+      "q90_raw_full_oof": 5.449849743404711,
+      "marginal_norm_cov": 0.8999787155821288,
+      "marginal_norm_unclipped_width": 9.255072324494119,
+      "marginal_raw_cov": 0.9005998335945511,
+      "marginal_raw_unclipped_width": 10.922104127450847,
+      "subgroups": {
+        "ALL_02": {
+          "count": 11256,
+          "normalized_cov": 0.8999644633972992,
+          "normalized_clipped_width": 9.182498185683542,
+          "raw_cov": 0.9005863539445629,
+          "raw_clipped_width": 10.86886734319063
+        },
+        "V_true_lt_5": {
+          "count": 222,
+          "normalized_cov": 0.7927927927927928,
+          "normalized_clipped_width": 9.236013917781122,
+          "raw_cov": 0.7387387387387387,
+          "raw_clipped_width": 8.575109168677034
+        },
+        "V_true_ge_5": {
+          "count": 11034,
+          "normalized_cov": 0.9021207177814029,
+          "normalized_clipped_width": 9.18142146894205,
+          "raw_cov": 0.9038426681167301,
+          "raw_clipped_width": 10.915016909507651
+        },
+        "V_hat_lt_5": {
+          "count": 172,
+          "normalized_cov": 0.7965116279069767,
+          "normalized_clipped_width": 5.349128109576967,
+          "raw_cov": 0.8895348837209303,
+          "raw_clipped_width": 7.478206216747102
+        },
+        "V_hat_lt_1": {
+          "count": 54,
+          "normalized_cov": 0.7962962962962963,
+          "normalized_clipped_width": 2.1175450269201557,
+          "raw_cov": 0.9444444444444444,
+          "raw_clipped_width": 6.005377860172415
+        }
+      }
+    },
+    "1729": {
+      "target_coverage": 0.9,
+      "q90_norm_mean_5fold": 12.699449737577947,
+      "q90_raw_mean_5fold": 5.506535009648919,
+      "q90_norm_full_oof": 12.696154508077697,
+      "q90_raw_full_oof": 5.524321784758332,
+      "marginal_norm_cov": 0.9000563898863081,
+      "marginal_norm_unclipped_width": 9.364722310911443,
+      "marginal_raw_cov": 0.8997907492944354,
+      "marginal_raw_unclipped_width": 11.013070019297839,
+      "subgroups": {
+        "ALL_02": {
+          "count": 11256,
+          "normalized_cov": 0.9000533049040512,
+          "normalized_clipped_width": 9.294063061365456,
+          "raw_cov": 0.8997867803837953,
+          "raw_clipped_width": 10.959001078028551
+        },
+        "V_true_lt_5": {
+          "count": 222,
+          "normalized_cov": 0.8288288288288288,
+          "normalized_clipped_width": 8.765317985429112,
+          "raw_cov": 0.7792792792792793,
+          "raw_clipped_width": 8.60811174304435
+        },
+        "V_true_ge_5": {
+          "count": 11034,
+          "normalized_cov": 0.9014863150262824,
+          "normalized_clipped_width": 9.30470121678125,
+          "raw_cov": 0.9022113467464201,
+          "raw_clipped_width": 11.006300102169073
+        },
+        "V_hat_lt_5": {
+          "count": 178,
+          "normalized_cov": 0.8202247191011236,
+          "normalized_clipped_width": 5.548754633157579,
+          "raw_cov": 0.8876404494382022,
+          "raw_clipped_width": 7.612185113640804
+        },
+        "V_hat_lt_1": {
+          "count": 51,
+          "normalized_cov": 0.7450980392156863,
+          "normalized_clipped_width": 1.783156828746458,
+          "raw_cov": 0.9215686274509803,
+          "raw_clipped_width": 5.9843768981674454
+        }
+      }
+    },
+    "31415": {
+      "target_coverage": 0.9,
+      "q90_norm_mean_5fold": 12.476193898008635,
+      "q90_raw_mean_5fold": 5.442891393998869,
+      "q90_norm_full_oof": 12.454274059742302,
+      "q90_raw_full_oof": 5.4497987864712965,
+      "marginal_norm_cov": 0.8996909613093509,
+      "marginal_norm_unclipped_width": 9.314218912396802,
+      "marginal_raw_cov": 0.9002374456487188,
+      "marginal_raw_unclipped_width": 10.885782787997737,
+      "subgroups": {
+        "ALL_02": {
+          "count": 11256,
+          "normalized_cov": 0.8996979388770433,
+          "normalized_clipped_width": 9.23365063646104,
+          "raw_cov": 0.9002309879175551,
+          "raw_clipped_width": 10.83360455238537
+        },
+        "V_true_lt_5": {
+          "count": 222,
+          "normalized_cov": 0.8153153153153153,
+          "normalized_clipped_width": 9.55128111165303,
+          "raw_cov": 0.7297297297297297,
+          "raw_clipped_width": 8.542496196942468
+        },
+        "V_true_ge_5": {
+          "count": 11034,
+          "normalized_cov": 0.9013956860612652,
+          "normalized_clipped_width": 9.227260028749184,
+          "raw_cov": 0.9036614101866957,
+          "raw_clipped_width": 10.879700805322502
+        },
+        "V_hat_lt_5": {
+          "count": 170,
+          "normalized_cov": 0.8411764705882353,
+          "normalized_clipped_width": 5.3013054537327395,
+          "raw_cov": 0.9,
+          "raw_clipped_width": 7.444904404315903
+        },
+        "V_hat_lt_1": {
+          "count": 51,
+          "normalized_cov": 0.8627450980392157,
+          "normalized_clipped_width": 2.113715396716828,
+          "raw_cov": 0.9803921568627451,
+          "raw_clipped_width": 5.952301554446429
+        }
+      }
+    }
+  },
+  "risk_signal_02_by_split": {
+    "42": {
+      "v_std_5seed_spearman_all": 0.5699955256490792,
+      "v_std_5seed_spearman_Vhat_lt_5": 0.3997000162727021,
+      "v_std_5seed_auroc_Vgt5_given_Vhat_lt5": 0.6416686761514347,
+      "low_pred_n": 172,
+      "low_pred_Vgt5_n": 29
+    },
+    "1729": {
+      "v_std_5seed_spearman_all": 0.5571268137290623,
+      "v_std_5seed_spearman_Vhat_lt_5": 0.4954001844820194,
+      "v_std_5seed_auroc_Vgt5_given_Vhat_lt5": 0.7245495495495495,
+      "low_pred_n": 178,
+      "low_pred_Vgt5_n": 30
+    },
+    "31415": {
+      "v_std_5seed_spearman_all": 0.565512534226345,
+      "v_std_5seed_spearman_Vhat_lt_5": 0.5701003291381954,
+      "v_std_5seed_auroc_Vgt5_given_Vhat_lt5": 0.6968275862068966,
+      "low_pred_n": 170,
+      "low_pred_Vgt5_n": 25
+    }
+  },
+  "statistical_note": "Split conformal coverage is a finite-sample marginal guarantee (~90% across the 02 training population assuming exchangeability). Conditional coverage inside V_hat < 5 and V_true < 5 differs from 90% and is explicitly reported above; normalized conformal still shrinks interval width by ~15% overall and keeps tight intervals for low-uncertainty candidates."
+}

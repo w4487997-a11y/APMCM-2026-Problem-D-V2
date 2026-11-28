@@ -1,0 +1,86 @@
+{
+  "07": {
+    "rows": 2704,
+    "spins": 105,
+    "matrix_sha256": "7691364cd5b04465dd88af9e459c6a0bccfd406f6279ed4030dfe1555e89ea22",
+    "enumerated_opt_id": 13153,
+    "enumerated_opt_v_hat": 0.009086168073952993,
+    "enumerated_opt_ising_energy": -10510,
+    "sa_summaries": {
+      "float": {
+        "runs": 30,
+        "samples_returned": 3840,
+        "legal_samples": 602,
+        "feasibility_rate": 0.15677083333333333,
+        "oracle_hits": 0
+      },
+      "direct_int8": {
+        "runs": 30,
+        "samples_returned": 3516,
+        "legal_samples": 410,
+        "feasibility_rate": 0.11660978384527873,
+        "oracle_hits": 0
+      },
+      "certified_int8": {
+        "runs": 30,
+        "samples_returned": 3840,
+        "legal_samples": 1495,
+        "feasibility_rate": 0.3893229166666667,
+        "oracle_hits": 1
+      }
+    },
+    "direct_int8_sample_sum_from_runs": 3516,
+    "spqc_hardware": {
+      "task_name": "apmcm_d_v2_q2_07",
+      "status": "COMPLETED",
+      "raw_samples": 10,
+      "legal_samples": 1,
+      "oracle_hits": 1,
+      "min_energy": -10510,
+      "max_spin_energy_residual": 0.0,
+      "raw_spins_sha256": "13eeedcbddd77d46e65957702304401239e614098cdc82df83174fc5ff1ef544"
+    }
+  },
+  "11": {
+    "rows": 529,
+    "spins": 105,
+    "matrix_sha256": "809f80ab4f4cbe3a4d6a366f023b01f1b6a2413bb7f767d1e21a7913423bc0c4",
+    "enumerated_opt_id": 13153,
+    "enumerated_opt_v_hat": 0.009086168073952993,
+    "enumerated_opt_ising_energy": -11238,
+    "sa_summaries": {
+      "float": {
+        "runs": 30,
+        "samples_returned": 3840,
+        "legal_samples": 342,
+        "feasibility_rate": 0.0890625,
+        "oracle_hits": 1
+      },
+      "direct_int8": {
+        "runs": 30,
+        "samples_returned": 3840,
+        "legal_samples": 0,
+        "feasibility_rate": 0.0,
+        "oracle_hits": 0
+      },
+      "certified_int8": {
+        "runs": 30,
+        "samples_returned": 3840,
+        "legal_samples": 108,
+        "feasibility_rate": 0.028125,
+        "oracle_hits": 5
+      }
+    },
+    "direct_int8_sample_sum_from_runs": 3840,
+    "spqc_hardware": {
+      "task_name": "apmcm_d_v2_q2_11",
+      "status": "COMPLETED",
+      "raw_samples": 10,
+      "legal_samples": 1,
+      "oracle_hits": 1,
+      "min_energy": -11238,
+      "max_spin_energy_residual": 0.0,
+      "raw_spins_sha256": "fa1086ad6f31488df7bf33f04b1207c29b126821d146688af555de91aa9dd4ef"
+    }
+  }
+}

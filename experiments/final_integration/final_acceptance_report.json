@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "v2_baseline_acceptance": {
+    "status": "PASS",
+    "handoff_version": "v2",
+    "files_verified": 18,
+    "v12_archive_preserved": "PASS",
+    "q1_04_replay_max_diff": 0.0,
+    "b2_04_replay_max_diff": 0.0,
+    "b2_missing_table_isolation": "PASS",
+    "q23_replay_max_diff": {
+      "07": 0.0,
+      "08": 0.0,
+      "11": 0.0,
+      "12": 0.0
+    },
+    "combined_rows": 12932,
+    "source_bundle_commit": "5e07a00b998cd9298fcbbe957b4b05ce30b8993e"
+  },
+  "handoff_final_verification": {
+    "hashed_files": 34,
+    "replay_diffs": {
+      "q1_holdout_predictions.csv": 0.0,
+      "q1_holdout_predictions_b2_backup.csv": 0.0,
+      "q2_pool_predictions.csv": 0.0,
+      "q2_blind_predictions.csv": 0.0,
+      "q3_pool_predictions.csv": 0.0,
+      "q3_blind_predictions.csv": 0.0
+    },
+    "status": "PASS"
+  },
+  "security_and_file_size_audit": {
+    "checked_files": 893,
+    "oversized_gt_50mb": [],
+    "forbidden_names": [],
+    "status": "PASS"
+  },
+  "repository_protection_audit": {
+    "status": "PASS",
+    "repos": {
+      "v1": {
+        "head": "6c1590955c4fdfa9875640a119996888cb31a4e2",
+        "branch": "main",
+        "git_match": true,
+        "hash_match": true,
+        "remotes": [
+          "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D.git (fetch)",
+          "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D.git (push)"
+        ]
+      },
+      "v2": {
+        "head": "6e0542127e198cab216499f30b8cbe41103e22d3",
+        "branch": "main",
+        "git_match": true,
+        "hash_match": true,
+        "remotes": [
+          "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (fetch)",
+          "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (push)"
+        ]
+      },
+      "v2_1": {
+        "head": "4ca52a8eb5f23712864242bfe79f58ef055e4e1e",
+        "branch": "feat/v2.1-targeted-optimization",
+        "git_match": true,
+        "hash_match": true,
+        "remotes": [
+          "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (fetch)",
+          "origin\thttps://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git (push)"
+        ]
+      }
+    }
+  },
+  "kaiwu_precheck_audit": {
+    "sdk_version": "1.0.7",
+    "license_209_ok": true,
+    "spqc_submitted": false,
+    "matrices": [
+      {
+        "name": "q2_07_certified_int8",
+        "sha256": "7691364cd5b04465dd88af9e459c6a0bccfd406f6279ed4030dfe1555e89ea22",
+        "spins": 105,
+        "min_coeff": -102,
+        "max_coeff": 0,
+        "int64_precheck_ok": true,
+        "int8_precheck_ok": true
+      },
+      {
+        "name": "q2_11_certified_int8",
+        "sha256": "809f80ab4f4cbe3a4d6a366f023b01f1b6a2413bb7f767d1e21a7913423bc0c4",
+        "spins": 105,
+        "min_coeff": -122,
+        "max_coeff": 0,
+        "int64_precheck_ok": true,
+        "int8_precheck_ok": true
+      },
+      {
+        "name": "q3_baseline_gap4",
+        "sha256": "3cfd67dc209b6b8273cf98d138287541d90f109c99aae393e4c8094b755bed8e",
+        "spins": 209,
+        "min_coeff": -94,
+        "max_coeff": 3,
+        "int64_precheck_ok": true,
+        "int8_precheck_ok": true
+      },
+      {
+        "name": "q3_primary_gap16_b6",
+        "sha256": "5835ea660d4eaa6c0a109d92d3d62a5fba36a567281ae5a4e346b60155573099",
+        "spins": 209,
+        "min_coeff": -110,
+        "max_coeff": 14,
+        "int64_precheck_ok": true,
+        "int8_precheck_ok": true
+      },
+      {
+        "name": "v21_supp_L3_a4_b32",
+        "sha256": "d03b9298ccf688918fb10cb534923634391eebb2f40600202dcde947ba6e1124",
+        "spins": 209,
+        "min_coeff": -121,
+        "max_coeff": 13,
+        "int64_precheck_ok": true,
+        "int8_precheck_ok": true
+      },
+      {
+        "name": "v21_supp_L2_a3_b28_x4",
+        "sha256": "aa21015fd4f04799bb599d0a1aa652a9b0eac5aa134db1645e5bd0e215a6793d",
+        "spins": 209,
+        "min_coeff": -112,
+        "max_coeff": 44,
+        "int64_precheck_ok": true,
+        "int8_precheck_ok": false
+      },
+      {
+        "name": "v21_supp_vcap002_L2",
+        "sha256": "ac04c3fb4ad59edd4da8624fc91d0078045af216877156d70b111666bc006639",
+        "spins": 209,
+        "min_coeff": -90,
+        "max_coeff": 120,
+        "int64_precheck_ok": true,
+        "int8_precheck_ok": true
+      }
+    ]
+  }
+}
