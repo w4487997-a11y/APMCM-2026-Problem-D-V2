@@ -1,0 +1,7 @@
+layer,configuration,evidence,raw_v_hat_gap,feasible_rate,raw_hit_rate
+sampling,float,solver_summary.json,0.014770036415085954,0.04401041666666667,0.0
+sampling,direct_int8,solver_summary.json,,0.0,0.0
+sampling,certified_int8,solver_summary.json,0.0,0.054427083333333334,0.00026041666666666666
+surrogate,Q3,experiments/q1_random_search_03/REPORT.md,,,
+mapping,Q3,q3_energy_audit.json,0.0,,
+precision,Q3,precision_sweep.csv,,,

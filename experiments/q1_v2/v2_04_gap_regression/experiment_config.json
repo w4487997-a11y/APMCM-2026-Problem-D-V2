@@ -1,0 +1,526 @@
+{
+  "stage": "V2-04",
+  "external_compliance_status": "LOW_RISK_PENDING_OFFICIAL_CONFIRMATION",
+  "train": {
+    "file": "02_castelli_train.csv",
+    "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "rows": 11256
+  },
+  "splits_sha256": "072dff2bcc81717e90449869a85b7d95ee2391bacc747fce40876da697ce24f1",
+  "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "hist_params_base": {
+    "learning_rate": 0.075,
+    "max_iter": 180,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "experiments": [
+    {
+      "name": "F0__base",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "base",
+      "mode": "std",
+      "reg_params": null
+    },
+    {
+      "name": "F0__G1_leaf5",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G1_leaf5",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F0__G2_leaf10",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G2_leaf10",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F0__G3_l1_base",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G3_l1_base",
+      "mode": "std",
+      "reg_params": {
+        "loss": "absolute_error"
+      }
+    },
+    {
+      "name": "F0__G4_l1_leaf5",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G4_l1_leaf5",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5,
+        "loss": "absolute_error"
+      }
+    },
+    {
+      "name": "F0__G5_log1p_smear",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G5_log1p_smear",
+      "mode": "log1p_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F0__G6_add_smear_base",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G6_add_smear_base",
+      "mode": "add_smear",
+      "reg_params": null
+    },
+    {
+      "name": "F0__G7_leaf5_add_smear",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G7_leaf5_add_smear",
+      "mode": "add_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F0__G8_direct_gpen_base",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G8_direct_gpen_base",
+      "mode": "direct_gpen",
+      "reg_params": null
+    },
+    {
+      "name": "F0__G9_leaf5_hetero_smear",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "G9_leaf5_hetero_smear",
+      "mode": "hetero_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-A__base",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "base",
+      "mode": "std",
+      "reg_params": null
+    },
+    {
+      "name": "F2-A__G1_leaf5",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G1_leaf5",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-A__G2_leaf10",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G2_leaf10",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F2-A__G3_l1_base",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G3_l1_base",
+      "mode": "std",
+      "reg_params": {
+        "loss": "absolute_error"
+      }
+    },
+    {
+      "name": "F2-A__G4_l1_leaf5",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G4_l1_leaf5",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5,
+        "loss": "absolute_error"
+      }
+    },
+    {
+      "name": "F2-A__G5_log1p_smear",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G5_log1p_smear",
+      "mode": "log1p_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-A__G6_add_smear_base",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G6_add_smear_base",
+      "mode": "add_smear",
+      "reg_params": null
+    },
+    {
+      "name": "F2-A__G7_leaf5_add_smear",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G7_leaf5_add_smear",
+      "mode": "add_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-A__G8_direct_gpen_base",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G8_direct_gpen_base",
+      "mode": "direct_gpen",
+      "reg_params": null
+    },
+    {
+      "name": "F2-A__G9_leaf5_hetero_smear",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "G9_leaf5_hetero_smear",
+      "mode": "hetero_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-C__base",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "base",
+      "mode": "std",
+      "reg_params": null
+    },
+    {
+      "name": "F2-C__G1_leaf5",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G1_leaf5",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-C__G2_leaf10",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G2_leaf10",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F2-C__G3_l1_base",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G3_l1_base",
+      "mode": "std",
+      "reg_params": {
+        "loss": "absolute_error"
+      }
+    },
+    {
+      "name": "F2-C__G4_l1_leaf5",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G4_l1_leaf5",
+      "mode": "std",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5,
+        "loss": "absolute_error"
+      }
+    },
+    {
+      "name": "F2-C__G5_log1p_smear",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G5_log1p_smear",
+      "mode": "log1p_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-C__G6_add_smear_base",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G6_add_smear_base",
+      "mode": "add_smear",
+      "reg_params": null
+    },
+    {
+      "name": "F2-C__G7_leaf5_add_smear",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G7_leaf5_add_smear",
+      "mode": "add_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-C__G8_direct_gpen_base",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G8_direct_gpen_base",
+      "mode": "direct_gpen",
+      "reg_params": null
+    },
+    {
+      "name": "F2-C__G9_leaf5_hetero_smear",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "G9_leaf5_hetero_smear",
+      "mode": "hetero_smear",
+      "reg_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    }
+  ],
+  "baseline_pairs": [
+    [
+      "F0__base",
+      "F0__G1_leaf5"
+    ],
+    [
+      "F0__base",
+      "F0__G2_leaf10"
+    ],
+    [
+      "F0__base",
+      "F0__G3_l1_base"
+    ],
+    [
+      "F0__base",
+      "F0__G4_l1_leaf5"
+    ],
+    [
+      "F0__base",
+      "F0__G5_log1p_smear"
+    ],
+    [
+      "F0__base",
+      "F0__G6_add_smear_base"
+    ],
+    [
+      "F0__base",
+      "F0__G7_leaf5_add_smear"
+    ],
+    [
+      "F0__base",
+      "F0__G8_direct_gpen_base"
+    ],
+    [
+      "F0__base",
+      "F0__G9_leaf5_hetero_smear"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G1_leaf5"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G2_leaf10"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G3_l1_base"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G4_l1_leaf5"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G5_log1p_smear"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G6_add_smear_base"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G7_leaf5_add_smear"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G8_direct_gpen_base"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__G9_leaf5_hetero_smear"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G1_leaf5"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G2_leaf10"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G3_l1_base"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G4_l1_leaf5"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G5_log1p_smear"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G6_add_smear_base"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G7_leaf5_add_smear"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G8_direct_gpen_base"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__G9_leaf5_hetero_smear"
+    ]
+  ],
+  "bootstrap_draws": 1000,
+  "elapsed_seconds": 3239.56,
+  "design_note": "Single-factor gap_positive ablations (capacity, L1, log1p smear, additive/heteroscedastic Duan smearing, direct gap_penalty) with other heads locked per base.",
+  "feature_bases": [
+    "F0",
+    "F2-A",
+    "F2-C"
+  ]
+}

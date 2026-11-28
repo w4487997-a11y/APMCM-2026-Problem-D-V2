@@ -1,0 +1,1214 @@
+{
+  "pool": "12",
+  "model_version": "q23_v2_planc_a1_single",
+  "variables": [
+    {
+      "index": 0,
+      "group": "U",
+      "A": "Ag",
+      "X": "O3"
+    },
+    {
+      "index": 1,
+      "group": "U",
+      "A": "Ag",
+      "X": "NO2"
+    },
+    {
+      "index": 2,
+      "group": "U",
+      "A": "Ag",
+      "X": "FO2"
+    },
+    {
+      "index": 3,
+      "group": "U",
+      "A": "Al",
+      "X": "O3"
+    },
+    {
+      "index": 4,
+      "group": "U",
+      "A": "Al",
+      "X": "NO2"
+    },
+    {
+      "index": 5,
+      "group": "U",
+      "A": "Al",
+      "X": "FO2"
+    },
+    {
+      "index": 6,
+      "group": "U",
+      "A": "As",
+      "X": "O3"
+    },
+    {
+      "index": 7,
+      "group": "U",
+      "A": "As",
+      "X": "NO2"
+    },
+    {
+      "index": 8,
+      "group": "U",
+      "A": "As",
+      "X": "FO2"
+    },
+    {
+      "index": 9,
+      "group": "U",
+      "A": "Au",
+      "X": "O3"
+    },
+    {
+      "index": 10,
+      "group": "U",
+      "A": "Au",
+      "X": "NO2"
+    },
+    {
+      "index": 11,
+      "group": "U",
+      "A": "Au",
+      "X": "FO2"
+    },
+    {
+      "index": 12,
+      "group": "U",
+      "A": "B",
+      "X": "O3"
+    },
+    {
+      "index": 13,
+      "group": "U",
+      "A": "B",
+      "X": "NO2"
+    },
+    {
+      "index": 14,
+      "group": "U",
+      "A": "B",
+      "X": "FO2"
+    },
+    {
+      "index": 15,
+      "group": "U",
+      "A": "Ba",
+      "X": "O3"
+    },
+    {
+      "index": 16,
+      "group": "U",
+      "A": "Ba",
+      "X": "NO2"
+    },
+    {
+      "index": 17,
+      "group": "U",
+      "A": "Ba",
+      "X": "FO2"
+    },
+    {
+      "index": 18,
+      "group": "U",
+      "A": "Be",
+      "X": "O3"
+    },
+    {
+      "index": 19,
+      "group": "U",
+      "A": "Be",
+      "X": "NO2"
+    },
+    {
+      "index": 20,
+      "group": "U",
+      "A": "Be",
+      "X": "FO2"
+    },
+    {
+      "index": 21,
+      "group": "U",
+      "A": "Bi",
+      "X": "O3"
+    },
+    {
+      "index": 22,
+      "group": "U",
+      "A": "Bi",
+      "X": "NO2"
+    },
+    {
+      "index": 23,
+      "group": "U",
+      "A": "Bi",
+      "X": "FO2"
+    },
+    {
+      "index": 24,
+      "group": "U",
+      "A": "Ca",
+      "X": "O3"
+    },
+    {
+      "index": 25,
+      "group": "U",
+      "A": "Ca",
+      "X": "NO2"
+    },
+    {
+      "index": 26,
+      "group": "U",
+      "A": "Ca",
+      "X": "FO2"
+    },
+    {
+      "index": 27,
+      "group": "U",
+      "A": "Cd",
+      "X": "O3"
+    },
+    {
+      "index": 28,
+      "group": "U",
+      "A": "Cd",
+      "X": "NO2"
+    },
+    {
+      "index": 29,
+      "group": "U",
+      "A": "Cd",
+      "X": "FO2"
+    },
+    {
+      "index": 30,
+      "group": "U",
+      "A": "Co",
+      "X": "O3"
+    },
+    {
+      "index": 31,
+      "group": "U",
+      "A": "Co",
+      "X": "NO2"
+    },
+    {
+      "index": 32,
+      "group": "U",
+      "A": "Co",
+      "X": "FO2"
+    },
+    {
+      "index": 33,
+      "group": "U",
+      "A": "Cr",
+      "X": "O3"
+    },
+    {
+      "index": 34,
+      "group": "U",
+      "A": "Cr",
+      "X": "NO2"
+    },
+    {
+      "index": 35,
+      "group": "U",
+      "A": "Cr",
+      "X": "FO2"
+    },
+    {
+      "index": 36,
+      "group": "U",
+      "A": "Cs",
+      "X": "O3"
+    },
+    {
+      "index": 37,
+      "group": "U",
+      "A": "Cs",
+      "X": "NO2"
+    },
+    {
+      "index": 38,
+      "group": "U",
+      "A": "Cs",
+      "X": "FO2"
+    },
+    {
+      "index": 39,
+      "group": "U",
+      "A": "Cu",
+      "X": "O3"
+    },
+    {
+      "index": 40,
+      "group": "U",
+      "A": "Cu",
+      "X": "NO2"
+    },
+    {
+      "index": 41,
+      "group": "U",
+      "A": "Cu",
+      "X": "FO2"
+    },
+    {
+      "index": 42,
+      "group": "U",
+      "A": "Fe",
+      "X": "O3"
+    },
+    {
+      "index": 43,
+      "group": "U",
+      "A": "Fe",
+      "X": "NO2"
+    },
+    {
+      "index": 44,
+      "group": "U",
+      "A": "Fe",
+      "X": "FO2"
+    },
+    {
+      "index": 45,
+      "group": "U",
+      "A": "Ga",
+      "X": "O3"
+    },
+    {
+      "index": 46,
+      "group": "U",
+      "A": "Ga",
+      "X": "NO2"
+    },
+    {
+      "index": 47,
+      "group": "U",
+      "A": "Ga",
+      "X": "FO2"
+    },
+    {
+      "index": 48,
+      "group": "U",
+      "A": "Ge",
+      "X": "O3"
+    },
+    {
+      "index": 49,
+      "group": "U",
+      "A": "Ge",
+      "X": "NO2"
+    },
+    {
+      "index": 50,
+      "group": "U",
+      "A": "Ge",
+      "X": "FO2"
+    },
+    {
+      "index": 51,
+      "group": "U",
+      "A": "Hf",
+      "X": "O3"
+    },
+    {
+      "index": 52,
+      "group": "U",
+      "A": "Hf",
+      "X": "NO2"
+    },
+    {
+      "index": 53,
+      "group": "U",
+      "A": "Hf",
+      "X": "FO2"
+    },
+    {
+      "index": 54,
+      "group": "U",
+      "A": "Hg",
+      "X": "O3"
+    },
+    {
+      "index": 55,
+      "group": "U",
+      "A": "Hg",
+      "X": "NO2"
+    },
+    {
+      "index": 56,
+      "group": "U",
+      "A": "Hg",
+      "X": "FO2"
+    },
+    {
+      "index": 57,
+      "group": "U",
+      "A": "In",
+      "X": "O3"
+    },
+    {
+      "index": 58,
+      "group": "U",
+      "A": "In",
+      "X": "NO2"
+    },
+    {
+      "index": 59,
+      "group": "U",
+      "A": "In",
+      "X": "FO2"
+    },
+    {
+      "index": 60,
+      "group": "U",
+      "A": "Ir",
+      "X": "O3"
+    },
+    {
+      "index": 61,
+      "group": "U",
+      "A": "Ir",
+      "X": "NO2"
+    },
+    {
+      "index": 62,
+      "group": "U",
+      "A": "Ir",
+      "X": "FO2"
+    },
+    {
+      "index": 63,
+      "group": "U",
+      "A": "K",
+      "X": "O3"
+    },
+    {
+      "index": 64,
+      "group": "U",
+      "A": "K",
+      "X": "NO2"
+    },
+    {
+      "index": 65,
+      "group": "U",
+      "A": "K",
+      "X": "FO2"
+    },
+    {
+      "index": 66,
+      "group": "U",
+      "A": "La",
+      "X": "O3"
+    },
+    {
+      "index": 67,
+      "group": "U",
+      "A": "La",
+      "X": "NO2"
+    },
+    {
+      "index": 68,
+      "group": "U",
+      "A": "La",
+      "X": "FO2"
+    },
+    {
+      "index": 69,
+      "group": "U",
+      "A": "Li",
+      "X": "O3"
+    },
+    {
+      "index": 70,
+      "group": "U",
+      "A": "Li",
+      "X": "NO2"
+    },
+    {
+      "index": 71,
+      "group": "U",
+      "A": "Li",
+      "X": "FO2"
+    },
+    {
+      "index": 72,
+      "group": "U",
+      "A": "Mg",
+      "X": "O3"
+    },
+    {
+      "index": 73,
+      "group": "U",
+      "A": "Mg",
+      "X": "NO2"
+    },
+    {
+      "index": 74,
+      "group": "U",
+      "A": "Mg",
+      "X": "FO2"
+    },
+    {
+      "index": 75,
+      "group": "U",
+      "A": "Mn",
+      "X": "O3"
+    },
+    {
+      "index": 76,
+      "group": "U",
+      "A": "Mn",
+      "X": "NO2"
+    },
+    {
+      "index": 77,
+      "group": "U",
+      "A": "Mn",
+      "X": "FO2"
+    },
+    {
+      "index": 78,
+      "group": "U",
+      "A": "Mo",
+      "X": "O3"
+    },
+    {
+      "index": 79,
+      "group": "U",
+      "A": "Mo",
+      "X": "NO2"
+    },
+    {
+      "index": 80,
+      "group": "U",
+      "A": "Mo",
+      "X": "FO2"
+    },
+    {
+      "index": 81,
+      "group": "U",
+      "A": "Na",
+      "X": "O3"
+    },
+    {
+      "index": 82,
+      "group": "U",
+      "A": "Na",
+      "X": "NO2"
+    },
+    {
+      "index": 83,
+      "group": "U",
+      "A": "Na",
+      "X": "FO2"
+    },
+    {
+      "index": 84,
+      "group": "U",
+      "A": "Nb",
+      "X": "O3"
+    },
+    {
+      "index": 85,
+      "group": "U",
+      "A": "Nb",
+      "X": "NO2"
+    },
+    {
+      "index": 86,
+      "group": "U",
+      "A": "Nb",
+      "X": "FO2"
+    },
+    {
+      "index": 87,
+      "group": "U",
+      "A": "Ni",
+      "X": "O3"
+    },
+    {
+      "index": 88,
+      "group": "U",
+      "A": "Ni",
+      "X": "NO2"
+    },
+    {
+      "index": 89,
+      "group": "U",
+      "A": "Ni",
+      "X": "FO2"
+    },
+    {
+      "index": 90,
+      "group": "U",
+      "A": "Os",
+      "X": "O3"
+    },
+    {
+      "index": 91,
+      "group": "U",
+      "A": "Os",
+      "X": "NO2"
+    },
+    {
+      "index": 92,
+      "group": "U",
+      "A": "Os",
+      "X": "FO2"
+    },
+    {
+      "index": 93,
+      "group": "U",
+      "A": "Pb",
+      "X": "O3"
+    },
+    {
+      "index": 94,
+      "group": "U",
+      "A": "Pb",
+      "X": "NO2"
+    },
+    {
+      "index": 95,
+      "group": "U",
+      "A": "Pb",
+      "X": "FO2"
+    },
+    {
+      "index": 96,
+      "group": "U",
+      "A": "Pd",
+      "X": "O3"
+    },
+    {
+      "index": 97,
+      "group": "U",
+      "A": "Pd",
+      "X": "NO2"
+    },
+    {
+      "index": 98,
+      "group": "U",
+      "A": "Pd",
+      "X": "FO2"
+    },
+    {
+      "index": 99,
+      "group": "U",
+      "A": "Pt",
+      "X": "O3"
+    },
+    {
+      "index": 100,
+      "group": "U",
+      "A": "Pt",
+      "X": "NO2"
+    },
+    {
+      "index": 101,
+      "group": "U",
+      "A": "Pt",
+      "X": "FO2"
+    },
+    {
+      "index": 102,
+      "group": "U",
+      "A": "Rb",
+      "X": "O3"
+    },
+    {
+      "index": 103,
+      "group": "U",
+      "A": "Rb",
+      "X": "NO2"
+    },
+    {
+      "index": 104,
+      "group": "U",
+      "A": "Rb",
+      "X": "FO2"
+    },
+    {
+      "index": 105,
+      "group": "U",
+      "A": "Re",
+      "X": "O3"
+    },
+    {
+      "index": 106,
+      "group": "U",
+      "A": "Re",
+      "X": "NO2"
+    },
+    {
+      "index": 107,
+      "group": "U",
+      "A": "Re",
+      "X": "FO2"
+    },
+    {
+      "index": 108,
+      "group": "U",
+      "A": "Rh",
+      "X": "O3"
+    },
+    {
+      "index": 109,
+      "group": "U",
+      "A": "Rh",
+      "X": "NO2"
+    },
+    {
+      "index": 110,
+      "group": "U",
+      "A": "Rh",
+      "X": "FO2"
+    },
+    {
+      "index": 111,
+      "group": "U",
+      "A": "Ru",
+      "X": "O3"
+    },
+    {
+      "index": 112,
+      "group": "U",
+      "A": "Ru",
+      "X": "NO2"
+    },
+    {
+      "index": 113,
+      "group": "U",
+      "A": "Ru",
+      "X": "FO2"
+    },
+    {
+      "index": 114,
+      "group": "U",
+      "A": "Sb",
+      "X": "O3"
+    },
+    {
+      "index": 115,
+      "group": "U",
+      "A": "Sb",
+      "X": "NO2"
+    },
+    {
+      "index": 116,
+      "group": "U",
+      "A": "Sb",
+      "X": "FO2"
+    },
+    {
+      "index": 117,
+      "group": "U",
+      "A": "Sc",
+      "X": "O3"
+    },
+    {
+      "index": 118,
+      "group": "U",
+      "A": "Sc",
+      "X": "NO2"
+    },
+    {
+      "index": 119,
+      "group": "U",
+      "A": "Sc",
+      "X": "FO2"
+    },
+    {
+      "index": 120,
+      "group": "U",
+      "A": "Si",
+      "X": "O3"
+    },
+    {
+      "index": 121,
+      "group": "U",
+      "A": "Si",
+      "X": "NO2"
+    },
+    {
+      "index": 122,
+      "group": "U",
+      "A": "Si",
+      "X": "FO2"
+    },
+    {
+      "index": 123,
+      "group": "U",
+      "A": "Sn",
+      "X": "O3"
+    },
+    {
+      "index": 124,
+      "group": "U",
+      "A": "Sn",
+      "X": "NO2"
+    },
+    {
+      "index": 125,
+      "group": "U",
+      "A": "Sn",
+      "X": "FO2"
+    },
+    {
+      "index": 126,
+      "group": "U",
+      "A": "Sr",
+      "X": "O3"
+    },
+    {
+      "index": 127,
+      "group": "U",
+      "A": "Sr",
+      "X": "NO2"
+    },
+    {
+      "index": 128,
+      "group": "U",
+      "A": "Sr",
+      "X": "FO2"
+    },
+    {
+      "index": 129,
+      "group": "U",
+      "A": "Ta",
+      "X": "O3"
+    },
+    {
+      "index": 130,
+      "group": "U",
+      "A": "Ta",
+      "X": "NO2"
+    },
+    {
+      "index": 131,
+      "group": "U",
+      "A": "Ta",
+      "X": "FO2"
+    },
+    {
+      "index": 132,
+      "group": "U",
+      "A": "Te",
+      "X": "O3"
+    },
+    {
+      "index": 133,
+      "group": "U",
+      "A": "Te",
+      "X": "NO2"
+    },
+    {
+      "index": 134,
+      "group": "U",
+      "A": "Te",
+      "X": "FO2"
+    },
+    {
+      "index": 135,
+      "group": "U",
+      "A": "Ti",
+      "X": "O3"
+    },
+    {
+      "index": 136,
+      "group": "U",
+      "A": "Ti",
+      "X": "NO2"
+    },
+    {
+      "index": 137,
+      "group": "U",
+      "A": "Ti",
+      "X": "FO2"
+    },
+    {
+      "index": 138,
+      "group": "U",
+      "A": "Tl",
+      "X": "O3"
+    },
+    {
+      "index": 139,
+      "group": "U",
+      "A": "Tl",
+      "X": "NO2"
+    },
+    {
+      "index": 140,
+      "group": "U",
+      "A": "Tl",
+      "X": "FO2"
+    },
+    {
+      "index": 141,
+      "group": "U",
+      "A": "V",
+      "X": "O3"
+    },
+    {
+      "index": 142,
+      "group": "U",
+      "A": "V",
+      "X": "NO2"
+    },
+    {
+      "index": 143,
+      "group": "U",
+      "A": "V",
+      "X": "FO2"
+    },
+    {
+      "index": 144,
+      "group": "U",
+      "A": "W",
+      "X": "O3"
+    },
+    {
+      "index": 145,
+      "group": "U",
+      "A": "W",
+      "X": "NO2"
+    },
+    {
+      "index": 146,
+      "group": "U",
+      "A": "W",
+      "X": "FO2"
+    },
+    {
+      "index": 147,
+      "group": "U",
+      "A": "Y",
+      "X": "O3"
+    },
+    {
+      "index": 148,
+      "group": "U",
+      "A": "Y",
+      "X": "NO2"
+    },
+    {
+      "index": 149,
+      "group": "U",
+      "A": "Y",
+      "X": "FO2"
+    },
+    {
+      "index": 150,
+      "group": "U",
+      "A": "Zn",
+      "X": "O3"
+    },
+    {
+      "index": 151,
+      "group": "U",
+      "A": "Zn",
+      "X": "NO2"
+    },
+    {
+      "index": 152,
+      "group": "U",
+      "A": "Zn",
+      "X": "FO2"
+    },
+    {
+      "index": 153,
+      "group": "U",
+      "A": "Zr",
+      "X": "O3"
+    },
+    {
+      "index": 154,
+      "group": "U",
+      "A": "Zr",
+      "X": "NO2"
+    },
+    {
+      "index": 155,
+      "group": "U",
+      "A": "Zr",
+      "X": "FO2"
+    },
+    {
+      "index": 156,
+      "group": "B",
+      "B": "Ag"
+    },
+    {
+      "index": 157,
+      "group": "B",
+      "B": "Al"
+    },
+    {
+      "index": 158,
+      "group": "B",
+      "B": "As"
+    },
+    {
+      "index": 159,
+      "group": "B",
+      "B": "Au"
+    },
+    {
+      "index": 160,
+      "group": "B",
+      "B": "B"
+    },
+    {
+      "index": 161,
+      "group": "B",
+      "B": "Ba"
+    },
+    {
+      "index": 162,
+      "group": "B",
+      "B": "Be"
+    },
+    {
+      "index": 163,
+      "group": "B",
+      "B": "Bi"
+    },
+    {
+      "index": 164,
+      "group": "B",
+      "B": "Ca"
+    },
+    {
+      "index": 165,
+      "group": "B",
+      "B": "Cd"
+    },
+    {
+      "index": 166,
+      "group": "B",
+      "B": "Co"
+    },
+    {
+      "index": 167,
+      "group": "B",
+      "B": "Cr"
+    },
+    {
+      "index": 168,
+      "group": "B",
+      "B": "Cs"
+    },
+    {
+      "index": 169,
+      "group": "B",
+      "B": "Cu"
+    },
+    {
+      "index": 170,
+      "group": "B",
+      "B": "Fe"
+    },
+    {
+      "index": 171,
+      "group": "B",
+      "B": "Ga"
+    },
+    {
+      "index": 172,
+      "group": "B",
+      "B": "Ge"
+    },
+    {
+      "index": 173,
+      "group": "B",
+      "B": "Hf"
+    },
+    {
+      "index": 174,
+      "group": "B",
+      "B": "Hg"
+    },
+    {
+      "index": 175,
+      "group": "B",
+      "B": "In"
+    },
+    {
+      "index": 176,
+      "group": "B",
+      "B": "Ir"
+    },
+    {
+      "index": 177,
+      "group": "B",
+      "B": "K"
+    },
+    {
+      "index": 178,
+      "group": "B",
+      "B": "La"
+    },
+    {
+      "index": 179,
+      "group": "B",
+      "B": "Li"
+    },
+    {
+      "index": 180,
+      "group": "B",
+      "B": "Mg"
+    },
+    {
+      "index": 181,
+      "group": "B",
+      "B": "Mn"
+    },
+    {
+      "index": 182,
+      "group": "B",
+      "B": "Mo"
+    },
+    {
+      "index": 183,
+      "group": "B",
+      "B": "Na"
+    },
+    {
+      "index": 184,
+      "group": "B",
+      "B": "Nb"
+    },
+    {
+      "index": 185,
+      "group": "B",
+      "B": "Ni"
+    },
+    {
+      "index": 186,
+      "group": "B",
+      "B": "Os"
+    },
+    {
+      "index": 187,
+      "group": "B",
+      "B": "Pb"
+    },
+    {
+      "index": 188,
+      "group": "B",
+      "B": "Pd"
+    },
+    {
+      "index": 189,
+      "group": "B",
+      "B": "Pt"
+    },
+    {
+      "index": 190,
+      "group": "B",
+      "B": "Rb"
+    },
+    {
+      "index": 191,
+      "group": "B",
+      "B": "Re"
+    },
+    {
+      "index": 192,
+      "group": "B",
+      "B": "Rh"
+    },
+    {
+      "index": 193,
+      "group": "B",
+      "B": "Ru"
+    },
+    {
+      "index": 194,
+      "group": "B",
+      "B": "Sb"
+    },
+    {
+      "index": 195,
+      "group": "B",
+      "B": "Sc"
+    },
+    {
+      "index": 196,
+      "group": "B",
+      "B": "Si"
+    },
+    {
+      "index": 197,
+      "group": "B",
+      "B": "Sn"
+    },
+    {
+      "index": 198,
+      "group": "B",
+      "B": "Sr"
+    },
+    {
+      "index": 199,
+      "group": "B",
+      "B": "Ta"
+    },
+    {
+      "index": 200,
+      "group": "B",
+      "B": "Te"
+    },
+    {
+      "index": 201,
+      "group": "B",
+      "B": "Ti"
+    },
+    {
+      "index": 202,
+      "group": "B",
+      "B": "Tl"
+    },
+    {
+      "index": 203,
+      "group": "B",
+      "B": "V"
+    },
+    {
+      "index": 204,
+      "group": "B",
+      "B": "W"
+    },
+    {
+      "index": 205,
+      "group": "B",
+      "B": "Y"
+    },
+    {
+      "index": 206,
+      "group": "B",
+      "B": "Zn"
+    },
+    {
+      "index": 207,
+      "group": "B",
+      "B": "Zr"
+    }
+  ],
+  "groups": {
+    "U": 156,
+    "B": 52
+  },
+  "Q": "upper triangular, E=x.T@Q@x+offset",
+  "offset": 4.0,
+  "scaling": {
+    "lo": 0.009565385484930964,
+    "hi": 56.68395092376688,
+    "illegal": 2.0,
+    "illegal_raw_placeholder": 0.0
+  }
+}

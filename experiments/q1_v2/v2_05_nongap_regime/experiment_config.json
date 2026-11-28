@@ -1,0 +1,514 @@
+{
+  "stage": "V2-05",
+  "external_compliance_status": "LOW_RISK_PENDING_OFFICIAL_CONFIRMATION",
+  "train": {
+    "file": "02_castelli_train.csv",
+    "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "rows": 11256
+  },
+  "splits_sha256": "072dff2bcc81717e90449869a85b7d95ee2391bacc747fce40876da697ce24f1",
+  "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "hist_params_base": {
+    "learning_rate": 0.075,
+    "max_iter": 180,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "experiments": [
+    {
+      "name": "F0__base",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "base",
+      "kind": "base"
+    },
+    {
+      "name": "F0__N1_regime_lin_leaf10",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "N1_regime_lin_leaf10",
+      "kind": "regime_lin",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F0__N2_regime_lin_leaf5",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "N2_regime_lin_leaf5",
+      "kind": "regime_lin",
+      "pos_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F0__N3_regime_mix_leaf10",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "N3_regime_mix_leaf10",
+      "kind": "regime_mix",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F0__N4_regime_mix_leaf5",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "N4_regime_mix_leaf5",
+      "kind": "regime_mix",
+      "pos_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F0__N5_midgap_recon_leaf10",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "N5_midgap_recon_leaf10",
+      "kind": "midgap_recon",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F0__N6_cbm_vbm_deep",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "N6_cbm_vbm_deep",
+      "kind": "pooled_band_deep",
+      "band_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F0__N7_eform_deep",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "N7_eform_deep",
+      "kind": "eform_custom",
+      "eform_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F0__N8_eform_l1_deep",
+      "base_name": "F0",
+      "phys_group": null,
+      "use_categorical": true,
+      "tag": "N8_eform_l1_deep",
+      "kind": "eform_custom",
+      "eform_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5,
+        "loss": "absolute_error"
+      }
+    },
+    {
+      "name": "F2-A__base",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "base",
+      "kind": "base"
+    },
+    {
+      "name": "F2-A__N1_regime_lin_leaf10",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "N1_regime_lin_leaf10",
+      "kind": "regime_lin",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F2-A__N2_regime_lin_leaf5",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "N2_regime_lin_leaf5",
+      "kind": "regime_lin",
+      "pos_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-A__N3_regime_mix_leaf10",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "N3_regime_mix_leaf10",
+      "kind": "regime_mix",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F2-A__N4_regime_mix_leaf5",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "N4_regime_mix_leaf5",
+      "kind": "regime_mix",
+      "pos_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-A__N5_midgap_recon_leaf10",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "N5_midgap_recon_leaf10",
+      "kind": "midgap_recon",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F2-A__N6_cbm_vbm_deep",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "N6_cbm_vbm_deep",
+      "kind": "pooled_band_deep",
+      "band_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-A__N7_eform_deep",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "N7_eform_deep",
+      "kind": "eform_custom",
+      "eform_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-A__N8_eform_l1_deep",
+      "base_name": "F2-A",
+      "phys_group": "A",
+      "use_categorical": true,
+      "tag": "N8_eform_l1_deep",
+      "kind": "eform_custom",
+      "eform_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5,
+        "loss": "absolute_error"
+      }
+    },
+    {
+      "name": "F2-C__base",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "base",
+      "kind": "base"
+    },
+    {
+      "name": "F2-C__N1_regime_lin_leaf10",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "N1_regime_lin_leaf10",
+      "kind": "regime_lin",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F2-C__N2_regime_lin_leaf5",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "N2_regime_lin_leaf5",
+      "kind": "regime_lin",
+      "pos_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-C__N3_regime_mix_leaf10",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "N3_regime_mix_leaf10",
+      "kind": "regime_mix",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F2-C__N4_regime_mix_leaf5",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "N4_regime_mix_leaf5",
+      "kind": "regime_mix",
+      "pos_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-C__N5_midgap_recon_leaf10",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "N5_midgap_recon_leaf10",
+      "kind": "midgap_recon",
+      "pos_params": {
+        "min_samples_leaf": 10,
+        "max_leaf_nodes": 31,
+        "max_iter": 250,
+        "learning_rate": 0.06,
+        "l2_regularization": 1.0
+      }
+    },
+    {
+      "name": "F2-C__N6_cbm_vbm_deep",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "N6_cbm_vbm_deep",
+      "kind": "pooled_band_deep",
+      "band_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-C__N7_eform_deep",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "N7_eform_deep",
+      "kind": "eform_custom",
+      "eform_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5
+      }
+    },
+    {
+      "name": "F2-C__N8_eform_l1_deep",
+      "base_name": "F2-C",
+      "phys_group": "C",
+      "use_categorical": true,
+      "tag": "N8_eform_l1_deep",
+      "kind": "eform_custom",
+      "eform_params": {
+        "min_samples_leaf": 5,
+        "max_leaf_nodes": 63,
+        "max_iter": 300,
+        "learning_rate": 0.05,
+        "l2_regularization": 0.5,
+        "loss": "absolute_error"
+      }
+    }
+  ],
+  "baseline_pairs": [
+    [
+      "F0__base",
+      "F0__N1_regime_lin_leaf10"
+    ],
+    [
+      "F0__base",
+      "F0__N2_regime_lin_leaf5"
+    ],
+    [
+      "F0__base",
+      "F0__N3_regime_mix_leaf10"
+    ],
+    [
+      "F0__base",
+      "F0__N4_regime_mix_leaf5"
+    ],
+    [
+      "F0__base",
+      "F0__N5_midgap_recon_leaf10"
+    ],
+    [
+      "F0__base",
+      "F0__N6_cbm_vbm_deep"
+    ],
+    [
+      "F0__base",
+      "F0__N7_eform_deep"
+    ],
+    [
+      "F0__base",
+      "F0__N8_eform_l1_deep"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__N1_regime_lin_leaf10"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__N2_regime_lin_leaf5"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__N3_regime_mix_leaf10"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__N4_regime_mix_leaf5"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__N5_midgap_recon_leaf10"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__N6_cbm_vbm_deep"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__N7_eform_deep"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__N8_eform_l1_deep"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__N1_regime_lin_leaf10"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__N2_regime_lin_leaf5"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__N3_regime_mix_leaf10"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__N4_regime_mix_leaf5"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__N5_midgap_recon_leaf10"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__N6_cbm_vbm_deep"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__N7_eform_deep"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__N8_eform_l1_deep"
+    ]
+  ],
+  "bootstrap_draws": 1000,
+  "elapsed_seconds": 3263.78,
+  "design_note": "Single-factor cbm/vbm two-regime decomposition, band-edge midgap physics identity, and e_form tuning with positive/gap_positive locked per base.",
+  "feature_bases": [
+    "F0",
+    "F2-A",
+    "F2-C"
+  ]
+}

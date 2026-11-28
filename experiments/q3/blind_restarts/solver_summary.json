@@ -1,0 +1,81 @@
+{
+  "backend": "Kaiwu local simulated annealing",
+  "seed_start": 20261157,
+  "pool": "12",
+  "configurations": {
+    "float": {
+      "parameters": {
+        "initial_temperature": 8.0,
+        "cutoff_temperature": 0.001,
+        "alpha": 0.96,
+        "iterations_per_t": 100,
+        "size_limit": 128,
+        "process_num": 1
+      },
+      "runs": 120,
+      "raw_samples": 15360,
+      "legal_samples": 648,
+      "feasible_rate": 0.0421875,
+      "oracle_hits": 0,
+      "hit_rate_all": 0.0,
+      "hit_rate_legal": 0.0,
+      "runs_with_hit": 0,
+      "runs_with_legal_sdk_minimum": 120,
+      "solve_seconds": 11.539206799996464,
+      "verify_decode_seconds": 0.19170839999742384,
+      "best_legal_sdk_sample": {
+        "configuration": "float",
+        "seed": 20261162,
+        "sample_index": 115,
+        "ising_energy": -16629.910291142194,
+        "count_U": 1,
+        "count_B": 1,
+        "legal": true,
+        "id": "12156",
+        "A": "Sr",
+        "B": "Nb",
+        "X": "NO2",
+        "V_hat": 0.017241112598194767,
+        "gap_to_float_oracle": 0.008154944524241774,
+        "hit": false
+      }
+    },
+    "certified_int8": {
+      "parameters": {
+        "initial_temperature": 64.0,
+        "cutoff_temperature": 0.008,
+        "alpha": 0.96,
+        "iterations_per_t": 100,
+        "size_limit": 128,
+        "process_num": 1
+      },
+      "runs": 120,
+      "raw_samples": 15360,
+      "legal_samples": 1017,
+      "feasible_rate": 0.0662109375,
+      "oracle_hits": 2,
+      "hit_rate_all": 0.00013020833333333333,
+      "hit_rate_legal": 0.0019665683382497543,
+      "runs_with_hit": 2,
+      "runs_with_legal_sdk_minimum": 2,
+      "solve_seconds": 12.67521780000152,
+      "verify_decode_seconds": 0.2088588000024174,
+      "best_legal_sdk_sample": {
+        "configuration": "certified_int8",
+        "seed": 20261198,
+        "sample_index": 97,
+        "ising_energy": -14310.0,
+        "count_U": 1,
+        "count_B": 1,
+        "legal": true,
+        "id": "13153",
+        "A": "La",
+        "B": "Ti",
+        "X": "NO2",
+        "V_hat": 0.009086168073952993,
+        "gap_to_float_oracle": 0.0,
+        "hit": true
+      }
+    }
+  }
+}

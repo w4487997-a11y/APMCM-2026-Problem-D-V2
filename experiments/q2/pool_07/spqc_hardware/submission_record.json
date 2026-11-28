@@ -1,0 +1,71 @@
+{
+  "pool": "07",
+  "task_name": "apmcm_d_v2_q2_07",
+  "project_no": null,
+  "task_mode": "optimization",
+  "matrix_path": "experiments/q2/pool_07/ising_hardware_int8.csv",
+  "matrix_sha256": "7691364cd5b04465dd88af9e459c6a0bccfd406f6279ed4030dfe1555e89ea22",
+  "spins": 105,
+  "logical_variables": 104,
+  "reference_spin_index": 104,
+  "submitted_at": "2026-11-28T14:57:03+08:00",
+  "status": "COMPLETED",
+  "task_id": null,
+  "device": null,
+  "events": [
+    {
+      "time": "2026-11-28T14:57:03+08:00",
+      "event": "SUBMIT_INITIATED"
+    },
+    {
+      "time": "2026-11-28T14:57:04+08:00",
+      "event": "SUBMIT_RESPONSE",
+      "status": "计算中",
+      "response_code": "0",
+      "task_id": null,
+      "device": null
+    },
+    {
+      "time": "2026-11-28T14:58:16+08:00",
+      "event": "POLL",
+      "status": "CALCULATING",
+      "response_code": "0",
+      "raw_status": "2002",
+      "has_raw_spins": false
+    },
+    {
+      "time": "2026-11-28T14:59:11+08:00",
+      "event": "POLL",
+      "status": "CALCULATING",
+      "response_code": "0",
+      "raw_status": "2002",
+      "has_raw_spins": false
+    },
+    {
+      "time": "2026-11-28T14:59:43+08:00",
+      "event": "POLL",
+      "status": "COMPLETED",
+      "response_code": "0",
+      "raw_status": "1000",
+      "has_raw_spins": true
+    }
+  ],
+  "last_queried_at": "2026-11-28T14:59:43+08:00",
+  "solve_error": null,
+  "query_error": null,
+  "latest_extracted": {
+    "response_code": "0",
+    "response_msg": "success",
+    "raw_status": "1000",
+    "normalized_status": "COMPLETED",
+    "task_id": null,
+    "device": null,
+    "timing_fields": {
+      "time_consume": "1150.968",
+      "estimated_time": "2026-12-05 14:57:04",
+      "desc": "",
+      "failed_desc": ""
+    }
+  },
+  "completed_at": "2026-11-28T14:59:43+08:00"
+}

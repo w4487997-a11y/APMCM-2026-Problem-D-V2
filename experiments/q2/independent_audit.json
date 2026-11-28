@@ -1,0 +1,78 @@
+{
+  "07": {
+    "status": "PASS",
+    "pool": "07",
+    "model_version": "q23_v2_planc_c5_bag5",
+    "checked_legal_states": 2704,
+    "sdk_int8_preflight": true,
+    "q2_optimum": {
+      "id": "13153",
+      "A": "La",
+      "B": "Ti",
+      "V_hat": 0.009086168073952993
+    },
+    "hardware_format": {
+      "shape": [
+        105,
+        105
+      ],
+      "min_coefficient": -102,
+      "max_coefficient": 0
+    },
+    "sample_checks": {
+      "float": {
+        "checked_sdk_samples": 3840,
+        "legal": 602,
+        "oracle_hits": 0
+      },
+      "direct_int8": {
+        "checked_sdk_samples": 3516,
+        "legal": 410,
+        "oracle_hits": 0
+      },
+      "certified_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 1495,
+        "oracle_hits": 1
+      }
+    }
+  },
+  "11": {
+    "status": "PASS",
+    "pool": "11",
+    "model_version": "q23_v2_planc_c5_bag5",
+    "checked_legal_states": 529,
+    "sdk_int8_preflight": true,
+    "q2_optimum": {
+      "id": "13153",
+      "A": "La",
+      "B": "Ti",
+      "V_hat": 0.009086168073952993
+    },
+    "hardware_format": {
+      "shape": [
+        105,
+        105
+      ],
+      "min_coefficient": -122,
+      "max_coefficient": 0
+    },
+    "sample_checks": {
+      "float": {
+        "checked_sdk_samples": 3840,
+        "legal": 342,
+        "oracle_hits": 1
+      },
+      "direct_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 0,
+        "oracle_hits": 0
+      },
+      "certified_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 108,
+        "oracle_hits": 5
+      }
+    }
+  }
+}

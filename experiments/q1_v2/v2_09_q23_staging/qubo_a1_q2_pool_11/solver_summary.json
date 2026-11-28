@@ -1,0 +1,109 @@
+{
+  "backend": "Kaiwu local simulated annealing",
+  "pool": "11",
+  "seed_start": 20261127,
+  "parameters": {
+    "float": {
+      "initial_temperature": 8.0,
+      "cutoff_temperature": 0.001,
+      "alpha": 0.96,
+      "iterations_per_t": 100,
+      "size_limit": 128,
+      "process_num": 1
+    },
+    "direct_int8": {
+      "initial_temperature": 27.176794578863493,
+      "cutoff_temperature": 0.0033970993223579366,
+      "alpha": 0.96,
+      "iterations_per_t": 100,
+      "size_limit": 128,
+      "process_num": 1
+    },
+    "certified_int8": {
+      "initial_temperature": 64.0,
+      "cutoff_temperature": 0.008,
+      "alpha": 0.96,
+      "iterations_per_t": 100,
+      "size_limit": 128,
+      "process_num": 1
+    }
+  },
+  "summaries": {
+    "float": {
+      "runs": 30,
+      "samples": 3840,
+      "legal_samples": 342,
+      "feasibility_rate": 0.0890625,
+      "oracle_hits": 2,
+      "oracle_hit_rate_all": 0.0005208333333333333,
+      "oracle_hit_rate_legal": 0.005847953216374269,
+      "runs_with_hit": 2,
+      "runs_with_legal_sdk_min_energy": 30,
+      "local_solve_seconds_total": 2.965981799998872,
+      "verification_decode_seconds_total": 0.07422410000094715,
+      "best_legal_sdk_sample": {
+        "pool": "11",
+        "configuration": "float",
+        "seed": 20261133,
+        "sample_index": 109,
+        "ising_energy": -3690.4167697908615,
+        "count_A": 1,
+        "count_B": 1,
+        "one_hot": true,
+        "legal": true,
+        "id": "13153",
+        "A": "La",
+        "B": "Ti",
+        "X": "NO2",
+        "V_hat": 0.009565385484930964,
+        "gap_to_float_oracle": 0.0,
+        "hit_float_oracle": true
+      }
+    },
+    "direct_int8": {
+      "runs": 30,
+      "samples": 3840,
+      "legal_samples": 0,
+      "feasibility_rate": 0.0,
+      "oracle_hits": 0,
+      "oracle_hit_rate_all": 0.0,
+      "oracle_hit_rate_legal": null,
+      "runs_with_hit": 0,
+      "runs_with_legal_sdk_min_energy": 0,
+      "local_solve_seconds_total": 3.020528499998818,
+      "verification_decode_seconds_total": 0.07600219999972069,
+      "best_legal_sdk_sample": null
+    },
+    "certified_int8": {
+      "runs": 30,
+      "samples": 3840,
+      "legal_samples": 133,
+      "feasibility_rate": 0.03463541666666667,
+      "oracle_hits": 5,
+      "oracle_hit_rate_all": 0.0013020833333333333,
+      "oracle_hit_rate_legal": 0.03759398496240601,
+      "runs_with_hit": 5,
+      "runs_with_legal_sdk_min_energy": 5,
+      "local_solve_seconds_total": 3.0483858999998574,
+      "verification_decode_seconds_total": 0.07282189999955335,
+      "best_legal_sdk_sample": {
+        "pool": "11",
+        "configuration": "certified_int8",
+        "seed": 20261127,
+        "sample_index": 112,
+        "ising_energy": -11190.0,
+        "count_A": 1,
+        "count_B": 1,
+        "one_hot": true,
+        "legal": true,
+        "id": "13153",
+        "A": "La",
+        "B": "Ti",
+        "X": "NO2",
+        "V_hat": 0.009565385484930964,
+        "gap_to_float_oracle": 0.0,
+        "hit_float_oracle": true
+      }
+    }
+  }
+}

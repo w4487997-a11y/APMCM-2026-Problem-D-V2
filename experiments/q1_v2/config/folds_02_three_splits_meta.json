@@ -1,0 +1,54 @@
+{
+  "dataset": "02_castelli_train.csv",
+  "rows": 11256,
+  "input_sha256": {
+    "train_csv": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "fold_csv": "bdd78c8c118d7172d1521f1d60cee6fb1c7880e4aa78bc04756bc3274b692775"
+  },
+  "three_split_seeds": [
+    42,
+    1729,
+    31415
+  ],
+  "manifest_csv": "folds_02_three_splits.csv",
+  "manifest_csv_sha256": "072dff2bcc81717e90449869a85b7d95ee2391bacc747fce40876da697ce24f1",
+  "split_diagnostics": {
+    "42": {
+      "source": "folds_02.csv",
+      "ordered_pairs": 1608,
+      "fold_sizes": {
+        "1": 2254,
+        "2": 2254,
+        "3": 2254,
+        "4": 2247,
+        "5": 2247
+      },
+      "missing_train_categories": 0
+    },
+    "1729": {
+      "source": "q1.v12_supplement.group_assignment(seed=1729)",
+      "ordered_pairs": 1608,
+      "fold_sizes": {
+        "1": 2254,
+        "2": 2254,
+        "3": 2254,
+        "4": 2247,
+        "5": 2247
+      },
+      "missing_train_categories": 0
+    },
+    "31415": {
+      "source": "q1.v12_supplement.group_assignment(seed=31415)",
+      "ordered_pairs": 1608,
+      "fold_sizes": {
+        "1": 2254,
+        "2": 2254,
+        "3": 2254,
+        "4": 2247,
+        "5": 2247
+      },
+      "missing_train_categories": 0
+    }
+  },
+  "note": "Three splits resample the same 1,608 ordered (A,B) pairs (~80% fold overlap); not 15 independent experiments."
+}

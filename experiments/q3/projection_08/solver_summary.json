@@ -1,0 +1,62 @@
+{
+  "float": {
+    "config": {
+      "initial_temperature": 8.0,
+      "cutoff_temperature": 0.001,
+      "alpha": 0.96,
+      "iterations_per_t": 100,
+      "size_limit": 128,
+      "process_num": 1
+    },
+    "samples": 3840,
+    "legal": 523,
+    "oracle_hits": 0,
+    "legal_rate": 0.13619791666666667,
+    "best_sample": {
+      "configuration": "float",
+      "seed": 20261148,
+      "sample_index": 87,
+      "ising_energy": -2819.7363475875054,
+      "legal": true,
+      "id": "12156",
+      "A": "Sr",
+      "B": "Nb",
+      "X": "NO2",
+      "raw_V_hat": 0.017241112598194767
+    },
+    "nonzero_ising_couplings": 5775,
+    "matrix_bytes": 93312,
+    "dynamic_range": 621564.9347359007,
+    "solve_seconds": 2.783423199999561
+  },
+  "direct_int8": {
+    "config": {
+      "initial_temperature": 35.928443701738956,
+      "cutoff_temperature": 0.0044910554627173695,
+      "alpha": 0.96,
+      "iterations_per_t": 100,
+      "size_limit": 128,
+      "process_num": 1
+    },
+    "samples": 3575,
+    "legal": 135,
+    "oracle_hits": 0,
+    "legal_rate": 0.03776223776223776,
+    "best_sample": {
+      "configuration": "direct_int8",
+      "seed": 20261147,
+      "sample_index": 101,
+      "ising_energy": -14974.0,
+      "legal": true,
+      "id": "747",
+      "A": "Ca",
+      "B": "Ga",
+      "X": "FO2",
+      "raw_V_hat": 2.3573970153710158
+    },
+    "nonzero_ising_couplings": 2762,
+    "matrix_bytes": 11664,
+    "dynamic_range": 63.5,
+    "solve_seconds": 2.6055165999987366
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "submitted_at": "2026-11-28T15:54:49+08:00",
+  "queried_at": "2026-11-28T15:54:50+08:00",
+  "solve_return_type": null,
+  "solve_return_shape": null,
+  "solve_error": null,
+  "get_task_result": {
+    "code": "0",
+    "data": {
+      "result": null,
+      "desc": null,
+      "failed_desc": null,
+      "task_status": "计算中",
+      "code": "2002",
+      "time_consume": null,
+      "estimated_time": "2026-12-05 15:54:49"
+    },
+    "msg": "success"
+  },
+  "query_error": null,
+  "checkpoints": []
+}

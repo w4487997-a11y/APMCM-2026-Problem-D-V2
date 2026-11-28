@@ -1,0 +1,3370 @@
+{
+  "results": [
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.04768099454146726,
+        "sd": 0.006484584930915467,
+        "q025": -0.05977450579874092,
+        "median": -0.047548493731986996,
+        "q975": -0.03477107068606514,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.007190000000000001,
+        "sd": 0.03138453263773238,
+        "q025": -0.07,
+        "median": -0.010000000000000009,
+        "q975": 0.050000000000000044,
+        "gt_zero_fraction": 0.346
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0019417247720535022,
+        "sd": 0.00390893039828715,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.01327880074606134,
+        "gt_zero_fraction": 0.262
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03417241188049618,
+        "sd": 0.014012213854395737,
+        "q025": -0.061256535573059136,
+        "median": -0.03430752047311891,
+        "q975": -0.006209079752824237,
+        "gt_zero_fraction": 0.008
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.006630000000000002,
+        "sd": 0.02143367683115762,
+        "q025": -0.050000000000000044,
+        "median": 0.0,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.2
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0005563554567241146,
+        "sd": 0.0070980039773015325,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.008
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.04718427760605303,
+        "sd": 0.00793368483571542,
+        "q025": -0.06283141985460916,
+        "median": -0.047219538497702884,
+        "q975": -0.03206754550459112,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.012040000000000002,
+        "sd": 0.03288342621625247,
+        "q025": -0.050000000000000044,
+        "median": 0.010000000000000009,
+        "q975": 0.07024999999999983,
+        "gt_zero_fraction": 0.59
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0021113104245887716,
+        "sd": 0.005814577660274426,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.019120769326839003,
+        "gt_zero_fraction": 0.199
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.035119699856170465,
+        "sd": 0.006464661257829386,
+        "q025": -0.047539347971042145,
+        "median": -0.03518269008737818,
+        "q975": -0.022925944274880983,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.02209,
+        "sd": 0.03391581020972641,
+        "q025": -0.09000000000000002,
+        "median": -0.020000000000000018,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.204
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.002338252820568681,
+        "sd": 0.006042382362829879,
+        "q025": -0.01604493703639812,
+        "median": 0.0,
+        "q975": 0.009569377990430616,
+        "gt_zero_fraction": 0.129
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.043071935410901256,
+        "sd": 0.01608361363867735,
+        "q025": -0.0758053132728144,
+        "median": -0.04246919461156984,
+        "q975": -0.011986706079906886,
+        "gt_zero_fraction": 0.004
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.006030000000000005,
+        "sd": 0.02626459458908379,
+        "q025": -0.06000000000000005,
+        "median": 0.0,
+        "q975": 0.04999999999999993,
+        "gt_zero_fraction": 0.332
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 7.994579945799451e-05,
+        "sd": 0.0021939719188515555,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.003
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03910706487767596,
+        "sd": 0.008571958604189453,
+        "q025": -0.05502971366696864,
+        "median": -0.03944318781192513,
+        "q975": -0.021917141326841003,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.013260000000000001,
+        "sd": 0.03129139740490271,
+        "q025": -0.07999999999999996,
+        "median": -0.010000000000000009,
+        "q975": 0.04999999999999993,
+        "gt_zero_fraction": 0.29
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.0018002116526738589,
+        "sd": 0.009175945140925977,
+        "q025": -0.021905920519059232,
+        "median": 0.0,
+        "q975": 0.01739511823035851,
+        "gt_zero_fraction": 0.163
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.049419420351045934,
+        "sd": 0.006721808224290009,
+        "q025": -0.06260179548647923,
+        "median": -0.04933182663899327,
+        "q975": -0.036110426159381044,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0095,
+        "sd": 0.03668099638089859,
+        "q025": -0.06000000000000005,
+        "median": 0.010000000000000009,
+        "q975": 0.08000000000000002,
+        "gt_zero_fraction": 0.562
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.003072170213954591,
+        "sd": 0.006075011948091809,
+        "q025": -0.01395842474769637,
+        "median": -0.004246303642264693,
+        "q975": 0.010102291955083841,
+        "gt_zero_fraction": 0.13
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.041479961657844455,
+        "sd": 0.014478834026097625,
+        "q025": -0.07060653789205609,
+        "median": -0.041798074806190466,
+        "q975": -0.013342516219610983,
+        "gt_zero_fraction": 0.003
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.00395,
+        "sd": 0.01858609541950496,
+        "q025": -0.040000000000000036,
+        "median": 0.0,
+        "q975": 0.039999999999999925,
+        "gt_zero_fraction": 0.256
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00010392732189152931,
+        "sd": 0.0016465905601063314,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.004
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.041964597352503984,
+        "sd": 0.007896561222461877,
+        "q025": -0.05794357240399677,
+        "median": -0.04221082250467778,
+        "q975": -0.02681998710967119,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.01635,
+        "sd": 0.04095674492626282,
+        "q025": -0.06000000000000005,
+        "median": 0.020000000000000018,
+        "q975": 0.09000000000000008,
+        "gt_zero_fraction": 0.606
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.000610806254480508,
+        "sd": 0.013380150843811814,
+        "q025": -0.024395241903238725,
+        "median": 0.0,
+        "q975": 0.0273972602739726,
+        "gt_zero_fraction": 0.396
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.049945145556813404,
+        "sd": 0.006396082073104302,
+        "q025": -0.062427254817252364,
+        "median": -0.04998111311940501,
+        "q975": -0.03746262876706443,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.01562,
+        "sd": 0.026569183681880812,
+        "q025": -0.07,
+        "median": -0.019999999999999962,
+        "q975": 0.030000000000000027,
+        "gt_zero_fraction": 0.19
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.004575622129040895,
+        "sd": 0.005617130986492447,
+        "q025": 0.0,
+        "median": 0.0040000000000000036,
+        "q975": 0.0182648401826484,
+        "gt_zero_fraction": 0.518
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03785533862865616,
+        "sd": 0.014025357064727089,
+        "q025": -0.06474216515815343,
+        "median": -0.03788375636480201,
+        "q975": -0.00982071249576825,
+        "gt_zero_fraction": 0.002
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.010750000000000006,
+        "sd": 0.023140288956125278,
+        "q025": -0.06000000000000005,
+        "median": -0.010000000000000009,
+        "q975": 0.039999999999999925,
+        "gt_zero_fraction": 0.204
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0005317569547053687,
+        "sd": 0.004972680568546164,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.019
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.050373135040937794,
+        "sd": 0.008002133954390662,
+        "q025": -0.06662331893488013,
+        "median": -0.05025002776943066,
+        "q975": -0.03501170182832954,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.012500000000000002,
+        "sd": 0.026639438050748362,
+        "q025": -0.06999999999999995,
+        "median": -0.010000000000000009,
+        "q975": 0.03999999999999998,
+        "gt_zero_fraction": 0.257
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.003198171324595297,
+        "sd": 0.010759872674325842,
+        "q025": -0.026092677345537774,
+        "median": 0.0,
+        "q975": 0.016132310516653536,
+        "gt_zero_fraction": 0.209
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03305396870166164,
+        "sd": 0.006506712462297401,
+        "q025": -0.045568217614887795,
+        "median": -0.03305824525119072,
+        "q975": -0.02019827297842959,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.004680000000000002,
+        "sd": 0.03109444427006961,
+        "q025": -0.07,
+        "median": 0.0,
+        "q975": 0.06,
+        "gt_zero_fraction": 0.381
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0009819684148198277,
+        "sd": 0.004456862714256496,
+        "q025": -0.008853543809296009,
+        "median": 0.0,
+        "q975": 0.010342244066171144,
+        "gt_zero_fraction": 0.271
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03278871643658901,
+        "sd": 0.015849855997141678,
+        "q025": -0.06479244933862796,
+        "median": -0.03211056781746868,
+        "q975": -0.0031815191271808954,
+        "gt_zero_fraction": 0.019
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.001500000000000001,
+        "sd": 0.02319241013538456,
+        "q025": -0.040000000000000036,
+        "median": 0.0,
+        "q975": 0.050000000000000044,
+        "gt_zero_fraction": 0.344
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.033497861423775546,
+        "sd": 0.008566759607868879,
+        "q025": -0.050225005582989445,
+        "median": -0.033364842657417126,
+        "q975": -0.016881475556643266,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.004260000000000003,
+        "sd": 0.02745188529055894,
+        "q025": -0.050000000000000044,
+        "median": 0.009999999999999953,
+        "q975": 0.050000000000000044,
+        "gt_zero_fraction": 0.518
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.004175339314840203,
+        "sd": 0.014665807579214773,
+        "q025": -0.024198465774980363,
+        "median": 0.0,
+        "q975": 0.03334033613445382,
+        "gt_zero_fraction": 0.477
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.04913631509850939,
+        "sd": 0.006711560826481675,
+        "q025": -0.061823824045765995,
+        "median": -0.049226702517534804,
+        "q975": -0.03566306964477938,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.008740000000000001,
+        "sd": 0.035074814933833125,
+        "q025": -0.050000000000000044,
+        "median": 0.0,
+        "q975": 0.08000000000000007,
+        "gt_zero_fraction": 0.48
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.0038592680079128864,
+        "sd": 0.005843599229103444,
+        "q025": -0.015079203122210018,
+        "median": -0.004385964912280688,
+        "q975": 0.009479801399232666,
+        "gt_zero_fraction": 0.104
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.042187988864073066,
+        "sd": 0.01476265190089066,
+        "q025": -0.07064608660086949,
+        "median": -0.04252789848239602,
+        "q975": -0.013547107142653168,
+        "gt_zero_fraction": 0.006
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0030100000000000005,
+        "sd": 0.01891024847794174,
+        "q025": -0.030000000000000027,
+        "median": 0.0,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.406
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0004277396506956364,
+        "sd": 0.0042728343004541074,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.012
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C8N6__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.04684286443994374,
+        "sd": 0.008010774171183224,
+        "q025": -0.06283618804077665,
+        "median": -0.04647805537964067,
+        "q975": -0.031854114382508784,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.008290000000000002,
+        "sd": 0.035236593443712994,
+        "q025": -0.050000000000000044,
+        "median": 0.010000000000000009,
+        "q975": 0.07999999999999996,
+        "gt_zero_fraction": 0.521
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.004223592850232343,
+        "sd": 0.011275804132673109,
+        "q025": -0.017543859649122806,
+        "median": 0.006250000000000033,
+        "q975": 0.027600777076250593,
+        "gt_zero_fraction": 0.502
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03659506516913952,
+        "sd": 0.006993705967369084,
+        "q025": -0.050732598545522666,
+        "median": -0.03631305070116997,
+        "q975": -0.023354170914149094,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.011030000000000002,
+        "sd": 0.030324225606908065,
+        "q025": -0.040000000000000036,
+        "median": 0.010000000000000009,
+        "q975": 0.07999999999999996,
+        "gt_zero_fraction": 0.547
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.004010463537354615,
+        "sd": 0.005323176727452567,
+        "q025": -0.00478702298984712,
+        "median": 0.0042283487091468175,
+        "q975": 0.01562704515706806,
+        "gt_zero_fraction": 0.57
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.019685605692523096,
+        "sd": 0.014364461267890209,
+        "q025": -0.04683726131974238,
+        "median": -0.019818891128046134,
+        "q975": 0.008822935231463111,
+        "gt_zero_fraction": 0.09
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.022980000000000007,
+        "sd": 0.027562280008723516,
+        "q025": -0.08999999999999997,
+        "median": -0.020000000000000018,
+        "q975": 0.02000000000000002,
+        "gt_zero_fraction": 0.121
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 2.4390243902439046e-05,
+        "sd": 0.0007712872341874104,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.001
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.02836910226674441,
+        "sd": 0.009022425867351089,
+        "q025": -0.0461328210348068,
+        "median": -0.02852537643156572,
+        "q975": -0.011062124148456544,
+        "gt_zero_fraction": 0.001
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.011160000000000003,
+        "sd": 0.04108213896746544,
+        "q025": -0.07000000000000006,
+        "median": 0.010000000000000009,
+        "q975": 0.08999999999999997,
+        "gt_zero_fraction": 0.574
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.005948605967349458,
+        "sd": 0.00916962551251124,
+        "q025": -0.008266184573002782,
+        "median": 0.0,
+        "q975": 0.027215543751747246,
+        "gt_zero_fraction": 0.478
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.025118451176870737,
+        "sd": 0.0068251432242885995,
+        "q025": -0.03882979556709644,
+        "median": -0.025051672258186164,
+        "q975": -0.012070647184255759,
+        "gt_zero_fraction": 0.001
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.00588,
+        "sd": 0.040095301884799844,
+        "q025": -0.08000000000000007,
+        "median": -5.551115123125783e-17,
+        "q975": 0.07000000000000006,
+        "gt_zero_fraction": 0.395
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.0024857997163858407,
+        "sd": 0.007240564786662434,
+        "q025": -0.018183893731838943,
+        "median": 0.0,
+        "q975": 0.010472581978506484,
+        "gt_zero_fraction": 0.215
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.027294412824932238,
+        "sd": 0.01647571329105432,
+        "q025": -0.058740387635217065,
+        "median": -0.027422819573043267,
+        "q975": 0.004329829803840518,
+        "gt_zero_fraction": 0.048
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.015310000000000008,
+        "sd": 0.0320925822244617,
+        "q025": -0.08999999999999997,
+        "median": -0.010000000000000009,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.263
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00010375532326751836,
+        "sd": 0.002059532393850151,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.003
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.021630592529373566,
+        "sd": 0.009546908270027602,
+        "q025": -0.040052079295474836,
+        "median": -0.02168521701402526,
+        "q975": -0.0027057999645939508,
+        "gt_zero_fraction": 0.014
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.007780000000000003,
+        "sd": 0.03605511852111392,
+        "q025": -0.06000000000000005,
+        "median": 0.010000000000000009,
+        "q975": 0.07999999999999985,
+        "gt_zero_fraction": 0.539
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.0027438485386058814,
+        "sd": 0.009317684354187833,
+        "q025": -0.02362673415823018,
+        "median": 0.0,
+        "q975": 0.016670168067226883,
+        "gt_zero_fraction": 0.15
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03864593294617199,
+        "sd": 0.007312684619414863,
+        "q025": -0.052433079829185124,
+        "median": -0.03867382677712938,
+        "q975": -0.02443829674366213,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.011600000000000001,
+        "sd": 0.03573677541576908,
+        "q025": -0.06,
+        "median": 0.010000000000000009,
+        "q975": 0.08000000000000007,
+        "gt_zero_fraction": 0.576
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.003655996852197088,
+        "sd": 0.006160787133020839,
+        "q025": -0.014855198019801966,
+        "median": -0.004347826086956497,
+        "q975": 0.00953081232492996,
+        "gt_zero_fraction": 0.11
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03057888516267156,
+        "sd": 0.015093451538540107,
+        "q025": -0.0596254820612124,
+        "median": -0.030799238074783686,
+        "q975": -0.0017563781144444967,
+        "gt_zero_fraction": 0.021
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.011410000000000003,
+        "sd": 0.027203895896579823,
+        "q025": -0.07000000000000006,
+        "median": -0.010000000000000009,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.253
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00010392732189152931,
+        "sd": 0.0016465905601063314,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.004
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.025034041483842803,
+        "sd": 0.008974982055837922,
+        "q025": -0.04302848422011217,
+        "median": -0.02493196809934428,
+        "q975": -0.0085226077613586,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.018179999999999998,
+        "sd": 0.042392035627988954,
+        "q025": -0.06000000000000005,
+        "median": 0.020000000000000018,
+        "q975": 0.10024999999999985,
+        "gt_zero_fraction": 0.622
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.007337235958579652,
+        "sd": 0.015192457520925715,
+        "q025": -0.022058823529411742,
+        "median": 0.007326105624731655,
+        "q975": 0.0394789055973266,
+        "gt_zero_fraction": 0.583
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.08022095087261809,
+        "sd": 0.00702030904313281,
+        "q025": -0.09371701168308245,
+        "median": -0.08009443239710956,
+        "q975": -0.0668247766668805,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.018449999999999998,
+        "sd": 0.03129019936939643,
+        "q025": -0.08000000000000002,
+        "median": -0.020000000000000018,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.225
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00356851406744343,
+        "sd": 0.006733915003145157,
+        "q025": -0.009708737864077666,
+        "median": 0.004310344827586202,
+        "q975": 0.017699115044247787,
+        "gt_zero_fraction": 0.574
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.06231265754504307,
+        "sd": 0.014758929379432446,
+        "q025": -0.09077185408231483,
+        "median": -0.06221346210545131,
+        "q975": -0.03263348244652683,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.008310000000000005,
+        "sd": 0.026973532795528884,
+        "q025": -0.04999999999999993,
+        "median": 0.010000000000000009,
+        "q975": 0.06000000000000005,
+        "gt_zero_fraction": 0.551
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0005873125102609241,
+        "sd": 0.004644976858484636,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.019
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.09297590090236393,
+        "sd": 0.009645161522473978,
+        "q025": -0.11200477395633578,
+        "median": -0.09252794378373819,
+        "q975": -0.07334841384503081,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0023500000000000027,
+        "sd": 0.034262974935802805,
+        "q025": -0.06999999999999995,
+        "median": 0.0,
+        "q975": 0.07,
+        "gt_zero_fraction": 0.488
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.005117676216080325,
+        "sd": 0.012667923310299806,
+        "q025": -0.029850746268656747,
+        "median": -0.006896551724137945,
+        "q975": 0.023999999999999966,
+        "gt_zero_fraction": 0.193
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.06300177441400963,
+        "sd": 0.006859188388572687,
+        "q025": -0.07647912320478137,
+        "median": -0.0628443024604266,
+        "q975": -0.04919255931731199,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.004620000000000002,
+        "sd": 0.038713748905968216,
+        "q025": -0.08000000000000007,
+        "median": 0.0,
+        "q975": 0.07,
+        "gt_zero_fraction": 0.409
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.004528351562010412,
+        "sd": 0.005768407036540245,
+        "q025": -0.004695948201054654,
+        "median": 0.004219409282700426,
+        "q975": 0.017779761904761906,
+        "gt_zero_fraction": 0.566
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.05881812625392701,
+        "sd": 0.01659652342533846,
+        "q025": -0.09137479094097288,
+        "median": -0.05774769084934572,
+        "q975": -0.02851431453228459,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.01686000000000001,
+        "sd": 0.023492387964876897,
+        "q025": -0.030000000000000027,
+        "median": 0.019999999999999907,
+        "q975": 0.07000000000000006,
+        "gt_zero_fraction": 0.708
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00015137437088656602,
+        "sd": 0.002549383460123986,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.004
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.07478103525431204,
+        "sd": 0.009598570000115875,
+        "q025": -0.09271115842319433,
+        "median": -0.07470266398792103,
+        "q975": -0.05646374374562157,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.018800000000000004,
+        "sd": 0.0369638516164959,
+        "q025": -0.050000000000000044,
+        "median": 0.020000000000000018,
+        "q975": 0.09000000000000008,
+        "gt_zero_fraction": 0.653
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.006005046697790004,
+        "sd": 0.012281988232769029,
+        "q025": -0.016670168067226886,
+        "median": 0.00694444444444442,
+        "q975": 0.03361344537815125,
+        "gt_zero_fraction": 0.559
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.08038893548906742,
+        "sd": 0.007171931254281559,
+        "q025": -0.09379502863336849,
+        "median": -0.08047021624142991,
+        "q975": -0.06542469854382142,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.00403,
+        "sd": 0.03621561363101102,
+        "q025": -0.07000000000000006,
+        "median": -0.009999999999999953,
+        "q975": 0.07,
+        "gt_zero_fraction": 0.383
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.0004956772379120896,
+        "sd": 0.00643627865644938,
+        "q025": -0.013275811209439548,
+        "median": 0.0,
+        "q975": 0.01333783783783781,
+        "gt_zero_fraction": 0.303
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.06397608569115112,
+        "sd": 0.015282801193734888,
+        "q025": -0.09416943148662085,
+        "median": -0.0647263286259514,
+        "q975": -0.034626777025436796,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.01038,
+        "sd": 0.023418027329474282,
+        "q025": -0.030000000000000027,
+        "median": 0.010000000000000009,
+        "q975": 0.06000000000000005,
+        "gt_zero_fraction": 0.577
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0005004460140996741,
+        "sd": 0.004467271634945277,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.015
+      }
+    },
+    {
+      "baseline": "PlanC_C8N6__single",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.08824901819690895,
+        "sd": 0.009191703079180569,
+        "q025": -0.10713225997637582,
+        "median": -0.08807811259470055,
+        "q975": -0.07148578166197533,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.017380000000000003,
+        "sd": 0.04068895662450921,
+        "q025": -0.06999999999999995,
+        "median": 0.020000000000000018,
+        "q975": 0.09999999999999998,
+        "gt_zero_fraction": 0.648
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.004392289079926274,
+        "sd": 0.012277427211838264,
+        "q025": -0.020979020979020935,
+        "median": 0.006622516556291369,
+        "q975": 0.02878219163799399,
+        "gt_zero_fraction": 0.526
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.01329646855907834,
+        "sd": 0.008025698434323141,
+        "q025": -0.02863572190258563,
+        "median": -0.013249180711271125,
+        "q975": 0.003149913795007148,
+        "gt_zero_fraction": 0.048
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.04113,
+        "sd": 0.04177281494067725,
+        "q025": -0.13,
+        "median": -0.03999999999999998,
+        "q975": 0.04999999999999993,
+        "gt_zero_fraction": 0.135
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0032933853871641777,
+        "sd": 0.0052516280199637845,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.016063059544553226,
+        "gt_zero_fraction": 0.395
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.003500175519560716,
+        "sd": 0.01690749357419163,
+        "q025": -0.03675650521763407,
+        "median": -0.003643751156208408,
+        "q975": 0.029451529207151037,
+        "gt_zero_fraction": 0.425
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.0012199999999999993,
+        "sd": 0.0280302924939662,
+        "q025": -0.06000000000000005,
+        "median": 0.0,
+        "q975": 0.050000000000000044,
+        "gt_zero_fraction": 0.403
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.037364583326222174,
+        "sd": 0.036201535069429185,
+        "q025": 0.0,
+        "median": 0.033333333333333326,
+        "q975": 0.12012499999999988,
+        "gt_zero_fraction": 0.656
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.0055328132165253195,
+        "sd": 0.011117609363586009,
+        "q025": -0.015972119841866937,
+        "median": 0.005737491929141081,
+        "q975": 0.026829318530584696,
+        "gt_zero_fraction": 0.69
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.013430000000000003,
+        "sd": 0.039335510450258335,
+        "q025": -0.06,
+        "median": 0.010000000000000009,
+        "q975": 0.09000000000000002,
+        "gt_zero_fraction": 0.597
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.005570306605500436,
+        "sd": 0.009503114385016324,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.031466828971393766,
+        "gt_zero_fraction": 0.364
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.001853884341671935,
+        "sd": 0.007486285270023583,
+        "q025": -0.017457702801043473,
+        "median": -0.0019580316207492565,
+        "q975": 0.011770400449127682,
+        "gt_zero_fraction": 0.405
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.04419000000000001,
+        "sd": 0.03495376468516182,
+        "q025": -0.12,
+        "median": -0.040000000000000036,
+        "q975": 0.019999999999999962,
+        "gt_zero_fraction": 0.06
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0010899646974795543,
+        "sd": 0.00639536405868534,
+        "q025": -0.012876923930738504,
+        "median": 0.0,
+        "q975": 0.014778325123152691,
+        "gt_zero_fraction": 0.328
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.007914339664601075,
+        "sd": 0.017412230225034738,
+        "q025": -0.04247725897098704,
+        "median": -0.008339667635899772,
+        "q975": 0.026668879460645518,
+        "gt_zero_fraction": 0.315
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.008520000000000007,
+        "sd": 0.028852071711439418,
+        "q025": -0.06999999999999995,
+        "median": -0.010000000000000009,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.328
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 2.777777777777779e-05,
+        "sd": 0.0017599675174017066,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.003
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.016300415994219754,
+        "sd": 0.011376828653423685,
+        "q025": -0.00698888900581574,
+        "median": 0.0163366214992694,
+        "q975": 0.03880589499602192,
+        "gt_zero_fraction": 0.925
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.03248,
+        "sd": 0.03643043750460289,
+        "q025": -0.10000000000000003,
+        "median": -0.030000000000000027,
+        "q975": 0.03999999999999998,
+        "gt_zero_fraction": 0.158
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00031112262839033585,
+        "sd": 0.01008844144538159,
+        "q025": -0.01614597451883978,
+        "median": 0.0,
+        "q975": 0.024595244546809343,
+        "gt_zero_fraction": 0.236
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.019734767432390672,
+        "sd": 0.0081456356362453,
+        "q025": -0.0357899115489313,
+        "median": -0.01947300115950301,
+        "q975": -0.0040429090223378285,
+        "gt_zero_fraction": 0.009
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.00603,
+        "sd": 0.039624603584253175,
+        "q025": -0.07,
+        "median": 0.004999999999999977,
+        "q975": 0.08000000000000002,
+        "gt_zero_fraction": 0.507
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.0037102570504002268,
+        "sd": 0.006136598868276979,
+        "q025": -0.015153437932625764,
+        "median": -0.004366812227074218,
+        "q975": 0.00980512894813097,
+        "gt_zero_fraction": 0.109
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.014376006768426314,
+        "sd": 0.016631084458104118,
+        "q025": -0.046716764359107966,
+        "median": -0.014416902785516772,
+        "q975": 0.017350895597919865,
+        "gt_zero_fraction": 0.199
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.0026899999999999958,
+        "sd": 0.021838975269935196,
+        "q025": -0.04999999999999993,
+        "median": 0.0,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.313
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00025359605895157076,
+        "sd": 0.0035904590625383663,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.006
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_C6_cal__bag3_reg5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.01219765587367775,
+        "sd": 0.011410297746959772,
+        "q025": -0.010187550241563204,
+        "median": 0.012448193746850578,
+        "q975": 0.03485545749014531,
+        "gt_zero_fraction": 0.86
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.015580000000000002,
+        "sd": 0.04047594226082825,
+        "q025": -0.06000000000000005,
+        "median": 0.019999999999999962,
+        "q975": 0.09999999999999998,
+        "gt_zero_fraction": 0.61
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.004948285533579123,
+        "sd": 0.01320859374668609,
+        "q025": -0.02174309742938748,
+        "median": 0.006802721088435354,
+        "q975": 0.031746031746031744,
+        "gt_zero_fraction": 0.526
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.0555749823496027,
+        "sd": 0.012223428884180647,
+        "q025": -0.07919396056778566,
+        "median": -0.054932251291005096,
+        "q975": -0.0328085363686458,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.002549999999999999,
+        "sd": 0.05066521947514355,
+        "q025": -0.09025000000000007,
+        "median": 0.0,
+        "q975": 0.10000000000000003,
+        "gt_zero_fraction": 0.475
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.0014016652339949376,
+        "sd": 0.0068779640160731405,
+        "q025": -0.014494512452511618,
+        "median": 0.0,
+        "q975": 0.014287423103212581,
+        "gt_zero_fraction": 0.228
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.05498081475958489,
+        "sd": 0.026711665958962207,
+        "q025": -0.1047904866825139,
+        "median": -0.055359874393177355,
+        "q975": -0.0005281607622066036,
+        "gt_zero_fraction": 0.024
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.008030000000000002,
+        "sd": 0.026323221915487714,
+        "q025": -0.06000000000000005,
+        "median": -0.009999999999999898,
+        "q975": 0.04024999999999981,
+        "gt_zero_fraction": 0.249
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 2.4390243902439046e-05,
+        "sd": 0.0007712872341874104,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.001
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.056868969229942876,
+        "sd": 0.015571033566788801,
+        "q025": -0.08805170609129834,
+        "median": -0.05662865360687597,
+        "q975": -0.025899872334897985,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.01665,
+        "sd": 0.052413974517534205,
+        "q025": -0.08025000000000006,
+        "median": 0.014999999999999986,
+        "q975": 0.12,
+        "gt_zero_fraction": 0.59
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.0010731304168430113,
+        "sd": 0.013632919354497433,
+        "q025": -0.03078125,
+        "median": 0.0,
+        "q975": 0.023269656699889233,
+        "gt_zero_fraction": 0.359
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03905211046615571,
+        "sd": 0.012226215078001298,
+        "q025": -0.06367296036004337,
+        "median": -0.03879980191939514,
+        "q975": -0.015737231635557836,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.002689999999999999,
+        "sd": 0.057765047396333896,
+        "q025": -0.12,
+        "median": 0.0,
+        "q975": 0.11000000000000004,
+        "gt_zero_fraction": 0.458
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.006078493209178193,
+        "sd": 0.008720917908547413,
+        "q025": -0.024042338709677417,
+        "median": -0.004854368932038833,
+        "q975": 0.010102291955083841,
+        "gt_zero_fraction": 0.152
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.02945180201318974,
+        "sd": 0.024956584425173248,
+        "q025": -0.07775034734997995,
+        "median": -0.029418599179004135,
+        "q975": 0.01749159444972512,
+        "gt_zero_fraction": 0.121
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0006499999999999991,
+        "sd": 0.029163813674278418,
+        "q025": -0.06000000000000005,
+        "median": 0.0,
+        "q975": 0.06000000000000005,
+        "gt_zero_fraction": 0.419
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00010375532326751836,
+        "sd": 0.002059532393850151,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.003
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03407248752579928,
+        "sd": 0.015283013023283068,
+        "q025": -0.06587317764168081,
+        "median": -0.03382679441017089,
+        "q975": -0.004412915125919808,
+        "gt_zero_fraction": 0.009
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.017190000000000004,
+        "sd": 0.05161654936324366,
+        "q025": -0.08999999999999997,
+        "median": 0.020000000000000018,
+        "q975": 0.12,
+        "gt_zero_fraction": 0.598
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.009164417350017594,
+        "sd": 0.012114285888917324,
+        "q025": -0.034017966160823344,
+        "median": -0.0078125,
+        "q975": 0.015873015873015872,
+        "gt_zero_fraction": 0.125
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.06956893995993813,
+        "sd": 0.012779288033447739,
+        "q025": -0.09560661803079082,
+        "median": -0.06971793656145997,
+        "q975": -0.04320852843172549,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.029350000000000005,
+        "sd": 0.040337384702092485,
+        "q025": -0.10999999999999999,
+        "median": -0.030000000000000027,
+        "q975": 0.05999999999999994,
+        "gt_zero_fraction": 0.188
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": -0.006737020547471756,
+        "sd": 0.008498356609040672,
+        "q025": -0.02369668246445497,
+        "median": -0.005181347150259058,
+        "q975": 0.009218733254742243,
+        "gt_zero_fraction": 0.134
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.0495059761017623,
+        "sd": 0.025255061487594575,
+        "q025": -0.09761494225181204,
+        "median": -0.05034741263042797,
+        "q975": -0.0003315106949657129,
+        "gt_zero_fraction": 0.024
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.016130000000000002,
+        "sd": 0.03363412484894404,
+        "q025": -0.08000000000000007,
+        "median": -0.019999999999999962,
+        "q975": 0.050000000000000044,
+        "gt_zero_fraction": 0.272
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.00010392732189152931,
+        "sd": 0.0016465905601063314,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.004
+      }
+    },
+    {
+      "baseline": "PlanC_C5__single",
+      "candidate": "PlanC_D1__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.06585969945060349,
+        "sd": 0.01623769034128972,
+        "q025": -0.09986363029325562,
+        "median": -0.06536392602379015,
+        "q975": -0.0355372410693394,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.03792,
+        "sd": 0.04646108298600273,
+        "q025": -0.13,
+        "median": -0.03999999999999998,
+        "q975": 0.050000000000000044,
+        "gt_zero_fraction": 0.195
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0038482952598907273,
+        "sd": 0.016328649219048277,
+        "q025": -0.02759585242343863,
+        "median": 0.0,
+        "q975": 0.03846899224806198,
+        "gt_zero_fraction": 0.496
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 2.4868995751603507e-17,
+        "sd": 2.1715149686052523e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.113
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -1.3766765505351941e-17,
+        "sd": 2.103048506725867e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.084
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 4.218847493575595e-17,
+        "sd": 2.24794795877798e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.155
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -2.4868995751603507e-17,
+        "sd": 2.1348412464914839e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.068
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -4.8405723873656825e-17,
+        "sd": 2.190770717520988e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.06
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -5.46229728115577e-17,
+        "sd": 2.2909887762434067e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.061
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -3.019806626980426e-17,
+        "sd": 2.033063419856356e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.062
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 1.3322676295501879e-18,
+        "sd": 1.9006508415023938e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.089
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B2__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -2.6645352591003756e-17,
+        "sd": 2.293266818639604e-16,
+        "q025": -4.440892098500626e-16,
+        "median": 0.0,
+        "q975": 4.440892098500626e-16,
+        "gt_zero_fraction": 0.082
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.033863270957000265,
+        "sd": 0.018304679425237336,
+        "q025": -0.06742757000521801,
+        "median": -0.03412596419372216,
+        "q975": 0.0014809017662872652,
+        "gt_zero_fraction": 0.03
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.03686,
+        "sd": 0.04533868101297164,
+        "q025": -0.13,
+        "median": -0.03999999999999998,
+        "q975": 0.05000000000000002,
+        "gt_zero_fraction": 0.183
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.010494909984958181,
+        "sd": 0.013479103060801472,
+        "q025": -0.014087844603163988,
+        "median": 0.009569377990430644,
+        "q975": 0.03809705561613959,
+        "gt_zero_fraction": 0.734
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.09147981597220077,
+        "sd": 0.03602367445978029,
+        "q025": 0.02402882786898619,
+        "median": 0.09181778239129534,
+        "q975": 0.1653087294014388,
+        "gt_zero_fraction": 0.998
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.025370000000000004,
+        "sd": 0.0421407040631613,
+        "q025": -0.05999999999999994,
+        "median": 0.020000000000000018,
+        "q975": 0.10999999999999999,
+        "gt_zero_fraction": 0.694
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.08753781485743928,
+        "sd": 0.05440063336635838,
+        "q025": 0.0,
+        "median": 0.08108108108108109,
+        "q975": 0.20833333333333331,
+        "gt_zero_fraction": 0.927
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.06095851630396852,
+        "sd": 0.021668830466509827,
+        "q025": -0.10303331432260557,
+        "median": -0.06039037631576272,
+        "q975": -0.018261175804342288,
+        "gt_zero_fraction": 0.002
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.03772,
+        "sd": 0.042998261016585895,
+        "q025": -0.12025000000000004,
+        "median": -0.03999999999999998,
+        "q975": 0.04999999999999999,
+        "gt_zero_fraction": 0.16
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.004560253784468477,
+        "sd": 0.024015854361639187,
+        "q025": -0.040334924292297555,
+        "median": 0.0068729333963155476,
+        "q975": 0.0503688353664894,
+        "gt_zero_fraction": 0.521
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.005700488743213402,
+        "sd": 0.019154670646566285,
+        "q025": -0.03303241521750424,
+        "median": 0.005717320396556369,
+        "q975": 0.04315963037372471,
+        "gt_zero_fraction": 0.617
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.014840000000000004,
+        "sd": 0.05290910860876201,
+        "q025": -0.12,
+        "median": -0.010000000000000009,
+        "q975": 0.08000000000000002,
+        "gt_zero_fraction": 0.371
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.030574272223825125,
+        "sd": 0.013002081968071792,
+        "q025": 0.004405286343612341,
+        "median": 0.030701754385964897,
+        "q975": 0.056603773584905676,
+        "gt_zero_fraction": 0.985
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.0655799355349569,
+        "sd": 0.035823335003583714,
+        "q025": -0.001519416078248703,
+        "median": 0.06455221837953862,
+        "q975": 0.13597945278194554,
+        "gt_zero_fraction": 0.969
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.08934000000000003,
+        "sd": 0.05449343019056457,
+        "q025": -0.010000000000000009,
+        "median": 0.08999999999999997,
+        "q975": 0.20000000000000007,
+        "gt_zero_fraction": 0.949
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.09859365424547183,
+        "sd": 0.08628914981687211,
+        "q025": -0.06462736373748613,
+        "median": 0.09375,
+        "q975": 0.2727272727272727,
+        "gt_zero_fraction": 0.836
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.07485974997419496,
+        "sd": 0.0246529456209715,
+        "q025": -0.1255657180249171,
+        "median": -0.07488998660310475,
+        "q975": -0.030258622781820132,
+        "gt_zero_fraction": 0.001
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.03847,
+        "sd": 0.04682682833431976,
+        "q025": -0.06,
+        "median": 0.03999999999999998,
+        "q975": 0.13,
+        "gt_zero_fraction": 0.785
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.036938107501284366,
+        "sd": 0.020992997595092013,
+        "q025": -0.00699423815621,
+        "median": 0.03731343283582089,
+        "q975": 0.07914502834818238,
+        "gt_zero_fraction": 0.943
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.03389691932476904,
+        "sd": 0.019985683212049937,
+        "q025": -0.07391148753680876,
+        "median": -0.03361133778290837,
+        "q975": 0.004220899049044977,
+        "gt_zero_fraction": 0.038
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.019090000000000003,
+        "sd": 0.0370357063324509,
+        "q025": -0.09000000000000002,
+        "median": -0.01999999999999999,
+        "q975": 0.05000000000000002,
+        "gt_zero_fraction": 0.259
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.013610403303831791,
+        "sd": 0.014249666415326321,
+        "q025": -0.0138921339563863,
+        "median": 0.0136986301369863,
+        "q975": 0.04132552562839892,
+        "gt_zero_fraction": 0.794
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.027630574262461516,
+        "sd": 0.03734205125842911,
+        "q025": -0.04842224968081941,
+        "median": 0.027165972927714943,
+        "q975": 0.09998716875172983,
+        "gt_zero_fraction": 0.77
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.018550000000000004,
+        "sd": 0.024556068506593247,
+        "q025": -0.030000000000000027,
+        "median": 0.020000000000000018,
+        "q975": 0.07000000000000006,
+        "gt_zero_fraction": 0.708
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.04678346260509392,
+        "sd": 0.05305593986338103,
+        "q025": -0.038461538461538436,
+        "median": 0.037037037037037035,
+        "q975": 0.1724137931034483,
+        "gt_zero_fraction": 0.68
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_C3__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.09976983969519874,
+        "sd": 0.02370800094889457,
+        "q025": -0.14787207711600397,
+        "median": -0.09963025786727853,
+        "q975": -0.056627115664527515,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.0211,
+        "sd": 0.04524198091194545,
+        "q025": -0.11000000000000004,
+        "median": -0.020000000000000018,
+        "q975": 0.06000000000000005,
+        "gt_zero_fraction": 0.3
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.01209136749197498,
+        "sd": 0.021648340410290106,
+        "q025": -0.028787480964133815,
+        "median": 0.013071895424836596,
+        "q975": 0.05556666666666668,
+        "gt_zero_fraction": 0.63
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.09155211827917707,
+        "sd": 0.01970830416071102,
+        "q025": 0.05418820411577252,
+        "median": 0.09110835296821973,
+        "q975": 0.132350160454377,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.012380000000000002,
+        "sd": 0.05150133967177929,
+        "q025": -0.11999999999999994,
+        "median": -0.010000000000000009,
+        "q975": 0.08999999999999997,
+        "gt_zero_fraction": 0.379
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.01388452656367762,
+        "sd": 0.014071167411007267,
+        "q025": -0.01339435858424088,
+        "median": 0.01385688684075781,
+        "q975": 0.04111015981735158,
+        "gt_zero_fraction": 0.785
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.21425306844393344,
+        "sd": 0.03962708854634175,
+        "q025": 0.1400867680523408,
+        "median": 0.2140259092443506,
+        "q975": 0.2890197057166156,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.016579999999999998,
+        "sd": 0.07032388676011196,
+        "q025": -0.1100000000000001,
+        "median": 0.010000000000000009,
+        "q975": 0.15000000000000002,
+        "gt_zero_fraction": 0.553
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.2358598679101857,
+        "sd": 0.09698533997097063,
+        "q025": 0.06051948051948053,
+        "median": 0.23529411764705882,
+        "q975": 0.43349999999999983,
+        "gt_zero_fraction": 0.994
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.13699979021771652,
+        "sd": 0.02527936907932122,
+        "q025": 0.08908558570015113,
+        "median": 0.13656215515916936,
+        "q975": 0.18920459030917489,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.020900000000000002,
+        "sd": 0.049778186667132296,
+        "q025": -0.07999999999999996,
+        "median": 0.020000000000000018,
+        "q975": 0.11024999999999982,
+        "gt_zero_fraction": 0.639
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.029701302164252544,
+        "sd": 0.02489349173273545,
+        "q025": -0.020422434708149015,
+        "median": 0.02919708029197081,
+        "q975": 0.07587391418794417,
+        "gt_zero_fraction": 0.858
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.11978748070891712,
+        "sd": 0.02006787097316117,
+        "q025": 0.08028272052974224,
+        "median": 0.11958823095035709,
+        "q975": 0.15937051484164533,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.009559999999999996,
+        "sd": 0.052197039484351324,
+        "q025": -0.09000000000000002,
+        "median": 0.010000000000000009,
+        "q975": 0.11000000000000001,
+        "gt_zero_fraction": 0.529
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.03077133962232382,
+        "sd": 0.012676036935207517,
+        "q025": 0.005612663225022789,
+        "median": 0.03056768558951964,
+        "q975": 0.054857159447218695,
+        "gt_zero_fraction": 0.988
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.18148232467408304,
+        "sd": 0.03870349321559667,
+        "q025": 0.10547735220789216,
+        "median": 0.18136982018656078,
+        "q975": 0.2538924655119404,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.06750000000000003,
+        "sd": 0.06063024019436198,
+        "q025": -0.04025000000000002,
+        "median": 0.06000000000000005,
+        "q975": 0.19000000000000006,
+        "gt_zero_fraction": 0.845
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.19448611493774012,
+        "sd": 0.07470302206132017,
+        "q025": 0.06446572580645156,
+        "median": 0.1875,
+        "q975": 0.34615384615384615,
+        "gt_zero_fraction": 0.997
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.10401120233082065,
+        "sd": 0.027611782818648865,
+        "q025": 0.05293113711019372,
+        "median": 0.10405289070784574,
+        "q975": 0.15779133416075913,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.06312999999999999,
+        "sd": 0.049642395867519,
+        "q025": -0.030000000000000027,
+        "median": 0.065,
+        "q975": 0.16000000000000003,
+        "gt_zero_fraction": 0.876
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.04007366112707427,
+        "sd": 0.024921871480043465,
+        "q025": -0.0076350557839107575,
+        "median": 0.03970881951014403,
+        "q975": 0.08732993197278911,
+        "gt_zero_fraction": 0.916
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.09223694398640336,
+        "sd": 0.021448649699499143,
+        "q025": 0.05251072200776039,
+        "median": 0.09317739651399348,
+        "q975": 0.1342324099862612,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": -0.007630000000000002,
+        "sd": 0.03960368103537286,
+        "q025": -0.08000000000000004,
+        "median": -0.010000000000000009,
+        "q975": 0.07,
+        "gt_zero_fraction": 0.37
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.01551556987421013,
+        "sd": 0.0152617609739416,
+        "q025": -0.013394358584240878,
+        "median": 0.014634146341463414,
+        "q975": 0.044781716417910435,
+        "gt_zero_fraction": 0.817
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.14010273671277765,
+        "sd": 0.040681285930766524,
+        "q025": 0.05857932598409611,
+        "median": 0.14127021073914037,
+        "q975": 0.21934875208622054,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.030590000000000003,
+        "sd": 0.06190301999001248,
+        "q025": -0.08025000000000006,
+        "median": 0.030000000000000027,
+        "q975": 0.15000000000000002,
+        "gt_zero_fraction": 0.645
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.1287241396673249,
+        "sd": 0.064449327884953,
+        "q025": 0.024375000000000056,
+        "median": 0.125,
+        "q975": 0.27586206896551724,
+        "gt_zero_fraction": 0.975
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanB_B5_cal__bag3_reg5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": 0.09483507639645421,
+        "sd": 0.02832599137897557,
+        "q025": 0.04043454110849425,
+        "median": 0.09286588110177707,
+        "q975": 0.15153923529557528,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.009219999999999997,
+        "sd": 0.05039773339676629,
+        "q025": -0.09000000000000002,
+        "median": 0.010000000000000009,
+        "q975": 0.10000000000000003,
+        "gt_zero_fraction": 0.548
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.015650945696281063,
+        "sd": 0.022690715532278923,
+        "q025": -0.02941176470588233,
+        "median": 0.014814814814814836,
+        "q975": 0.06000375939849623,
+        "gt_zero_fraction": 0.685
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.3113063021582458,
+        "sd": 0.022247750621514576,
+        "q025": -0.3561470629584187,
+        "median": -0.31170628247806653,
+        "q975": -0.26926986442039796,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.08794,
+        "sd": 0.0662551593926552,
+        "q025": -0.04999999999999999,
+        "median": 0.08999999999999997,
+        "q975": 0.22024999999999983,
+        "gt_zero_fraction": 0.893
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.05365219515698169,
+        "sd": 0.019185023364492414,
+        "q025": 0.016594095247852738,
+        "median": 0.05286343612334801,
+        "q975": 0.09134676395939087,
+        "gt_zero_fraction": 0.997
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.20393755131805127,
+        "sd": 0.04238892639188122,
+        "q025": -0.28308624927948567,
+        "median": -0.2037885909829782,
+        "q975": -0.11877592592192689,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.34407000000000004,
+        "sd": 0.07681559565437046,
+        "q025": 0.19974999999999998,
+        "median": 0.34,
+        "q975": 0.5,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.4829459305600827,
+        "sd": 0.09639391925086438,
+        "q025": 0.29985294117647066,
+        "median": 0.48275862068965514,
+        "q975": 0.6666666666666667,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.38619171793723706,
+        "sd": 0.0325226342458836,
+        "q025": -0.4538155000445654,
+        "median": -0.386937498920526,
+        "q975": -0.3274372462097368,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.058960000000000005,
+        "sd": 0.07740743058847975,
+        "q025": -0.09999999999999998,
+        "median": 0.06,
+        "q975": 0.20999999999999996,
+        "gt_zero_fraction": 0.772
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.10456571223528748,
+        "sd": 0.034678513539907245,
+        "q025": 0.040812178529948555,
+        "median": 0.10305788982259571,
+        "q975": 0.17700185555238365,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.2903000186218828,
+        "sd": 0.0212078107604737,
+        "q025": -0.3317628772703352,
+        "median": -0.2898281206177369,
+        "q975": -0.2508984809699304,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.19513,
+        "sd": 0.07114242295806592,
+        "q025": 0.06,
+        "median": 0.19999999999999996,
+        "q975": 0.33,
+        "gt_zero_fraction": 0.996
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.05839959382666613,
+        "sd": 0.017917200955542858,
+        "q025": 0.025734911200100557,
+        "median": 0.05829596412556054,
+        "q975": 0.09570785251899802,
+        "gt_zero_fraction": 0.999
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.20301550350049363,
+        "sd": 0.042236890248552206,
+        "q025": -0.28847454144684215,
+        "median": -0.20267283468164332,
+        "q975": -0.12228252277672423,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.33202,
+        "sd": 0.06572853139877569,
+        "q025": 0.20999999999999996,
+        "median": 0.33,
+        "q975": 0.47,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.4065467851879613,
+        "sd": 0.08993792381728688,
+        "q025": 0.23076923076923084,
+        "median": 0.40740740740740744,
+        "q975": 0.5833333333333334,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.4040738142658652,
+        "sd": 0.03249065898884365,
+        "q025": -0.46988062871223296,
+        "median": -0.4033898703987632,
+        "q975": -0.34306329881539,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.16816,
+        "sd": 0.07210279615391635,
+        "q025": 0.03974999999999994,
+        "median": 0.16000000000000003,
+        "q975": 0.31000000000000005,
+        "gt_zero_fraction": 0.988
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.11901286345818073,
+        "sd": 0.030815513392280475,
+        "q025": 0.06397342657342657,
+        "median": 0.11678832116788321,
+        "q975": 0.1796875,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.278821257373748,
+        "sd": 0.021137002414469773,
+        "q025": -0.319636089027323,
+        "median": -0.27859692229995536,
+        "q975": -0.23876953424213912,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.19632999999999998,
+        "sd": 0.05554021800295545,
+        "q025": 0.09000000000000002,
+        "median": 0.19999999999999996,
+        "q975": 0.31000000000000005,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.048452723554312425,
+        "sd": 0.0171025231986726,
+        "q025": 0.01686891934302753,
+        "median": 0.0482456140350877,
+        "q975": 0.08450704225352113,
+        "gt_zero_fraction": 0.999
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.22088635716982682,
+        "sd": 0.041848515575200196,
+        "q025": -0.29636129266170047,
+        "median": -0.22255355276364552,
+        "q975": -0.13800276357634175,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.31609000000000004,
+        "sd": 0.06736876464987651,
+        "q025": 0.18999999999999995,
+        "median": 0.31000000000000005,
+        "q975": 0.45,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.39720702724889495,
+        "sd": 0.08768583333110336,
+        "q025": 0.23076923076923073,
+        "median": 0.39999999999999997,
+        "q975": 0.5715367965367965,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.3619505821422678,
+        "sd": 0.03176581214353578,
+        "q025": -0.4265183322943142,
+        "median": -0.3618375896198277,
+        "q975": -0.3023702308413258,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.14316000000000004,
+        "sd": 0.07069662235504899,
+        "q025": 5.412337245047646e-17,
+        "median": 0.14,
+        "q975": 0.2700000000000001,
+        "gt_zero_fraction": 0.975
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.06676858445112292,
+        "sd": 0.026761065286736482,
+        "q025": 0.01599999999999996,
+        "median": 0.06620081807557461,
+        "q975": 0.12069660734149056,
+        "gt_zero_fraction": 0.996
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.300220372785918,
+        "sd": 0.02212594422115521,
+        "q025": -0.345304134900746,
+        "median": -0.3003417885515276,
+        "q975": -0.259133677936284,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.10615999999999999,
+        "sd": 0.06609858866438392,
+        "q025": -0.029999999999999916,
+        "median": 0.10999999999999999,
+        "q975": 0.24,
+        "gt_zero_fraction": 0.944
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.055720933922282806,
+        "sd": 0.01864681115610184,
+        "q025": 0.020397959183673466,
+        "median": 0.05504587155963303,
+        "q975": 0.09548279675891418,
+        "gt_zero_fraction": 0.999
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.1894507451300782,
+        "sd": 0.04185059758482357,
+        "q025": -0.2661140062313257,
+        "median": -0.18994609358891612,
+        "q975": -0.10370846132713873,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.32772,
+        "sd": 0.07617876872728258,
+        "q025": 0.17999999999999994,
+        "median": 0.32999999999999996,
+        "q975": 0.48,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.48241396534726105,
+        "sd": 0.09652046491169428,
+        "q025": 0.29405637254901956,
+        "median": 0.48275862068965514,
+        "q975": 0.6666666666666667,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 42,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.36737654259792846,
+        "sd": 0.032209978134663364,
+        "q025": -0.43563951401490625,
+        "median": -0.36728469298121913,
+        "q975": -0.30805244809853116,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.058080000000000014,
+        "sd": 0.07169277127753852,
+        "q025": -0.07999999999999996,
+        "median": 0.06,
+        "q975": 0.19024999999999984,
+        "gt_zero_fraction": 0.777
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.10840300777804816,
+        "sd": 0.03263090638777672,
+        "q025": 0.04825944170771756,
+        "median": 0.10791366906474818,
+        "q975": 0.1788774233896185,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.2802987699425831,
+        "sd": 0.021061362562910187,
+        "q025": -0.32207774593847055,
+        "median": -0.28017968694861284,
+        "q975": -0.23905959975634677,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.21134,
+        "sd": 0.06948260381010656,
+        "q025": 0.07974999999999997,
+        "median": 0.21000000000000002,
+        "q975": 0.35000000000000003,
+        "gt_zero_fraction": 0.997
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.058252046930848976,
+        "sd": 0.01854480990518533,
+        "q025": 0.02343567464953271,
+        "median": 0.057522123893805316,
+        "q975": 0.09756760339342524,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.1872379809145246,
+        "sd": 0.04173112323872824,
+        "q025": -0.2696352441889583,
+        "median": -0.18681063197811754,
+        "q975": -0.10787396458485511,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.32274,
+        "sd": 0.06725783237672782,
+        "q025": 0.19999999999999996,
+        "median": 0.32000000000000006,
+        "q975": 0.46,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.4065705947117708,
+        "sd": 0.08994691143320369,
+        "q025": 0.23076923076923084,
+        "median": 0.40740740740740744,
+        "q975": 0.5833333333333334,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 1729,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.38659734191756273,
+        "sd": 0.032210814829718715,
+        "q025": -0.4504821717273082,
+        "median": -0.3864060157793371,
+        "q975": -0.32353488949881937,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.1892,
+        "sd": 0.07437265150101408,
+        "q025": 0.04999999999999999,
+        "median": 0.19,
+        "q975": 0.33,
+        "gt_zero_fraction": 0.992
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.1180692265722487,
+        "sd": 0.028378889769789233,
+        "q025": 0.06710290827740494,
+        "median": 0.11635871296591271,
+        "q975": 0.1733560606060606,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "ALL_02",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.2680477699688741,
+        "sd": 0.02119227572323402,
+        "q025": -0.30838392111380125,
+        "median": -0.26788351636020113,
+        "q975": -0.22634253613921795,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.19843,
+        "sd": 0.0547908490273434,
+        "q025": 0.09999999999999998,
+        "median": 0.19999999999999996,
+        "q975": 0.31000000000000005,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.047868896916069936,
+        "sd": 0.016833627613798682,
+        "q025": 0.01686891934302753,
+        "median": 0.04784688995215311,
+        "q975": 0.08370217035311485,
+        "gt_zero_fraction": 0.999
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "Q2_NO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.20998528067465388,
+        "sd": 0.04138061273882935,
+        "q025": -0.28560204158613756,
+        "median": -0.21174978474372508,
+        "q975": -0.12849261304972534,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.30863,
+        "sd": 0.07087627633098785,
+        "q025": 0.17000000000000004,
+        "median": 0.31,
+        "q975": 0.44000000000000006,
+        "gt_zero_fraction": 1.0
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.39720702724889495,
+        "sd": 0.08768583333110336,
+        "q025": 0.23076923076923073,
+        "median": 0.39999999999999997,
+        "q975": 0.5715367965367965,
+        "gt_zero_fraction": 1.0
+      }
+    },
+    {
+      "baseline": "PlanB_B2__bag5",
+      "candidate": "PlanC_C5_C8N6_blend__bag5",
+      "group_seed": 31415,
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 1608,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired cluster resample on static OOF only; excludes retrain/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae_b_minus_a": {
+        "mean": -0.34502002627360656,
+        "sd": 0.03160729069887601,
+        "q025": -0.4108406637596889,
+        "median": -0.3445036277220924,
+        "q975": -0.2859571161004271,
+        "gt_zero_fraction": 0.0
+      },
+      "delta_screening_b_minus_a": {
+        "mean": 0.14499,
+        "sd": 0.07053208259136176,
+        "q025": 0.010000000000000009,
+        "median": 0.14,
+        "q975": 0.29,
+        "gt_zero_fraction": 0.979
+      },
+      "delta_top50_low_v_recall_b_minus_a": {
+        "mean": 0.07349501415522207,
+        "sd": 0.026826924217359868,
+        "q025": 0.021893843224373245,
+        "median": 0.07194244604316546,
+        "q975": 0.1270050125313283,
+        "gt_zero_fraction": 0.998
+      }
+    }
+  ]
+}

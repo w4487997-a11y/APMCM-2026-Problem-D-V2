@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "local_validation": {
+    "a1_b8_g-3_u0_b0_x1": {
+      "seeds": 60,
+      "samples": 7680,
+      "legal": 2681,
+      "hits": 2,
+      "top10_legal": 538,
+      "top10_hits": 2,
+      "raw_sha256": "a9b143164024ea9ddecd82e4e14ec4a68ef023e33b88ea31f19df9ec9f423b81"
+    },
+    "a1_b2_g-2_u-1_b-2_x1": {
+      "seeds": 60,
+      "samples": 7680,
+      "legal": 2745,
+      "hits": 2,
+      "top10_legal": 549,
+      "top10_hits": 2,
+      "raw_sha256": "53cc78f3abe7e939ff72a33c10b4f06e85b5e636db626dcc18a3fa5e0c899e37"
+    },
+    "a1_b4_g-2_u-1_b-1_x1": {
+      "seeds": 60,
+      "samples": 7680,
+      "legal": 3509,
+      "hits": 0,
+      "top10_legal": 588,
+      "top10_hits": 0,
+      "raw_sha256": "af95f1129e52acc8471ada0eb9ad0589c7db76baa008a3c767e77194cfe5a11a"
+    },
+    "a1_b6_g-3_u-1_b0_x2": {
+      "seeds": 60,
+      "samples": 7680,
+      "legal": 3331,
+      "hits": 1,
+      "top10_legal": 561,
+      "top10_hits": 1,
+      "raw_sha256": "db9903eff12afa17c2a0768e8a8a1e4a414170a8f01e2a0c553b40bf15ab71ac"
+    },
+    "a1_b10_g-4_u-1_b1_x2": {
+      "seeds": 60,
+      "samples": 7680,
+      "legal": 2565,
+      "hits": 1,
+      "top10_legal": 549,
+      "top10_hits": 1,
+      "raw_sha256": "76facee764f19ec6fe5168fecee3fe133e8402af60a28ae03845b148d2aab24e"
+    }
+  },
+  "hardware": {
+    "08": {
+      "samples": 10,
+      "legal": 7,
+      "hits": 1,
+      "minimum_energy": -17796,
+      "enumerated_minimum_energy": -17796,
+      "matrix_sha256": "5835ea660d4eaa6c0a109d92d3d62a5fba36a567281ae5a4e346b60155573099",
+      "same_platform_task": "apmcm_q3_gap16_b6",
+      "raw_sha256": "87e400c38460d82f5df5129933855da356fab898b2c6141c5dded19fa67e41f1",
+      "decoded_csv_sha256": "460100281609d415e00e746e4b7e693c586e000a805f8854ba6035ca6e3a19bb"
+    },
+    "12": {
+      "samples": 10,
+      "legal": 4,
+      "hits": 1,
+      "minimum_energy": -17796,
+      "enumerated_minimum_energy": -17796,
+      "matrix_sha256": "5835ea660d4eaa6c0a109d92d3d62a5fba36a567281ae5a4e346b60155573099",
+      "same_platform_task": "apmcm_q3_gap16_b6",
+      "raw_sha256": "87e400c38460d82f5df5129933855da356fab898b2c6141c5dded19fa67e41f1",
+      "decoded_csv_sha256": "80cdc08ce9c894473d3d67a0fb8266df899828ddce8598bb2c14ca2482dea3d1"
+    }
+  },
+  "cloud_task": {
+    "source": "Kaiwu SPQC authenticated console, task details and SPQC-550 resource card",
+    "task_name": "apmcm_q3_gap16_b6",
+    "task_id": "84480e66fc1a4e279ee0c4127e45d9a6",
+    "task_url": "https://platform.qboson.com/taskDetail?id=84480e66fc1a4e279ee0c4127e45d9a6",
+    "status": "COMPLETED",
+    "device": "SPQC-550",
+    "task_mode": "optimization",
+    "matrix_type": "Ising",
+    "platform_created_at": "2026-11-28T15:54:49+08:00",
+    "platform_finished_at": "2026-11-28T15:55:17+08:00",
+    "sdk_completion_observed_at": "2026-11-28T15:55:25+08:00",
+    "platform_single_evolution_ms": 9.464,
+    "observed_optimization_balance_before": 159,
+    "observed_optimization_balance_after": 155,
+    "observed_sampling_balance_after": 0,
+    "new_tasks_submitted_during_followup": 1,
+    "single_task_debit_verified": null
+  }
+}

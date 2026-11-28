@@ -1,0 +1,70 @@
+{
+  "v12_verification": {
+    "model_name": "V1_2__hgb_gap_mix",
+    "file": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\apmcmdq1-v2\\handoff\\v1\\models\\q1_final.joblib",
+    "sha256": "f32dcb430aad07ce68c59a46ecf383bc1e52602bfda7bf75326ba28f1ae2e742",
+    "version": "q1_final_v1_hgb_gap_mix",
+    "name": "hgb_gap_mix",
+    "train_splits": [
+      "02"
+    ],
+    "features": [
+      "A",
+      "B",
+      "X"
+    ],
+    "encoder_fit_seconds": 0.013962900033220649,
+    "head_fit_seconds": 1.0608777001034468
+  },
+  "b2_external_independence_check": {
+    "status": "PASS",
+    "split_seed": 42,
+    "rows": 11256,
+    "folds_checked": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "max_abs_diff_vs_v2_07_oof": 0.0
+  },
+  "reload_consistency_checks": {
+    "PlanB_B2__single": {
+      "status": "PASS",
+      "sample_rows": 300,
+      "sample_id_min": 127,
+      "sample_id_max": 11455,
+      "max_abs_diff_v_hat": 0.0,
+      "max_abs_diff_e_form": 0.0,
+      "max_abs_diff_positive": 0.0,
+      "missing_element_table_tested": true
+    },
+    "PlanC_C5__bag5": {
+      "status": "PASS",
+      "sample_rows": 300,
+      "sample_id_min": 127,
+      "sample_id_max": 11455,
+      "max_abs_diff_v_hat": 0.0,
+      "max_abs_diff_e_form": 0.0,
+      "max_abs_diff_positive": 0.0,
+      "missing_element_table_tested": false
+    },
+    "A1__F2A_D4_C3_G2_N2_N7": {
+      "status": "PASS",
+      "sample_rows": 300,
+      "sample_id_min": 127,
+      "sample_id_max": 11455,
+      "max_abs_diff_v_hat": 0.0,
+      "max_abs_diff_e_form": 0.0,
+      "max_abs_diff_positive": 0.0,
+      "missing_element_table_tested": false
+    },
+    "V1_2__hgb_gap_mix": {
+      "status": "PASS",
+      "sample_rows": 300,
+      "finite_all": true,
+      "sha256_verified": "f32dcb430aad07ce68c59a46ecf383bc1e52602bfda7bf75326ba28f1ae2e742"
+    }
+  }
+}

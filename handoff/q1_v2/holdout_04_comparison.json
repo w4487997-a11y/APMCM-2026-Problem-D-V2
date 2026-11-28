@@ -1,0 +1,49 @@
+{
+  "rows": 3703,
+  "pairwise": {
+    "C5_vs_B2": {
+      "spearman": 0.989283,
+      "top25_overlap": 8,
+      "top50_overlap": 32,
+      "mae_abs_diff": 0.914645
+    },
+    "C5_vs_V12": {
+      "spearman": 0.985295,
+      "top25_overlap": 11,
+      "top50_overlap": 30,
+      "mae_abs_diff": 1.154893
+    },
+    "B2_vs_V12": {
+      "spearman": 0.992888,
+      "top25_overlap": 19,
+      "top50_overlap": 38,
+      "mae_abs_diff": 0.851963
+    }
+  },
+  "al_fluoro_in_top50": {
+    "PlanC_C5__bag5": [
+      {
+        "rank": 31,
+        "id": "13685",
+        "formula": "CaAlO2F",
+        "V_hat": 0.7081081649629271
+      }
+    ],
+    "PlanB_B2__single": [
+      {
+        "rank": 3,
+        "id": "13685",
+        "formula": "CaAlO2F",
+        "V_hat": 0.7332111389125782
+      }
+    ],
+    "V1_2__hgb_gap_mix": [
+      {
+        "rank": 4,
+        "id": "13685",
+        "formula": "CaAlO2F",
+        "V_hat": 1.9636490157170463
+      }
+    ]
+  }
+}

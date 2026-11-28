@@ -1,0 +1,78 @@
+{
+  "08": {
+    "legal_candidates": 8112,
+    "count_cases": 8321,
+    "reference_spin": 208,
+    "minimum_coefficient": -82,
+    "maximum_coefficient": 8,
+    "unique_optimum_id": 13153,
+    "optimum_cell": [
+      67,
+      45
+    ],
+    "optimum_raw_v_hat": 0.009086168073952993,
+    "optimum_ising_energy": -7612.0,
+    "illegal_energy_gap_lower_bound": 16,
+    "lowest_bound_occupancy": [
+      0,
+      1
+    ],
+    "missing_u_gap": 16,
+    "missing_b_gap": 72,
+    "empty_gap": 24,
+    "source_hashes": {
+      "2026 APMCM Problem D/date/08_castelli_q3_pool.csv": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b",
+      "handoff/v2/q3_pool_predictions.csv": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+      "handoff/v2/manifest.json": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a"
+    }
+  },
+  "12": {
+    "legal_candidates": 1587,
+    "count_cases": 8321,
+    "reference_spin": 208,
+    "minimum_coefficient": -82,
+    "maximum_coefficient": 8,
+    "unique_optimum_id": 13153,
+    "optimum_cell": [
+      67,
+      45
+    ],
+    "optimum_raw_v_hat": 0.009086168073952993,
+    "optimum_ising_energy": -7612.0,
+    "illegal_energy_gap_lower_bound": 16,
+    "lowest_bound_occupancy": [
+      0,
+      1
+    ],
+    "missing_u_gap": 16,
+    "missing_b_gap": 72,
+    "empty_gap": 24,
+    "source_hashes": {
+      "2026 APMCM Problem D/date/12_castelli_q3_pool_blind.csv": "321cef2c4fafcf66b7141360e7dc247b9f6f71ac60c6206c0f910303a3f67868",
+      "2026 APMCM Problem D/date/08_castelli_q3_pool.csv": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b",
+      "handoff/v2/q3_blind_predictions.csv": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719",
+      "handoff/v2/manifest.json": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a"
+    }
+  },
+  "same_matrix_and_mapping": true,
+  "matrix_sha256": "3fd4fb77656124ba3eb16e26d02825f7e5a155931679b5e2c73e278dd2dac782",
+  "validation": {
+    "samples": 7680,
+    "legal": 2565,
+    "hits": 1,
+    "top10_legal": 549,
+    "top10_hits": 1,
+    "runs": 60,
+    "top10_samples": 600,
+    "runs_with_hit": 1,
+    "runs_with_top10_legal": 58,
+    "parameters": {
+      "initial_temperature": 64.0,
+      "cutoff_temperature": 0.008,
+      "alpha": 0.96,
+      "iterations_per_t": 100,
+      "size_limit": 128,
+      "process_num": 1
+    }
+  }
+}

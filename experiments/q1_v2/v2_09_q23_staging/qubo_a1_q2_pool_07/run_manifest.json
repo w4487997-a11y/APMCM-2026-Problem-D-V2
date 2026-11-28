@@ -1,0 +1,47 @@
+{
+  "pool": "07",
+  "inputs_sha256": {
+    "2026 APMCM Problem D/date/07_castelli_q2_pool.csv": "a0cd72b4b0ca52269277d4e8287da92d8d8751a291733586fba8a08d8d3f91fe",
+    "experiments/q1_v2/v2_09_q23_staging/handoff_staging_a1/q2_pool_predictions.csv": "10d79754aee9279a612ac821e67fecfa43dc29b1465be6554737928118cdeba7",
+    "experiments/q1_v2/v2_09_q23_staging/handoff_staging_a1/manifest.json": "5b472c5bdddc2a6b326053750cd83577c02769c7e2baca5b90407c300d09d0c4"
+  },
+  "model_version": "q23_v2_planc_a1_single",
+  "legal_candidate_count": 2704,
+  "oracle_id": 13153,
+  "toy_ising_states": 32,
+  "toy_max_ising_residual": 1.7763568394002505e-15,
+  "python": "3.10.11",
+  "run_source_sha256": {
+    "q2/model.py": "369351f3291f753e5bd636b12f4bdfe3ae02bbc624b1aec29d848f9405284980",
+    "q2/precision.py": "40f5d7a53e674bbeb81e2312501a9da646ef875968d8beddd6d85c6fb871196b",
+    "q2/run.py": "e942dc812bc0c9d0e2b68dd269bc29faac4a42b75a7a86f1390f2c4d6c57174a"
+  },
+  "dependencies": {
+    "numpy": "2.2.6",
+    "kaiwu": "1.4.3",
+    "kaiwu-community": "1.0.7"
+  },
+  "solver_runs_per_configuration": 30,
+  "artifacts_sha256": {
+    "decoded_samples.csv": "28e5edd424917b9a0019fa0733574694aa2763c6fd548bbad566e3606421cfc2",
+    "error_attribution.csv": "3d83b2f84be6392f40227d295b32916bbc9fb57d545aa3aa6a0b9dc02e516f10",
+    "hardware_jobs.json": "83e4db8576eb16645ed370fb975a031579c3452c36bdfd8823ef047a3bdb9c20",
+    "ising_equivalence.csv": "103f30d3c10b469f6f9245c8f21fe5c44bc5235a4f0cae60dc5815da53ed8a92",
+    "ising_float.npz": "cb192e5080d7883cf571cca0d5006ac813751516974ddc9c758970023c2805aa",
+    "ising_hardware_int8.csv": "7691364cd5b04465dd88af9e459c6a0bccfd406f6279ed4030dfe1555e89ea22",
+    "ising_int8.npz": "3794a607fc09656a1593fad77beb4993c56c2d45fc63941a4310f155ff086806",
+    "ising_mapping.json": "eeaa96165345366190e4ca9a800dbb20419976b90aa2402d3e752b2b49a08baf",
+    "precision_selection.json": "0f8d2ef537a3e0b8a68ee592ef2bf5b7e6d9958f4b6dec582b88378c9e913f42",
+    "precision_sweep.csv": "a986aa674a1110b386e26b63c6532be490f11bf7cc32df250a9b41be7cd2a8c2",
+    "q2_energy_audit.json": "62ddcc080e2c1c14880e7ba8bd0394564dbf154681c764b91525203ad602e039",
+    "q2_mapping.json": "e6a92e4455055404725fe4b6ed50e3bf6658f902e4810a386d96997b691afd1a",
+    "q2_oracle.csv": "12a52a47d311b2c1c5775b85bc01b179f8dc6dd9c49289cf6d72a23be42b7eec",
+    "q2_qubo.npz": "99bcd45a1f9bc44e144733c931c8f3d5be501bd01f7e478786e49bec1bb1a3b5",
+    "resource_cost.csv": "e58a15a75d402dca81083d1abe5aca2971d1bb5aa989be32770252633ae11573",
+    "samples_raw/certified_int8.npz": "a57cb7875605a415a5ea366bcf9d50cef035135f98086beede5cfadeda37c11a",
+    "samples_raw/direct_int8.npz": "178f417288cf137195c849961b11e7deff167b716746bc7f25a16e94a979d2c7",
+    "samples_raw/float.npz": "fcefb0f221666e2ab9c6892f2899d15c407b6b0224a2360d230c83186cb0c34d",
+    "solver_runs.csv": "6a4c6a954bfc0f8187bc29095c0ad4bf5066da88a18f14ef13a827a2012e42a2",
+    "solver_summary.json": "3e119ead8f23edfc7f2367d614abe15504e057fdc7e08c34b9ead88c798ee13f"
+  }
+}

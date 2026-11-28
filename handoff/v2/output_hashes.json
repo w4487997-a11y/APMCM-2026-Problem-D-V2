@@ -1,0 +1,20 @@
+{
+  "ACCEPTANCE.md": "c410aed7d079297633dce68797773892f24090194a99188f2c92524462816183",
+  "candidate_predictions.csv": "be5d3a4f5966c29fc0f60cce29c4f81b6a99c9ef5ca623039e12190b0dd5e0fc",
+  "manifest.json": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
+  "models/q1_v2_backup_b2.joblib": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+  "models/q1_v2_final.joblib": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+  "models/q23_v2_final.joblib": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+  "provenance/element_provenance.json": "77f6d3c5876cc455349bf1c6d234d259b8a42e26833b6c9b42a00223a56fe942",
+  "provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "q1_holdout_details_b2_backup.csv": "bb1249ecd212814f3c1ba8c2c78513834f2d0b8af3483a4b46db5e6ad1caba9f",
+  "q1_holdout_details_c5.csv": "9e4ed6fdbd7e571a4e778a22dfba4f033f3addde53ef123a7b47802ac1822b5b",
+  "q1_holdout_predictions.csv": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+  "q1_holdout_predictions_b2_backup.csv": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+  "q23_submodel_details_union.csv": "92c6981f53bc7bd7823d2238e21a4656f1cadb231c96a9b6ee409cd0fdc57e66",
+  "q2_blind_predictions.csv": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+  "q2_pool_predictions.csv": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+  "q3_blind_predictions.csv": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719",
+  "q3_pool_predictions.csv": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+  "v2_source.bundle": "da4cff8f1a69c2f326943da1bc28fcbe35e79b661b39996580a7afd8edd73265"
+}

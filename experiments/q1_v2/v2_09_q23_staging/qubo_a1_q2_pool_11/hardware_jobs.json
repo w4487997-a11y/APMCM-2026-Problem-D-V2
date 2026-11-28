@@ -1,0 +1,13 @@
+{
+  "status": "NOT_SUBMITTED",
+  "pool": "11",
+  "local_simulation_only": true,
+  "matrix": "ising_hardware_int8.csv",
+  "matrix_sha256": "9777d58ba0d09706582aeeaffcb122e396799004c3052da19b3706b0b62c793f",
+  "logical_variables": 104,
+  "spins": 105,
+  "task_id": null,
+  "physical_occupancy": null,
+  "queue_seconds": null,
+  "official_result": null
+}

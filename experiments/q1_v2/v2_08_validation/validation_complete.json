@@ -1,0 +1,21 @@
+{
+  "stage": "V2-08",
+  "single_shot_validation_completed": true,
+  "val_input_03": {
+    "file": "03_castelli_val.csv",
+    "sha256": "42a62b0fa114a736ea5003ad48615359d8d1046bf73286c8ccefc5a386df2d3d",
+    "rows": 3969
+  },
+  "val_disjoint_ab_pairs": 567,
+  "inference_seconds": {
+    "V1_2__hgb_gap_mix": 0.9795,
+    "PlanB_B2__single": 0.7922,
+    "PlanC_C5__bag5": 6.069,
+    "A1__F2A_D4_C3_G2_N2_N7": 2.5819
+  },
+  "n_boot": 1000,
+  "bootstrap_seed": 42,
+  "bootstrap_note": "Paired (A,B)-cluster bootstrap computed from fixed 03 predictions; excludes training/selection variance and is NOT a p-value.",
+  "total_validate_elapsed_seconds": 37.35,
+  "freeze_manifest_sha256": "ef436335832df724301215bc06b615c6c3a8a9350651a4a37eb6be255662c759"
+}

@@ -1,0 +1,676 @@
+{
+  "c5_pool_07": {
+    "status": "PASS",
+    "pool": "07",
+    "model_version": "q23_v2_planc_c5_bag5",
+    "checked_legal_states": 2704,
+    "int8_level": 1,
+    "sdk_int8_preflight": true,
+    "q2_optimum": {
+      "id": "13153",
+      "formula": "LaTiO2N",
+      "A": "La",
+      "B": "Ti",
+      "V_hat": 0.009086168073952993
+    },
+    "sample_checks": {
+      "float": {
+        "checked_sdk_samples": 3840,
+        "legal": 602,
+        "feasibility_rate": 0.15677083333333333,
+        "oracle_hits": 0,
+        "oracle_hit_rate": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_min_energy": 30,
+        "best_legal_sdk_sample": {
+          "pool": "07",
+          "configuration": "float",
+          "seed": 20261138,
+          "sample_index": 71,
+          "ising_energy": -2772.472965745261,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "12156",
+          "A": "Sr",
+          "B": "Nb",
+          "X": "NO2",
+          "V_hat": 0.017241112598194767,
+          "gap_to_float_oracle": 0.008154944524241774,
+          "hit_float_oracle": false
+        }
+      },
+      "direct_int8": {
+        "checked_sdk_samples": 3516,
+        "legal": 410,
+        "feasibility_rate": 0.11660978384527873,
+        "oracle_hits": 0,
+        "oracle_hit_rate": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_min_energy": 0,
+        "best_legal_sdk_sample": {
+          "pool": "07",
+          "configuration": "direct_int8",
+          "seed": 20261129,
+          "sample_index": 100,
+          "ising_energy": -14402.0,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "8090",
+          "A": "Ba",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": 0.11677979220770665,
+          "gap_to_float_oracle": 0.10769362413375366,
+          "hit_float_oracle": false
+        }
+      },
+      "certified_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 1495,
+        "feasibility_rate": 0.3893229166666667,
+        "oracle_hits": 1,
+        "oracle_hit_rate": 0.00026041666666666666,
+        "runs_with_hit": 1,
+        "runs_with_legal_sdk_min_energy": 1,
+        "best_legal_sdk_sample": {
+          "pool": "07",
+          "configuration": "certified_int8",
+          "seed": 20261142,
+          "sample_index": 71,
+          "ising_energy": -10510.0,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009086168073952993,
+          "gap_to_float_oracle": 0.0,
+          "hit_float_oracle": true
+        }
+      }
+    }
+  },
+  "c5_pool_11": {
+    "status": "PASS",
+    "pool": "11",
+    "model_version": "q23_v2_planc_c5_bag5",
+    "checked_legal_states": 529,
+    "int8_level": 3,
+    "sdk_int8_preflight": true,
+    "q2_optimum": {
+      "id": "13153",
+      "formula": "LaTiO2N",
+      "A": "La",
+      "B": "Ti",
+      "V_hat": 0.009086168073952993
+    },
+    "sample_checks": {
+      "float": {
+        "checked_sdk_samples": 3840,
+        "legal": 342,
+        "feasibility_rate": 0.0890625,
+        "oracle_hits": 1,
+        "oracle_hit_rate": 0.00026041666666666666,
+        "runs_with_hit": 1,
+        "runs_with_legal_sdk_min_energy": 30,
+        "best_legal_sdk_sample": {
+          "pool": "11",
+          "configuration": "float",
+          "seed": 20261135,
+          "sample_index": 69,
+          "ising_energy": -3692.1836596349217,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009086168073952993,
+          "gap_to_float_oracle": 0.0,
+          "hit_float_oracle": true
+        }
+      },
+      "direct_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 0,
+        "feasibility_rate": 0.0,
+        "oracle_hits": 0,
+        "oracle_hit_rate": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_min_energy": 0,
+        "best_legal_sdk_sample": null
+      },
+      "certified_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 108,
+        "feasibility_rate": 0.028125,
+        "oracle_hits": 5,
+        "oracle_hit_rate": 0.0013020833333333333,
+        "runs_with_hit": 5,
+        "runs_with_legal_sdk_min_energy": 5,
+        "best_legal_sdk_sample": {
+          "pool": "11",
+          "configuration": "certified_int8",
+          "seed": 20261127,
+          "sample_index": 119,
+          "ising_energy": -11238.0,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009086168073952993,
+          "gap_to_float_oracle": 0.0,
+          "hit_float_oracle": true
+        }
+      }
+    }
+  },
+  "c5_pool_08": {
+    "status": "PASS",
+    "pool": "08",
+    "model_version": "q23_v2_planc_c5_bag5",
+    "checked_legal_states": 8112,
+    "int8_level": 1,
+    "sdk_int8_preflight": true,
+    "integer_illegal_lower_bound": 0.5,
+    "oracle": {
+      "id": "13153",
+      "formula": "LaTiO2N",
+      "A": "La",
+      "B": "Ti",
+      "X": "NO2",
+      "V_hat": "0.0090861680739529934"
+    },
+    "samples": {
+      "float": {
+        "checked_raw_samples": 3840,
+        "legal": 293,
+        "feasible_rate": 0.07630208333333334,
+        "hits": 0,
+        "hit_rate_all": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_minimum": 30,
+        "best_legal_sdk_sample": {
+          "configuration": "float",
+          "seed": 20261136,
+          "sample_index": 98,
+          "ising_energy": -13889.747193626701,
+          "count_U": 1,
+          "count_B": 1,
+          "legal": true,
+          "id": "15668",
+          "A": "La",
+          "B": "Si",
+          "X": "NO2",
+          "V_hat": 0.061811672548944235,
+          "gap_to_float_oracle": 0.05272550447499124,
+          "hit": false
+        }
+      },
+      "direct_int8": {
+        "checked_raw_samples": 3840,
+        "legal": 0,
+        "feasible_rate": 0.0,
+        "hits": 0,
+        "hit_rate_all": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_minimum": 0,
+        "best_legal_sdk_sample": null
+      },
+      "certified_int8": {
+        "checked_raw_samples": 3840,
+        "legal": 1232,
+        "feasible_rate": 0.32083333333333336,
+        "hits": 1,
+        "hit_rate_all": 0.00026041666666666666,
+        "runs_with_hit": 1,
+        "runs_with_legal_sdk_minimum": 1,
+        "best_legal_sdk_sample": {
+          "configuration": "certified_int8",
+          "seed": 20261144,
+          "sample_index": 127,
+          "ising_energy": -14310.0,
+          "count_U": 1,
+          "count_B": 1,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009086168073952993,
+          "gap_to_float_oracle": 0.0,
+          "hit": true
+        }
+      }
+    }
+  },
+  "c5_pool_12": {
+    "status": "PASS",
+    "pool": "12",
+    "model_version": "q23_v2_planc_c5_bag5",
+    "checked_legal_states": 1587,
+    "int8_level": 1,
+    "sdk_int8_preflight": true,
+    "integer_illegal_lower_bound": 0.5,
+    "oracle": {
+      "id": "13153",
+      "formula": "LaTiO2N",
+      "A": "La",
+      "B": "Ti",
+      "X": "NO2",
+      "V_hat": "0.0090861680739529934"
+    },
+    "samples": {
+      "float": {
+        "checked_raw_samples": 3840,
+        "legal": 158,
+        "feasible_rate": 0.04114583333333333,
+        "hits": 0,
+        "hit_rate_all": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_minimum": 30,
+        "best_legal_sdk_sample": {
+          "configuration": "float",
+          "seed": 20261145,
+          "sample_index": 90,
+          "ising_energy": -16629.910147212653,
+          "count_U": 1,
+          "count_B": 1,
+          "legal": true,
+          "id": "14912",
+          "A": "Ca",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": 0.025257755543554944,
+          "gap_to_float_oracle": 0.01617158746960195,
+          "hit": false
+        }
+      },
+      "direct_int8": {
+        "checked_raw_samples": 3840,
+        "legal": 0,
+        "feasible_rate": 0.0,
+        "hits": 0,
+        "hit_rate_all": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_minimum": 0,
+        "best_legal_sdk_sample": null
+      },
+      "certified_int8": {
+        "checked_raw_samples": 3840,
+        "legal": 209,
+        "feasible_rate": 0.054427083333333334,
+        "hits": 1,
+        "hit_rate_all": 0.00026041666666666666,
+        "runs_with_hit": 1,
+        "runs_with_legal_sdk_minimum": 1,
+        "best_legal_sdk_sample": {
+          "configuration": "certified_int8",
+          "seed": 20261144,
+          "sample_index": 127,
+          "ising_energy": -14310.0,
+          "count_U": 1,
+          "count_B": 1,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009086168073952993,
+          "gap_to_float_oracle": 0.0,
+          "hit": true
+        }
+      }
+    }
+  },
+  "a1_pool_07": {
+    "status": "PASS",
+    "pool": "07",
+    "model_version": "q23_v2_planc_a1_single",
+    "checked_legal_states": 2704,
+    "int8_level": 1,
+    "sdk_int8_preflight": true,
+    "q2_optimum": {
+      "id": "13153",
+      "formula": "LaTiO2N",
+      "A": "La",
+      "B": "Ti",
+      "V_hat": 0.009565385484930964
+    },
+    "sample_checks": {
+      "float": {
+        "checked_sdk_samples": 3840,
+        "legal": 569,
+        "feasibility_rate": 0.14817708333333332,
+        "oracle_hits": 2,
+        "oracle_hit_rate": 0.0005208333333333333,
+        "runs_with_hit": 2,
+        "runs_with_legal_sdk_min_energy": 30,
+        "best_legal_sdk_sample": {
+          "pool": "07",
+          "configuration": "float",
+          "seed": 20261131,
+          "sample_index": 104,
+          "ising_energy": -2783.506770380599,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009565385484930964,
+          "gap_to_float_oracle": 0.0,
+          "hit_float_oracle": true
+        }
+      },
+      "direct_int8": {
+        "checked_sdk_samples": 3559,
+        "legal": 404,
+        "feasibility_rate": 0.11351503231244732,
+        "oracle_hits": 0,
+        "oracle_hit_rate": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_min_energy": 0,
+        "best_legal_sdk_sample": {
+          "pool": "07",
+          "configuration": "direct_int8",
+          "seed": 20261150,
+          "sample_index": 56,
+          "ising_energy": -14338.0,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "2269",
+          "A": "Sr",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": 0.03368828678023386,
+          "gap_to_float_oracle": 0.024122901295302895,
+          "hit_float_oracle": false
+        }
+      },
+      "certified_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 1495,
+        "feasibility_rate": 0.3893229166666667,
+        "oracle_hits": 1,
+        "oracle_hit_rate": 0.00026041666666666666,
+        "runs_with_hit": 1,
+        "runs_with_legal_sdk_min_energy": 1,
+        "best_legal_sdk_sample": {
+          "pool": "07",
+          "configuration": "certified_int8",
+          "seed": 20261142,
+          "sample_index": 71,
+          "ising_energy": -10510.0,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009565385484930964,
+          "gap_to_float_oracle": 0.0,
+          "hit_float_oracle": true
+        }
+      }
+    }
+  },
+  "a1_pool_11": {
+    "status": "PASS",
+    "pool": "11",
+    "model_version": "q23_v2_planc_a1_single",
+    "checked_legal_states": 529,
+    "int8_level": 3,
+    "sdk_int8_preflight": true,
+    "q2_optimum": {
+      "id": "13153",
+      "formula": "LaTiO2N",
+      "A": "La",
+      "B": "Ti",
+      "V_hat": 0.009565385484930964
+    },
+    "sample_checks": {
+      "float": {
+        "checked_sdk_samples": 3840,
+        "legal": 342,
+        "feasibility_rate": 0.0890625,
+        "oracle_hits": 2,
+        "oracle_hit_rate": 0.0005208333333333333,
+        "runs_with_hit": 2,
+        "runs_with_legal_sdk_min_energy": 30,
+        "best_legal_sdk_sample": {
+          "pool": "11",
+          "configuration": "float",
+          "seed": 20261133,
+          "sample_index": 109,
+          "ising_energy": -3690.4167697908615,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009565385484930964,
+          "gap_to_float_oracle": 0.0,
+          "hit_float_oracle": true
+        }
+      },
+      "direct_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 0,
+        "feasibility_rate": 0.0,
+        "oracle_hits": 0,
+        "oracle_hit_rate": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_min_energy": 0,
+        "best_legal_sdk_sample": null
+      },
+      "certified_int8": {
+        "checked_sdk_samples": 3840,
+        "legal": 133,
+        "feasibility_rate": 0.03463541666666667,
+        "oracle_hits": 5,
+        "oracle_hit_rate": 0.0013020833333333333,
+        "runs_with_hit": 5,
+        "runs_with_legal_sdk_min_energy": 5,
+        "best_legal_sdk_sample": {
+          "pool": "11",
+          "configuration": "certified_int8",
+          "seed": 20261127,
+          "sample_index": 112,
+          "ising_energy": -11190.0,
+          "count_A": 1,
+          "count_B": 1,
+          "one_hot": true,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009565385484930964,
+          "gap_to_float_oracle": 0.0,
+          "hit_float_oracle": true
+        }
+      }
+    }
+  },
+  "a1_pool_08": {
+    "status": "PASS",
+    "pool": "08",
+    "model_version": "q23_v2_planc_a1_single",
+    "checked_legal_states": 8112,
+    "int8_level": 1,
+    "sdk_int8_preflight": true,
+    "integer_illegal_lower_bound": 0.5,
+    "oracle": {
+      "id": "13153",
+      "formula": "LaTiO2N",
+      "A": "La",
+      "B": "Ti",
+      "X": "NO2",
+      "V_hat": "0.0095653854849309643"
+    },
+    "samples": {
+      "float": {
+        "checked_raw_samples": 3840,
+        "legal": 306,
+        "feasible_rate": 0.0796875,
+        "hits": 0,
+        "hit_rate_all": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_minimum": 30,
+        "best_legal_sdk_sample": {
+          "configuration": "float",
+          "seed": 20261137,
+          "sample_index": 78,
+          "ising_energy": -13915.899908140218,
+          "count_U": 1,
+          "count_B": 1,
+          "legal": true,
+          "id": "18893",
+          "A": "Rb",
+          "B": "Ti",
+          "X": "FO2",
+          "V_hat": 0.06010254655561388,
+          "gap_to_float_oracle": 0.050537161070682915,
+          "hit": false
+        }
+      },
+      "direct_int8": {
+        "checked_raw_samples": 3840,
+        "legal": 0,
+        "feasible_rate": 0.0,
+        "hits": 0,
+        "hit_rate_all": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_minimum": 0,
+        "best_legal_sdk_sample": null
+      },
+      "certified_int8": {
+        "checked_raw_samples": 3840,
+        "legal": 1232,
+        "feasible_rate": 0.32083333333333336,
+        "hits": 1,
+        "hit_rate_all": 0.00026041666666666666,
+        "runs_with_hit": 1,
+        "runs_with_legal_sdk_minimum": 1,
+        "best_legal_sdk_sample": {
+          "configuration": "certified_int8",
+          "seed": 20261144,
+          "sample_index": 127,
+          "ising_energy": -14310.0,
+          "count_U": 1,
+          "count_B": 1,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009565385484930964,
+          "gap_to_float_oracle": 0.0,
+          "hit": true
+        }
+      }
+    }
+  },
+  "a1_pool_12": {
+    "status": "PASS",
+    "pool": "12",
+    "model_version": "q23_v2_planc_a1_single",
+    "checked_legal_states": 1587,
+    "int8_level": 1,
+    "sdk_int8_preflight": true,
+    "integer_illegal_lower_bound": 0.5,
+    "oracle": {
+      "id": "13153",
+      "formula": "LaTiO2N",
+      "A": "La",
+      "B": "Ti",
+      "X": "NO2",
+      "V_hat": "0.0095653854849309643"
+    },
+    "samples": {
+      "float": {
+        "checked_raw_samples": 3840,
+        "legal": 169,
+        "feasible_rate": 0.04401041666666667,
+        "hits": 0,
+        "hit_rate_all": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_minimum": 30,
+        "best_legal_sdk_sample": {
+          "configuration": "float",
+          "seed": 20261139,
+          "sample_index": 119,
+          "ising_energy": -16627.395443359605,
+          "count_U": 1,
+          "count_B": 1,
+          "legal": true,
+          "id": "4657",
+          "A": "Rb",
+          "B": "Nb",
+          "X": "O3",
+          "V_hat": 0.024335421900016918,
+          "gap_to_float_oracle": 0.014770036415085954,
+          "hit": false
+        }
+      },
+      "direct_int8": {
+        "checked_raw_samples": 3840,
+        "legal": 0,
+        "feasible_rate": 0.0,
+        "hits": 0,
+        "hit_rate_all": 0.0,
+        "runs_with_hit": 0,
+        "runs_with_legal_sdk_minimum": 0,
+        "best_legal_sdk_sample": null
+      },
+      "certified_int8": {
+        "checked_raw_samples": 3840,
+        "legal": 209,
+        "feasible_rate": 0.054427083333333334,
+        "hits": 1,
+        "hit_rate_all": 0.00026041666666666666,
+        "runs_with_hit": 1,
+        "runs_with_legal_sdk_minimum": 1,
+        "best_legal_sdk_sample": {
+          "configuration": "certified_int8",
+          "seed": 20261144,
+          "sample_index": 127,
+          "ising_energy": -14310.0,
+          "count_U": 1,
+          "count_B": 1,
+          "legal": true,
+          "id": "13153",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": 0.009565385484930964,
+          "gap_to_float_oracle": 0.0,
+          "hit": true
+        }
+      }
+    }
+  }
+}

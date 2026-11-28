@@ -1,0 +1,19 @@
+{
+  "source": "Kaiwu SPQC authenticated console, task details and SPQC-550 resource card",
+  "task_name": "apmcm_q3_gap16_b6",
+  "task_id": "84480e66fc1a4e279ee0c4127e45d9a6",
+  "task_url": "https://platform.qboson.com/taskDetail?id=84480e66fc1a4e279ee0c4127e45d9a6",
+  "status": "COMPLETED",
+  "device": "SPQC-550",
+  "task_mode": "optimization",
+  "matrix_type": "Ising",
+  "platform_created_at": "2026-11-28T15:54:49+08:00",
+  "platform_finished_at": "2026-11-28T15:55:17+08:00",
+  "sdk_completion_observed_at": "2026-11-28T15:55:25+08:00",
+  "platform_single_evolution_ms": 9.4640,
+  "observed_optimization_balance_before": 159,
+  "observed_optimization_balance_after": 155,
+  "observed_sampling_balance_after": 0,
+  "new_tasks_submitted_during_followup": 1,
+  "single_task_debit_verified": null
+}

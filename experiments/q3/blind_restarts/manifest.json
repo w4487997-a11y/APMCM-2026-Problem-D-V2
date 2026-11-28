@@ -1,0 +1,18 @@
+{
+  "pool": "12",
+  "model_version": "q23_v2_planc_c5_bag5",
+  "runs_per_config": 120,
+  "seed_first": 20261157,
+  "seed_last": 20261276,
+  "matrix_sha256": {
+    "ising_float.npz": "54146951333c036758018c663c447acadcbe48604b914ea5465d862670561e51",
+    "ising_int8.npz": "e925a25bf4435006e2bb05cda1782d63b49b4e187c504764b5e3b31f5733aa06"
+  },
+  "artifacts_sha256": {
+    "decoded_samples.csv": "016f4812a2fb527c1a0215ad87067b6ab960a184bfd1c74801bbae5beb3f77c6",
+    "samples_raw/certified_int8.npz": "b7879864afcc552ae9852c618ef593dd4035dad8be3eaf200758cd22cfcd49d4",
+    "samples_raw/float.npz": "120b883ce9fe6adc7847afee7727d48e0a6857ff20570aec672e843e5083ffc8",
+    "solver_runs.csv": "b6b28607b0f59231d349d7887fd25ba9a314799ae0e89beb242fef4854ee1142",
+    "solver_summary.json": "72b7fbc72f8273f9d8973be6d18453dc4d786950d7357c2d4b44f63d9bbe2c0d"
+  }
+}

@@ -1,0 +1,1204 @@
+{
+  "results": [
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "PlanB_B2__single",
+      "space": "ALL_03",
+      "clusters": 567,
+      "rows": 3969,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.16546788362261905,
+        "sd": 0.022841106563947135,
+        "q025": -0.21187453771231957,
+        "median": -0.16578300151638192,
+        "q975": -0.12097123264094789,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -0.7794437079725348,
+        "sd": 0.3903698321147905,
+        "q025": -1.5813848036603102,
+        "median": -0.7560634619419857,
+        "q975": -0.045127788930788976,
+        "gt_zero_fraction": 0.021,
+        "lt_zero_fraction": 0.979
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.067,
+        "sd": 0.08430247272118954,
+        "q025": -0.08100000000000002,
+        "median": 0.07999999999999996,
+        "q975": 0.24,
+        "gt_zero_fraction": 0.711,
+        "lt_zero_fraction": 0.149
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.08230000000000001,
+        "sd": 0.06499949949757255,
+        "q025": -0.03999999999999998,
+        "median": 0.08000000000000002,
+        "q975": 0.21999999999999997,
+        "gt_zero_fraction": 0.871,
+        "lt_zero_fraction": 0.075
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.07465000000000001,
+        "sd": 0.04854930004165389,
+        "q025": -0.010000000000000009,
+        "median": 0.07000000000000006,
+        "q975": 0.17000000000000004,
+        "gt_zero_fraction": 0.929,
+        "lt_zero_fraction": 0.052
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -8.356249485706238,
+        "sd": 18.379283837620267,
+        "q025": -48.348399999999984,
+        "median": 0.4576530933760002,
+        "q975": 0.4576530933760002,
+        "gt_zero_fraction": 0.637,
+        "lt_zero_fraction": 0.233
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.6069202690662397,
+        "sd": 2.8771242133583725,
+        "q025": -4.209999999999996,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.018,
+        "lt_zero_fraction": 0.208
+      }
+    },
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "PlanB_B2__single",
+      "space": "Q2_NO2",
+      "clusters": 567,
+      "rows": 567,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.15123480786049487,
+        "sd": 0.04281621013439578,
+        "q025": -0.2368042770515533,
+        "median": -0.1500983415359578,
+        "q975": -0.06740370933497153,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -1.169034379759269,
+        "sd": 0.5917746579686043,
+        "q025": -2.344499526151442,
+        "median": -1.1429306369981354,
+        "q975": -0.07339274261384576,
+        "gt_zero_fraction": 0.02,
+        "lt_zero_fraction": 0.98
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.12756,
+        "sd": 0.0696771217926035,
+        "q025": 0.0,
+        "median": 0.12,
+        "q975": 0.27999999999999997,
+        "gt_zero_fraction": 0.952,
+        "lt_zero_fraction": 0.005
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.0363,
+        "sd": 0.03615545902373827,
+        "q025": -0.020000000000000018,
+        "median": 0.020000000000000018,
+        "q975": 0.12,
+        "gt_zero_fraction": 0.707,
+        "lt_zero_fraction": 0.031
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.08193000000000003,
+        "sd": 0.041073862274713865,
+        "q025": 0.010000000000000009,
+        "median": 0.08000000000000007,
+        "q975": 0.16024999999999992,
+        "gt_zero_fraction": 0.98,
+        "lt_zero_fraction": 0.002
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": 0.057625325984628016,
+        "sd": 0.7042296571025073,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 1.8697794861880002,
+        "gt_zero_fraction": 0.034,
+        "lt_zero_fraction": 0.011
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.09080334756904798,
+        "sd": 0.6130963305199075,
+        "q025": -1.5433625094600005,
+        "median": 0.0,
+        "q975": 0.4256990233893001,
+        "gt_zero_fraction": 0.027,
+        "lt_zero_fraction": 0.079
+      }
+    },
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "PlanB_B2__single",
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 567,
+      "rows": 1701,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.2829574794649746,
+        "sd": 0.034060561606938586,
+        "q025": -0.35151210574501635,
+        "median": -0.2827994919669983,
+        "q975": -0.21827890078924764,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -1.3364818632421602,
+        "sd": 0.5445678335873714,
+        "q025": -2.4639602583351916,
+        "median": -1.3165321781005912,
+        "q975": -0.27756404104146604,
+        "gt_zero_fraction": 0.009,
+        "lt_zero_fraction": 0.991
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.07996,
+        "sd": 0.08237708652522487,
+        "q025": -0.08000000000000002,
+        "median": 0.08000000000000002,
+        "q975": 0.24,
+        "gt_zero_fraction": 0.769,
+        "lt_zero_fraction": 0.107
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.21168,
+        "sd": 0.05657896056644005,
+        "q025": 0.09999999999999998,
+        "median": 0.21999999999999997,
+        "q975": 0.32,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.14582,
+        "sd": 0.054393807425903606,
+        "q025": 0.04999999999999999,
+        "median": 0.14000000000000007,
+        "q975": 0.26,
+        "gt_zero_fraction": 0.996,
+        "lt_zero_fraction": 0.003
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -3.4613226441366316,
+        "sd": 11.945972871577842,
+        "q025": -46.199999999999996,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.009,
+        "lt_zero_fraction": 0.109
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -8.037224163054747,
+        "sd": 16.420574810691445,
+        "q025": -46.199999999999996,
+        "median": -0.3199999999999995,
+        "q975": 5.528000000000002,
+        "gt_zero_fraction": 0.062,
+        "lt_zero_fraction": 0.728
+      }
+    },
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "PlanC_C5__bag5",
+      "space": "ALL_03",
+      "clusters": 567,
+      "rows": 3969,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.3987155126740793,
+        "sd": 0.04039209681706609,
+        "q025": -0.4793966765895543,
+        "median": -0.3985220284458497,
+        "q975": -0.3196849886295117,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -4.972051408007808,
+        "sd": 0.6135807072431705,
+        "q025": -6.245771323887158,
+        "median": -4.973260744383153,
+        "q975": -3.7789448503256713,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.2664,
+        "sd": 0.08801128328791703,
+        "q025": 0.12,
+        "median": 0.27999999999999997,
+        "q975": 0.44000000000000006,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.28148,
+        "sd": 0.06565150203704193,
+        "q025": 0.15999999999999998,
+        "median": 0.28,
+        "q975": 0.4,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.27394,
+        "sd": 0.05851923530687068,
+        "q025": 0.16000000000000003,
+        "median": 0.2799999999999999,
+        "q975": 0.39,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": 16.1956446906364,
+        "sd": 30.09226074600808,
+        "q025": -48.79281519830999,
+        "median": 0.3403999999999996,
+        "q975": 46.2204,
+        "gt_zero_fraction": 0.603,
+        "lt_zero_fraction": 0.271
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.7135325423433676,
+        "sd": 4.351426503581978,
+        "q025": -6.667807932400002,
+        "median": 0.0,
+        "q975": 0.3403999999999996,
+        "gt_zero_fraction": 0.036,
+        "lt_zero_fraction": 0.346
+      }
+    },
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "PlanC_C5__bag5",
+      "space": "Q2_NO2",
+      "clusters": 567,
+      "rows": 567,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.4021154440151979,
+        "sd": 0.0628683625624171,
+        "q025": -0.5238711069382959,
+        "median": -0.4007700050040406,
+        "q975": -0.2807787896321881,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -5.516813684682274,
+        "sd": 0.9620164049929719,
+        "q025": -7.47104831943957,
+        "median": -5.517798544689594,
+        "q975": -3.69120813448764,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.21187999999999999,
+        "sd": 0.0954189204003607,
+        "q025": 0.039999999999999925,
+        "median": 0.20000000000000007,
+        "q975": 0.4,
+        "gt_zero_fraction": 0.978,
+        "lt_zero_fraction": 0.007
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.10412000000000003,
+        "sd": 0.04436433019660945,
+        "q025": 0.020000000000000018,
+        "median": 0.09999999999999998,
+        "q975": 0.18000000000000005,
+        "gt_zero_fraction": 0.983,
+        "lt_zero_fraction": 0.006
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.15800000000000003,
+        "sd": 0.05766389793558118,
+        "q025": 0.050000000000000044,
+        "median": 0.15500000000000003,
+        "q975": 0.2699999999999999,
+        "gt_zero_fraction": 0.999,
+        "lt_zero_fraction": 0.001
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.4651595027633241,
+        "sd": 2.098835347028434,
+        "q025": -6.610384448644002,
+        "median": 0.0,
+        "q975": 1.4455359756439987,
+        "gt_zero_fraction": 0.037,
+        "lt_zero_fraction": 0.085
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.16011841666175997,
+        "sd": 0.8189656894887021,
+        "q025": -1.5433625094600005,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.005,
+        "lt_zero_fraction": 0.094
+      }
+    },
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "PlanC_C5__bag5",
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 567,
+      "rows": 1701,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.5805216406717261,
+        "sd": 0.058770924053207836,
+        "q025": -0.6975322260258862,
+        "median": -0.5787042460495376,
+        "q975": -0.4699861645153256,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -4.997310944609216,
+        "sd": 0.7610400862624515,
+        "q025": -6.472466069204749,
+        "median": -5.00864304891619,
+        "q975": -3.523893895408232,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.24076000000000006,
+        "sd": 0.09933221677426357,
+        "q025": 0.040000000000000036,
+        "median": 0.24,
+        "q975": 0.43999999999999995,
+        "gt_zero_fraction": 0.99,
+        "lt_zero_fraction": 0.002
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.35986,
+        "sd": 0.05940967858783541,
+        "q025": 0.24000000000000005,
+        "median": 0.36,
+        "q975": 0.48,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.30031,
+        "sd": 0.06478580941148378,
+        "q025": 0.18000000000000005,
+        "median": 0.3,
+        "q975": 0.42999999999999994,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -14.418740277931676,
+        "sd": 20.336865626037046,
+        "q025": -48.639999999999986,
+        "median": -2.759999999999991,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.007,
+        "lt_zero_fraction": 0.711
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -10.598864264569809,
+        "sd": 18.484113785892642,
+        "q025": -46.12629,
+        "median": -0.3199999999999995,
+        "q975": 4.460399999999996,
+        "gt_zero_fraction": 0.046,
+        "lt_zero_fraction": 0.734
+      }
+    },
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "A1__F2A_D4_C3_G2_N2_N7",
+      "space": "ALL_03",
+      "clusters": 567,
+      "rows": 3969,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.35140580910431135,
+        "sd": 0.040331815633291856,
+        "q025": -0.4327185621639971,
+        "median": -0.35176078710841907,
+        "q975": -0.27248524988772826,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -4.858483649082824,
+        "sd": 0.6184108489811021,
+        "q025": -6.133750792281146,
+        "median": -4.874692072235502,
+        "q975": -3.6751814014525688,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.26652000000000003,
+        "sd": 0.08887174909828087,
+        "q025": 0.08000000000000007,
+        "median": 0.27999999999999997,
+        "q975": 0.44000000000000006,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.27065999999999996,
+        "sd": 0.06553059330311804,
+        "q025": 0.14000000000000007,
+        "median": 0.27,
+        "q975": 0.39999999999999997,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.26859,
+        "sd": 0.05987066390475718,
+        "q025": 0.15000000000000002,
+        "median": 0.27,
+        "q975": 0.38024999999999975,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -2.0608638079323978,
+        "sd": 27.237321943099992,
+        "q025": -48.639999999999986,
+        "median": 0.3403999999999996,
+        "q975": 46.2204,
+        "gt_zero_fraction": 0.559,
+        "lt_zero_fraction": 0.311
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.8212800331992075,
+        "sd": 3.8806410246798184,
+        "q025": -6.715807932400002,
+        "median": 0.0,
+        "q975": 0.3403999999999996,
+        "gt_zero_fraction": 0.035,
+        "lt_zero_fraction": 0.347
+      }
+    },
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "A1__F2A_D4_C3_G2_N2_N7",
+      "space": "Q2_NO2",
+      "clusters": 567,
+      "rows": 567,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.34771161814407664,
+        "sd": 0.06817921372683337,
+        "q025": -0.4747395602847032,
+        "median": -0.3472762684817712,
+        "q975": -0.2108960963959744,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -5.570663467900696,
+        "sd": 0.9664028434200228,
+        "q025": -7.505324314072243,
+        "median": -5.5711485559576985,
+        "q975": -3.693091383019674,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.20624,
+        "sd": 0.09607857978495254,
+        "q025": 0.039999999999999925,
+        "median": 0.19999999999999996,
+        "q975": 0.4,
+        "gt_zero_fraction": 0.976,
+        "lt_zero_fraction": 0.011
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.09912000000000001,
+        "sd": 0.044438726358891074,
+        "q025": 0.020000000000000018,
+        "median": 0.09999999999999998,
+        "q975": 0.18000000000000005,
+        "gt_zero_fraction": 0.979,
+        "lt_zero_fraction": 0.008
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.15268000000000004,
+        "sd": 0.058037797907794404,
+        "q025": 0.040000000000000036,
+        "median": 0.15000000000000002,
+        "q975": 0.26,
+        "gt_zero_fraction": 0.996,
+        "lt_zero_fraction": 0.004
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.5983842801345721,
+        "sd": 2.423082805896748,
+        "q025": -9.599282933748,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.02,
+        "lt_zero_fraction": 0.098
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.15109756818875997,
+        "sd": 0.7759943917627099,
+        "q025": -1.5433625094600005,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.005,
+        "lt_zero_fraction": 0.093
+      }
+    },
+    {
+      "baseline": "V1_2__hgb_gap_mix",
+      "candidate": "A1__F2A_D4_C3_G2_N2_N7",
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 567,
+      "rows": 1701,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.523652972764808,
+        "sd": 0.05629858824135556,
+        "q025": -0.6367569122441453,
+        "median": -0.5214480233366081,
+        "q975": -0.416311601857708,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -4.800402335841859,
+        "sd": 0.7857658967592189,
+        "q025": -6.348349394725133,
+        "median": -4.8164037347650535,
+        "q975": -3.299133462511043,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.22632000000000002,
+        "sd": 0.09542097653431746,
+        "q025": 0.03999999999999998,
+        "median": 0.24,
+        "q975": 0.4,
+        "gt_zero_fraction": 0.987,
+        "lt_zero_fraction": 0.001
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.33462000000000003,
+        "sd": 0.06511294260970929,
+        "q025": 0.2,
+        "median": 0.33999999999999997,
+        "q975": 0.46,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.28047000000000005,
+        "sd": 0.0666222006362565,
+        "q025": 0.15000000000000002,
+        "median": 0.28,
+        "q975": 0.40024999999999983,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -33.154386958282956,
+        "sd": 21.540786757985266,
+        "q025": -48.95999999999999,
+        "median": -45.879999999999995,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.001,
+        "lt_zero_fraction": 0.855
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -10.711153485528236,
+        "sd": 18.374397975363635,
+        "q025": -46.199999999999996,
+        "median": -0.3199999999999995,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.017,
+        "lt_zero_fraction": 0.856
+      }
+    },
+    {
+      "baseline": "A1__F2A_D4_C3_G2_N2_N7",
+      "candidate": "PlanC_C5__bag5",
+      "space": "ALL_03",
+      "clusters": 567,
+      "rows": 3969,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.047309703569767936,
+        "sd": 0.011087701226999147,
+        "q025": -0.06917462295720768,
+        "median": -0.047443676472716856,
+        "q975": -0.025420997460911532,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -0.11356775892498486,
+        "sd": 0.12841327667672253,
+        "q025": -0.3584471270418526,
+        "median": -0.1164831591500024,
+        "q975": 0.16327210657789062,
+        "gt_zero_fraction": 0.184,
+        "lt_zero_fraction": 0.816
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": -0.00011999999999999961,
+        "sd": 0.029435557614083886,
+        "q025": -0.07999999999999996,
+        "median": 0.0,
+        "q975": 0.07999999999999996,
+        "gt_zero_fraction": 0.132,
+        "lt_zero_fraction": 0.143
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.010819999999999996,
+        "sd": 0.026061596397895636,
+        "q025": -0.040000000000000036,
+        "median": 0.0,
+        "q975": 0.060499999999999596,
+        "gt_zero_fraction": 0.431,
+        "lt_zero_fraction": 0.138
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.005349999999999996,
+        "sd": 0.02105043041414166,
+        "q025": -0.030250000000000117,
+        "median": 0.0,
+        "q975": 0.06000000000000005,
+        "gt_zero_fraction": 0.435,
+        "lt_zero_fraction": 0.231
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": 18.2565084985688,
+        "sd": 24.161354554189327,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 45.879999999999995,
+        "gt_zero_fraction": 0.446,
+        "lt_zero_fraction": 0.023
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": 0.1077474908558399,
+        "sd": 2.9995616571330452,
+        "q025": -0.15281519830999996,
+        "median": 0.0,
+        "q975": 0.3199999999999995,
+        "gt_zero_fraction": 0.205,
+        "lt_zero_fraction": 0.043
+      }
+    },
+    {
+      "baseline": "A1__F2A_D4_C3_G2_N2_N7",
+      "candidate": "PlanC_C5__bag5",
+      "space": "Q2_NO2",
+      "clusters": 567,
+      "rows": 567,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.054403825871121296,
+        "sd": 0.025773777395247943,
+        "q025": -0.10401890586802778,
+        "median": -0.05397118667904377,
+        "q975": -0.006458659016905812,
+        "gt_zero_fraction": 0.014,
+        "lt_zero_fraction": 0.986
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": 0.05384978321842185,
+        "sd": 0.09416297422506023,
+        "q025": -0.11287320262887503,
+        "median": 0.04962400388483024,
+        "q975": 0.25179211616915587,
+        "gt_zero_fraction": 0.721,
+        "lt_zero_fraction": 0.279
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.00564,
+        "sd": 0.023028693421918683,
+        "q025": -0.040000000000000036,
+        "median": 0.0,
+        "q975": 0.07999999999999996,
+        "gt_zero_fraction": 0.165,
+        "lt_zero_fraction": 0.052
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.005,
+        "sd": 0.015825626384141967,
+        "q025": -0.020000000000000018,
+        "median": 0.0,
+        "q975": 0.040000000000000036,
+        "gt_zero_fraction": 0.274,
+        "lt_zero_fraction": 0.083
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.005319999999999997,
+        "sd": 0.013938862646998555,
+        "q025": -0.020000000000000018,
+        "median": 0.0,
+        "q975": 0.039999999999999925,
+        "gt_zero_fraction": 0.385,
+        "lt_zero_fraction": 0.119
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": 0.13322477737124797,
+        "sd": 0.8802947837005315,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 2.9888984851039995,
+        "gt_zero_fraction": 0.056,
+        "lt_zero_fraction": 0.004
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.009020848473000002,
+        "sd": 0.28054963846384845,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.001,
+        "lt_zero_fraction": 0.002
+      }
+    },
+    {
+      "baseline": "A1__F2A_D4_C3_G2_N2_N7",
+      "candidate": "PlanC_C5__bag5",
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 567,
+      "rows": 1701,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.05686866790691796,
+        "sd": 0.0159586110618193,
+        "q025": -0.08783379748646812,
+        "median": -0.05694002713079738,
+        "q975": -0.025186047839537814,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -0.19690860876735758,
+        "sd": 0.18152894642536643,
+        "q025": -0.5403215208667786,
+        "median": -0.20245610320931307,
+        "q975": 0.15468779594591106,
+        "gt_zero_fraction": 0.146,
+        "lt_zero_fraction": 0.854
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.014440000000000001,
+        "sd": 0.04322678515636983,
+        "q025": -0.07999999999999996,
+        "median": 0.0,
+        "q975": 0.12,
+        "gt_zero_fraction": 0.333,
+        "lt_zero_fraction": 0.132
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.02524,
+        "sd": 0.04103445169886185,
+        "q025": -0.040000000000000036,
+        "median": 0.019999999999999907,
+        "q975": 0.12,
+        "gt_zero_fraction": 0.52,
+        "lt_zero_fraction": 0.147
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.01983999999999999,
+        "sd": 0.02902786621536306,
+        "q025": -0.030000000000000027,
+        "median": 0.019999999999999907,
+        "q975": 0.07999999999999996,
+        "gt_zero_fraction": 0.644,
+        "lt_zero_fraction": 0.174
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": 18.735646680351277,
+        "sd": 23.29929601328684,
+        "q025": 0.0,
+        "median": 0.0,
+        "q975": 45.879999999999995,
+        "gt_zero_fraction": 0.493,
+        "lt_zero_fraction": 0.018
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": 0.11228922095842785,
+        "sd": 3.9782264351572105,
+        "q025": -0.26497999999999855,
+        "median": 0.0,
+        "q975": 6.787600000000002,
+        "gt_zero_fraction": 0.478,
+        "lt_zero_fraction": 0.134
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanC_C5__bag5",
+      "space": "ALL_03",
+      "clusters": 567,
+      "rows": 3969,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.2332476290514602,
+        "sd": 0.03428044670696087,
+        "q025": -0.301075597177072,
+        "median": -0.23216222387392316,
+        "q975": -0.168604662572986,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -4.192607700035272,
+        "sd": 0.5977041623719236,
+        "q025": -5.3950019439678245,
+        "median": -4.179451863756905,
+        "q975": -3.028003378512437,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.19940000000000002,
+        "sd": 0.09661974630154736,
+        "q025": 0.0,
+        "median": 0.2,
+        "q975": 0.4,
+        "gt_zero_fraction": 0.974,
+        "lt_zero_fraction": 0.011
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.19918,
+        "sd": 0.06561732418525791,
+        "q025": 0.07949999999999999,
+        "median": 0.2,
+        "q975": 0.33999999999999997,
+        "gt_zero_fraction": 1.0,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.19929,
+        "sd": 0.06543146931849518,
+        "q025": 0.07999999999999996,
+        "median": 0.19999999999999996,
+        "q975": 0.33999999999999997,
+        "gt_zero_fraction": 0.999,
+        "lt_zero_fraction": 0.0
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": 24.55189417634264,
+        "sd": 25.538514020612947,
+        "q025": -45.88500519831,
+        "median": 45.58839999999999,
+        "q975": 45.762746906623995,
+        "gt_zero_fraction": 0.582,
+        "lt_zero_fraction": 0.409
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.10661227327712794,
+        "sd": 3.336591156726562,
+        "q025": -4.090207932399997,
+        "median": 0.0,
+        "q975": 0.3403999999999996,
+        "gt_zero_fraction": 0.127,
+        "lt_zero_fraction": 0.257
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanC_C5__bag5",
+      "space": "Q2_NO2",
+      "clusters": 567,
+      "rows": 567,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.250880636154703,
+        "sd": 0.05722672459999542,
+        "q025": -0.36147191998799205,
+        "median": -0.24902506123847212,
+        "q975": -0.14012774003269943,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -4.347779304923005,
+        "sd": 1.1733231115990144,
+        "q025": -6.918580420086211,
+        "median": -4.272711626035215,
+        "q975": -2.144136094525945,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.08432,
+        "sd": 0.09499453437730805,
+        "q025": -0.08000000000000007,
+        "median": 0.07999999999999996,
+        "q975": 0.28,
+        "gt_zero_fraction": 0.745,
+        "lt_zero_fraction": 0.138
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.06782,
+        "sd": 0.04276770600203706,
+        "q025": -0.020000000000000018,
+        "median": 0.06000000000000005,
+        "q975": 0.15999999999999992,
+        "gt_zero_fraction": 0.922,
+        "lt_zero_fraction": 0.034
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.07607,
+        "sd": 0.05911302267224584,
+        "q025": -0.030000000000000027,
+        "median": 0.07000000000000006,
+        "q975": 0.19999999999999996,
+        "gt_zero_fraction": 0.894,
+        "lt_zero_fraction": 0.078
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.5227848287479522,
+        "sd": 1.9976676930032513,
+        "q025": -6.610384448644002,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.014,
+        "lt_zero_fraction": 0.102
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -0.06931506909271201,
+        "sd": 0.6441789759884614,
+        "q025": -0.4824640243560008,
+        "median": 0.0,
+        "q975": 0.0,
+        "gt_zero_fraction": 0.004,
+        "lt_zero_fraction": 0.035
+      }
+    },
+    {
+      "baseline": "PlanB_B2__single",
+      "candidate": "PlanC_C5__bag5",
+      "space": "Q3_O3_NO2_FO2",
+      "clusters": 567,
+      "rows": 1701,
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "uncertainty_scope_warning": "Paired (A,B)-cluster resample on fixed 03 predictions only; excludes training/selection variance and is NOT a traditional hypothesis p-value.",
+      "delta_mae": {
+        "valid_draws": 1000,
+        "mean": -0.2975641612067514,
+        "sd": 0.048184385043870175,
+        "q025": -0.3945387176804656,
+        "median": -0.2944954869464602,
+        "q975": -0.20947189542077405,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_low_V_mae": {
+        "valid_draws": 1000,
+        "mean": -3.6608290813670563,
+        "sd": 0.7126232357931952,
+        "q025": -5.148676692414611,
+        "median": -3.6413061597185994,
+        "q975": -2.2384651474229718,
+        "gt_zero_fraction": 0.0,
+        "lt_zero_fraction": 1.0
+      },
+      "delta_top_25_rate": {
+        "valid_draws": 1000,
+        "mean": 0.16080000000000003,
+        "sd": 0.08730969581313969,
+        "q025": 0.0,
+        "median": 0.16000000000000003,
+        "q975": 0.32000000000000006,
+        "gt_zero_fraction": 0.957,
+        "lt_zero_fraction": 0.016
+      },
+      "delta_top_50_rate": {
+        "valid_draws": 1000,
+        "mean": 0.14818,
+        "sd": 0.06044784149613236,
+        "q025": 0.040000000000000036,
+        "median": 0.14,
+        "q975": 0.27999999999999997,
+        "gt_zero_fraction": 0.988,
+        "lt_zero_fraction": 0.006
+      },
+      "delta_screening": {
+        "valid_draws": 1000,
+        "mean": 0.15449,
+        "sd": 0.05685043422764572,
+        "q025": 0.04999999999999993,
+        "median": 0.15000000000000002,
+        "q975": 0.27,
+        "gt_zero_fraction": 0.998,
+        "lt_zero_fraction": 0.002
+      },
+      "delta_top1_true_V": {
+        "valid_draws": 1000,
+        "mean": -10.957417633795046,
+        "sd": 25.579806215149684,
+        "q025": -48.639999999999986,
+        "median": -2.759999999999991,
+        "q975": 46.199999999999996,
+        "gt_zero_fraction": 0.108,
+        "lt_zero_fraction": 0.712
+      },
+      "delta_top5_min_true_V": {
+        "valid_draws": 1000,
+        "mean": -2.5616401015150605,
+        "sd": 11.05451595804536,
+        "q025": -46.0316,
+        "median": 0.09279999999999956,
+        "q975": 6.787600000000002,
+        "gt_zero_fraction": 0.503,
+        "lt_zero_fraction": 0.225
+      }
+    }
+  ]
+}

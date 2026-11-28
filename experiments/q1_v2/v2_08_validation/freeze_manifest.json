@@ -1,0 +1,483 @@
+{
+  "stage": "V2-08_FREEZE_MANIFEST",
+  "locked_before_reading_03": true,
+  "git": {
+    "branch": "feat/q1-v2-deep-opt",
+    "base_commit": "6c1590955c4fdfa9875640a119996888cb31a4e2"
+  },
+  "python": "3.10.11",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "train_input_02": {
+    "file": "02_castelli_train.csv",
+    "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "rows": 11256
+  },
+  "v12_baseline": {
+    "model_name": "V1_2__hgb_gap_mix",
+    "file": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\apmcmdq1-v2\\handoff\\v1\\models\\q1_final.joblib",
+    "sha256": "f32dcb430aad07ce68c59a46ecf383bc1e52602bfda7bf75326ba28f1ae2e742",
+    "version": "q1_final_v1_hgb_gap_mix",
+    "name": "hgb_gap_mix",
+    "train_splits": [
+      "02"
+    ],
+    "features": [
+      "A",
+      "B",
+      "X"
+    ],
+    "encoder_fit_seconds": 0.013962900033220649,
+    "head_fit_seconds": 1.0608777001034468
+  },
+  "v2_candidates": {
+    "PlanB_B2__single": {
+      "file": "models/PlanB_B2__single.joblib",
+      "sha256": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+      "version": "v2_08_planb_b2_single",
+      "route": "Plan B",
+      "compliance_status": "INTERNAL_COMPOSITION_ONLY",
+      "train_splits": [
+        "02"
+      ],
+      "seeds": [
+        42
+      ],
+      "max_features": 1.0,
+      "phys_group": null,
+      "ext_mode": "none",
+      "feature_count": 3,
+      "feature_names": [
+        "cat_A",
+        "cat_B",
+        "cat_X"
+      ],
+      "element_table_sha256": null,
+      "timings": {
+        "feature_seconds": 0.0144,
+        "head_fit_seconds": {
+          "positive": 0.7748,
+          "gap_positive": 0.0728,
+          "e_form": 0.7168,
+          "vbm_zero": 0.2651,
+          "cbm_zero": 0.2578,
+          "vbm_pos": 0.1881,
+          "cbm_pos": 0.1815
+        },
+        "total_head_fit_seconds": 2.4569,
+        "total_fit_seconds": 2.4713
+      }
+    },
+    "PlanC_C5__bag5": {
+      "file": "models/PlanC_C5__bag5.joblib",
+      "sha256": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+      "version": "v2_08_planc_c5_bag5",
+      "route": "Plan C",
+      "compliance_status": "APPROVED_CANDIDATE_WITH_PROVENANCE",
+      "train_splits": [
+        "02"
+      ],
+      "seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "max_features": 0.85,
+      "phys_group": "C",
+      "ext_mode": "D4_p09_val",
+      "feature_count": 74,
+      "feature_names": [
+        "cat_A",
+        "cat_B",
+        "cat_X",
+        "A_atomic_number_Z",
+        "A_period",
+        "A_group_iupac",
+        "A_atomic_weight_ciaaw_abridged",
+        "A_pauling_en_allred1961",
+        "A_first_ie_nist_eV",
+        "A_covalent_radius_cordero2008_mid_pm",
+        "A_atomic_radius_rahm_pm",
+        "A_outer_s_electrons",
+        "A_outer_p_electrons",
+        "A_outer_d_electrons",
+        "A_inner_4f_electrons",
+        "B_atomic_number_Z",
+        "B_period",
+        "B_group_iupac",
+        "B_atomic_weight_ciaaw_abridged",
+        "B_pauling_en_allred1961",
+        "B_first_ie_nist_eV",
+        "B_covalent_radius_cordero2008_mid_pm",
+        "B_atomic_radius_rahm_pm",
+        "B_outer_s_electrons",
+        "B_outer_p_electrons",
+        "B_outer_d_electrons",
+        "B_inner_4f_electrons",
+        "X_atomic_number_Z_mean",
+        "X_atomic_number_Z_pop_std",
+        "X_period_mean",
+        "X_period_pop_std",
+        "X_group_iupac_mean",
+        "X_group_iupac_pop_std",
+        "X_atomic_weight_ciaaw_abridged_mean",
+        "X_atomic_weight_ciaaw_abridged_pop_std",
+        "X_pauling_en_allred1961_mean",
+        "X_pauling_en_allred1961_pop_std",
+        "X_first_ie_nist_eV_mean",
+        "X_first_ie_nist_eV_pop_std",
+        "X_covalent_radius_cordero2008_mid_pm_mean",
+        "X_covalent_radius_cordero2008_mid_pm_pop_std",
+        "X_atomic_radius_rahm_pm_mean",
+        "X_atomic_radius_rahm_pm_pop_std",
+        "X_outer_s_electrons_mean",
+        "X_outer_s_electrons_pop_std",
+        "X_outer_p_electrons_mean",
+        "X_outer_p_electrons_pop_std",
+        "X_outer_d_electrons_mean",
+        "X_outer_d_electrons_pop_std",
+        "X_inner_4f_electrons_mean",
+        "X_inner_4f_electrons_pop_std",
+        "is_homonuclear_ab",
+        "anion_count_F",
+        "anion_count_N",
+        "anion_count_O",
+        "anion_count_S",
+        "anion_species_count",
+        "A_val_active_excl_d10",
+        "B_val_active_excl_d10",
+        "A_val_incl_d10",
+        "B_val_incl_d10",
+        "A_val_chem",
+        "B_val_chem",
+        "AB_val_active_sum",
+        "AB_val_incl_sum",
+        "AB_val_chem_sum",
+        "charge_balance_active",
+        "abs_charge_balance_active",
+        "charge_balance_chem",
+        "abs_charge_balance_chem",
+        "cell_total_electrons_incl_d10",
+        "cell_electron_parity",
+        "AB_outer_d_sum",
+        "AB_inner_4f_sum"
+      ],
+      "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+      "timings": {
+        "feature_seconds": 0.1048,
+        "head_fit_seconds": {
+          "positive": 16.4738,
+          "gap_positive": 2.24,
+          "e_form": 15.0694,
+          "vbm_zero": 5.3557,
+          "cbm_zero": 5.3784,
+          "vbm_pos": 5.4618,
+          "cbm_pos": 5.8178
+        },
+        "total_head_fit_seconds": 55.7969,
+        "total_fit_seconds": 55.9016
+      }
+    },
+    "A1__F2A_D4_C3_G2_N2_N7": {
+      "file": "models/A1__F2A_D4_C3_G2_N2_N7.joblib",
+      "sha256": "1fd45fcde6c2337e37916d704913b87e2f2a2381a4a35076df8db7c5b1a78c93",
+      "version": "v2_08_planc_a1_single",
+      "route": "Plan C",
+      "compliance_status": "APPROVED_CANDIDATE_WITH_PROVENANCE",
+      "train_splits": [
+        "02"
+      ],
+      "seeds": [
+        42
+      ],
+      "max_features": 1.0,
+      "phys_group": "A",
+      "ext_mode": "D4_p09_val",
+      "feature_count": 58,
+      "feature_names": [
+        "cat_A",
+        "cat_B",
+        "cat_X",
+        "A_group_iupac",
+        "A_pauling_en_allred1961",
+        "A_first_ie_nist_eV",
+        "A_covalent_radius_cordero2008_mid_pm",
+        "A_outer_s_electrons",
+        "A_outer_p_electrons",
+        "A_outer_d_electrons",
+        "A_inner_4f_electrons",
+        "B_group_iupac",
+        "B_pauling_en_allred1961",
+        "B_first_ie_nist_eV",
+        "B_covalent_radius_cordero2008_mid_pm",
+        "B_outer_s_electrons",
+        "B_outer_p_electrons",
+        "B_outer_d_electrons",
+        "B_inner_4f_electrons",
+        "X_group_iupac_mean",
+        "X_group_iupac_pop_std",
+        "X_pauling_en_allred1961_mean",
+        "X_pauling_en_allred1961_pop_std",
+        "X_first_ie_nist_eV_mean",
+        "X_first_ie_nist_eV_pop_std",
+        "X_covalent_radius_cordero2008_mid_pm_mean",
+        "X_covalent_radius_cordero2008_mid_pm_pop_std",
+        "X_outer_s_electrons_mean",
+        "X_outer_s_electrons_pop_std",
+        "X_outer_p_electrons_mean",
+        "X_outer_p_electrons_pop_std",
+        "X_outer_d_electrons_mean",
+        "X_outer_d_electrons_pop_std",
+        "X_inner_4f_electrons_mean",
+        "X_inner_4f_electrons_pop_std",
+        "is_homonuclear_ab",
+        "anion_count_F",
+        "anion_count_N",
+        "anion_count_O",
+        "anion_count_S",
+        "anion_species_count",
+        "A_val_active_excl_d10",
+        "B_val_active_excl_d10",
+        "A_val_incl_d10",
+        "B_val_incl_d10",
+        "A_val_chem",
+        "B_val_chem",
+        "AB_val_active_sum",
+        "AB_val_incl_sum",
+        "AB_val_chem_sum",
+        "charge_balance_active",
+        "abs_charge_balance_active",
+        "charge_balance_chem",
+        "abs_charge_balance_chem",
+        "cell_total_electrons_incl_d10",
+        "cell_electron_parity",
+        "AB_outer_d_sum",
+        "AB_inner_4f_sum"
+      ],
+      "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+      "timings": {
+        "feature_seconds": 0.069,
+        "head_fit_seconds": {
+          "positive": 2.2888,
+          "gap_positive": 0.3437,
+          "e_form": 2.2064,
+          "vbm_zero": 0.8482,
+          "cbm_zero": 0.8586,
+          "vbm_pos": 0.825,
+          "cbm_pos": 0.8801
+        },
+        "total_head_fit_seconds": 8.2508,
+        "total_fit_seconds": 8.3198
+      }
+    }
+  },
+  "element_table_provenance": {
+    "table_path": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+    "table_filename": "V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+    "table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+    "table_shape": "56 elements x 37 columns",
+    "convention_doc": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_ELEMENT_SOURCE_AND_CONVENTION.md",
+    "p08_doc": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_P08_ATOMIC_RADIUS_VERIFICATION.md",
+    "property_definitions": {
+      "P01": {
+        "csv_col": "atomic_number_Z",
+        "unit": "dimensionless (int 3-83)",
+        "source": "IUPAC/CIAAW & NIST ASD",
+        "verification": "primary_open_verified (56/56)"
+      },
+      "P02": {
+        "csv_col": "period",
+        "unit": "dimensionless (int 2-6)",
+        "source": "IUPAC Periodic Table (standard Aufbau row; distinct from Pd 4d10 n=4 max occupied)",
+        "verification": "primary_open_verified (56/56)"
+      },
+      "P03": {
+        "csv_col": "group_iupac",
+        "unit": "dimensionless (int 1-18)",
+        "source": "IUPAC Periodic Table (La assigned group 3 convention)",
+        "verification": "primary_open_verified (56/56)"
+      },
+      "P04": {
+        "csv_col": "atomic_weight_ciaaw_abridged",
+        "unit": "Da",
+        "source": "IUPAC CIAAW abridged standard weights (ciaaw.org)",
+        "verification": "primary_open_verified (56/56)"
+      },
+      "P05": {
+        "csv_col": "pauling_en_allred1961",
+        "unit": "Pauling scale (dimensionless)",
+        "source": "Allred (1961) J. Inorg. Nucl. Chem. DOI:10.1016/0022-1902(61)80142-5; cross-checked vs mendeleev",
+        "verification": "PAYWALLED_PRIMARY_JOURNAL_BOUNDARY: original 1961 PDF behind paywall; exact 0-diff match with mendeleev for Z<=52, documented intentional divergence at 7 elements Z>=74 (W,Pt,Au,Hg,Tl,Pb,Bi) where mendeleev falls back to Pauling 1960."
+      },
+      "P06": {
+        "csv_col": "first_ie_nist_eV",
+        "unit": "eV",
+        "source": "NIST ASD SRD 78 (physics.nist.gov)",
+        "verification": "primary_open_verified (<0.001 eV, 56/56)"
+      },
+      "P07": {
+        "csv_col": "covalent_radius_cordero2008_mid_pm",
+        "unit": "pm",
+        "source": "Cordero et al. (2008) Dalton Trans. DOI:10.1039/b801115j mid-point spin convention (Mn=150, Fe=142, Co=138, Ir=141 pm)",
+        "verification": "PAYWALLED_PRIMARY_JOURNAL_BOUNDARY: original 2008 PDF behind paywall; locked 56/56 with 0 diff against mendeleev covalent_radius_cordero."
+      },
+      "P08": {
+        "csv_col": "atomic_radius_rahm_pm",
+        "unit": "pm",
+        "source": "Rahm et al. (2016) + 2017 Corrigendum Chem. Eur. J. 23,4017 DOI:10.1002/chem.201602949 author Excel neutral E=0",
+        "verification": "primary_open_verified (56/56 incl. 2017 fixes for Fe,Co,Ni,Zr,Ir)"
+      },
+      "P09": {
+        "csv_cols": [
+          "outer_s_electrons",
+          "outer_p_electrons",
+          "outer_d_electrons",
+          "inner_4f_electrons",
+          "valence_electrons_incl_d10",
+          "valence_electrons_active_excl_d10"
+        ],
+        "unit": "electron counts (int)",
+        "source": "NIST ASD Ground Shells (a) + Ward et al. (2016) Magpie convention (56/56 electron-conservation verified)",
+        "verification": "primary_open_verified (56/56)"
+      }
+    },
+    "columns_used_by_model": {
+      "V1_2__hgb_gap_mix": [],
+      "PlanB_B2__single": [],
+      "A1__F2A_D4_C3_G2_N2_N7": [
+        "group_iupac",
+        "pauling_en_allred1961",
+        "first_ie_nist_eV",
+        "covalent_radius_cordero2008_mid_pm",
+        "outer_s_electrons",
+        "outer_p_electrons",
+        "outer_d_electrons",
+        "inner_4f_electrons",
+        "valence_electrons_incl_d10",
+        "valence_electrons_active_excl_d10"
+      ],
+      "PlanC_C5__bag5": [
+        "atomic_number_Z",
+        "period",
+        "group_iupac",
+        "atomic_weight_ciaaw_abridged",
+        "pauling_en_allred1961",
+        "first_ie_nist_eV",
+        "covalent_radius_cordero2008_mid_pm",
+        "atomic_radius_rahm_pm",
+        "outer_s_electrons",
+        "outer_p_electrons",
+        "outer_d_electrons",
+        "inner_4f_electrons",
+        "valence_electrons_incl_d10",
+        "valence_electrons_active_excl_d10"
+      ]
+    },
+    "property_groups_used": {
+      "V1_2__hgb_gap_mix": [],
+      "PlanB_B2__single": [],
+      "A1__F2A_D4_C3_G2_N2_N7": [
+        "P03",
+        "P05",
+        "P06",
+        "P07",
+        "P09"
+      ],
+      "PlanC_C5__bag5": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09"
+      ]
+    }
+  },
+  "evaluation_checklist": {
+    "dataset_role_verified": "03_castelli_val.csv (single forward inference only; 04 remains sealed)",
+    "tie_breaking_rule": "sort ascending by (V_hat, int(id)) for predicted rank; (V_true, int(id)) for true rank",
+    "scopes": [
+      "ALL_03 (all rows)",
+      "Q2_NO2 (X == \"NO2\")",
+      "Q3_O3_NO2_FO2 (X in {\"O3\", \"NO2\", \"FO2\"})"
+    ],
+    "required_metrics_per_scope": [
+      "mae",
+      "rmse",
+      "spearman",
+      "low_V_count (V_true < 5.0)",
+      "low_V_mae",
+      "p99_abs_error",
+      "max_abs_error",
+      "top_25_overlap_count",
+      "top_25_overlap_rate",
+      "top_50_overlap_count",
+      "top_50_overlap_rate",
+      "screening_score (0.5 * (top_25_overlap_rate + top_50_overlap_rate))",
+      "top_50_true_low_v",
+      "top_50_true_zero_gap",
+      "top_50_true_V_gt_20",
+      "top1_id",
+      "top1_formula",
+      "top1_pred_V",
+      "top1_true_V",
+      "top1_true_V_gap_above_pool_min",
+      "pool_min_true_V",
+      "top5_min_true_V"
+    ],
+    "paired_comparison_and_bootstrap": {
+      "baseline": "V1_2__hgb_gap_mix",
+      "additional_comparisons": [
+        "A1__F2A_D4_C3_G2_N2_N7 -> PlanC_C5__bag5",
+        "PlanB_B2__single -> PlanC_C5__bag5"
+      ],
+      "cluster_unit": "ordered (A, B) pair",
+      "n_boot": 1000,
+      "bootstrap_seed": 42,
+      "static_prediction_caveat": "Intervals reflect (A,B)-cluster resampling uncertainty on fixed 03 predictions only; training/selection variance is excluded and gt_zero_fraction is NOT a hypothesis-test p-value."
+    },
+    "policy": "Lock candidate specs, trained artifacts, and evaluation checklist strictly prior to loading 03; do not alter models, features, parameters, or cutoffs after observing 03 results."
+  },
+  "source_sha256": {
+    "audit/baseline_check.py": "b41d8d8b073b487f7b4d23ab0c2b955218fbae64697ca59d0ef5c6a97f157175",
+    "audit/final_check.py": "61e70418a505016b80152520b6019c01cadbd840feb6300f22588739cd971209",
+    "audit/init_check.py": "b89207cbbb1774cb1780b99eee65d272571a434c8b2a9c336f3f3ad9ca017cde",
+    "q1/baselines.py": "8a3c2208666cee0fee714215bebad4c0816c6535ae7f846732bf797c2b0667ea",
+    "q1/delivery.py": "05f22135ad9c4cfb29b5427dc67d95d848205f014e7500108ce6d17b85d73c68",
+    "q1/experiments.py": "ce5c8cbb5b457eb20ba8b220e4e8d1f1a43a3aa6bbca91b8247c64bdf3e0ba40",
+    "q1/metrics.py": "36b89bffb4d48efca3f476828aaf7c75d33408b1ad83d50e1798c7ada7dd5322",
+    "q1/predict.py": "2811583dad8de27255260e4c4e46b86652fbb5b562dfcaa4421ec95a6cefb756",
+    "q1/surrogates.py": "06ed4cf09d00fcae8c8445c1ce9e166b7f0013254bc392af165daa84ecfed07f",
+    "q1/v12_handoff.py": "06066202fc97b658eb8060e3c864ff56e656755753e6a6da881b642761601d0c",
+    "q1/v12_supplement.py": "6c9029b97b694ae030f9d0d3ac2e6dbd867d9579db0260acf4ead2d4fbb0b599",
+    "q1/violation.py": "1e8b3613045719a9355430dadd86961d515cdb23fcab1eb30be64bcfac45c87d",
+    "q1_v2/__init__.py": "3b3ba3c8d80c5411aa5b4c526d048dcbca08b871817e3cbe809ed6324fbc59d3",
+    "q1_v2/diagnostics_v2_01.py": "68631f20844db0d8a1bc31ddd3a424cc95085b45bca8ce356ae9b3bfe1b8f0f3",
+    "q1_v2/evaluation.py": "7b45d34c9e25b0ad703fef4ffccb1ea90ef0ea7df72040be03446875963240ef",
+    "q1_v2/features.py": "25de66b36fafbaacb6fab8c3141afa783d4732d4a6e5b73e6b78d8c1558f7b1b",
+    "q1_v2/features_v2_06.py": "0bef2effe238c85ebd46578b01eac6e1c217fa6dda61c09986b0223917dab0f0",
+    "q1_v2/opt_harness.py": "6cef71e9b8ed87e9ea2ca96c293044a8f54c92177af87bd81d08b41455efd235",
+    "q1_v2/run_v2_01.py": "696f63a2572525bd9fe30fec18c9ce971f038598cb42758be0de9a06b35c36c8",
+    "q1_v2/run_v2_02.py": "d8e042ce023f841671d1928ebe1b98c4941c57d8532603aab164c3b6dc03278b",
+    "q1_v2/run_v2_03.py": "52059d11ca0c4133582c073370510ee9027f4b16318f7e3fbe320c4353df3d31",
+    "q1_v2/run_v2_04.py": "cf7aecceb40aefb879f9626a54870dab80094b79578a4dd23137d25f0fb8ba48",
+    "q1_v2/run_v2_05.py": "39db3b4d5e251cf1f08fcab06b106dc43596453346914d8f987c949c031bd91a",
+    "q1_v2/run_v2_06_combo.py": "2e14b2df41d351b8deff99c9a88c0dc90e67949969c63a22aef98343a179286a",
+    "q1_v2/run_v2_06_features.py": "27b6347481a25faaf3730b5f9681728590fc5b4243554a7676db143b104c67a4",
+    "q1_v2/run_v2_07_ensemble.py": "6866d20c5db912216aa529968bdf2c2513c0549a6e49664719c6058e9d40196c",
+    "q1_v2/run_v2_08.py": "bff9a93b70c95dd8ac578fe6a9282cf2e94f671f8f54b4c8044ba5a752bdcb4a",
+    "q1_v2/splits.py": "95ae5ce9711d45299d13a3b53fecd1c551a46b3604a9f136e70fa7a5e27b7605",
+    "q1_v2/v2_08_pipeline.py": "977bafab59289ec611584d738ee1375e49977befdbbbb199f936bb7cd6c497a6"
+  },
+  "prepare_elapsed_seconds": 86.57
+}

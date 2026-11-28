@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "toy": [
+    {
+      "case": "all_legal",
+      "binary_states": 256,
+      "spin_states": 512,
+      "winning_ax_b": [
+        0,
+        0
+      ],
+      "winning_a_x_b": [
+        0,
+        0,
+        0
+      ],
+      "maximum_qubo_error": 7.105427357601002e-15,
+      "maximum_ising_error": 7.105427357601002e-15
+    },
+    {
+      "case": "mask_first_winner",
+      "binary_states": 256,
+      "spin_states": 512,
+      "winning_ax_b": [
+        0,
+        1
+      ],
+      "winning_a_x_b": [
+        0,
+        0,
+        1
+      ],
+      "maximum_qubo_error": 7.105427357601002e-15,
+      "maximum_ising_error": 7.105427357601002e-15
+    }
+  ],
+  "checked_legal_states": 8112,
+  "retained_a_eq_b": 156,
+  "max_qubo_residual": 3.2677853478713104e-16,
+  "absolute_tolerance": 1e-08,
+  "nonzero_qubo_couplings": 21527,
+  "minimum_illegal_lower_bound": 2.0,
+  "optimum_ids": [
+    13153
+  ]
+}

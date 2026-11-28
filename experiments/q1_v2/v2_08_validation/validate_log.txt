@@ -1,0 +1,6 @@
+[V2-08 VAL] Loaded official 03_castelli_val.csv: rows=3969, disjoint_pairs=567, sha256=42a62b0fa114a736ea5003ad48615359d8d1046bf73286c8ccefc5a386df2d3d
+[V2-08 VAL] Forward inference V1_2__hgb_gap_mix (q1_final_v1_hgb_gap_mix) complete in 0.9795s
+[V2-08 VAL] Forward inference PlanB_B2__single (v2_08_planb_b2_single) complete in 0.7922s
+[V2-08 VAL] Forward inference PlanC_C5__bag5 (v2_08_planc_c5_bag5) complete in 6.069s
+[V2-08 VAL] Forward inference A1__F2A_D4_C3_G2_N2_N7 (v2_08_planc_a1_single) complete in 2.5819s
+[V2-08 VAL] Recomputing all metrics & cluster bootstraps directly from saved predictions CSV...

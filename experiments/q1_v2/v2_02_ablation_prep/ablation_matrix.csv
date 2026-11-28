@@ -1,0 +1,8 @@
+experiment,use_categorical,phys_group,categorical_cols,phys_cols,total_cols,categorical_mask_trues,categorical_mask_falses
+F0,True,NONE,3,0,3,3,0
+F1-A,False,A,0,32,32,0,32
+F1-B,False,B,0,40,40,0,40
+F1-C,False,C,0,48,48,0,48
+F2-A,True,A,3,32,35,3,32
+F2-B,True,B,3,40,43,3,40
+F2-C,True,C,3,48,51,3,48

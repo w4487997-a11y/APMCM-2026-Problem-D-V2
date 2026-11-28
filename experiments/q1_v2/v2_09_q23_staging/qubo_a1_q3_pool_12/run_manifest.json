@@ -1,0 +1,46 @@
+{
+  "pool": "12",
+  "model_version": "q23_v2_planc_a1_single",
+  "inputs_sha256": {
+    "2026 APMCM Problem D/date/12_castelli_q3_pool_blind.csv": "321cef2c4fafcf66b7141360e7dc247b9f6f71ac60c6206c0f910303a3f67868",
+    "2026 APMCM Problem D/date/08_castelli_q3_pool.csv": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b",
+    "experiments/q1_v2/v2_09_q23_staging/handoff_staging_a1/q3_blind_predictions.csv": "19d08a38745a7d378111a718d6827fae2e2313322a3e27b091179e9a93e0d873",
+    "experiments/q1_v2/v2_09_q23_staging/handoff_staging_a1/manifest.json": "5b472c5bdddc2a6b326053750cd83577c02769c7e2baca5b90407c300d09d0c4"
+  },
+  "source_sha256": {
+    "q3/model.py": "32d1e891ca4aa9dbb3a72a4f32609a0e9c0bad8516d02ac22bc65b049ce7daf3",
+    "q3/precision.py": "5fa86297132db8ed637624af5b88d65212792c327226e535b5a5344284b8dbd1",
+    "q3/run.py": "af6cca387abfee956188460060374e427fbdeb78ef2d6ecddcebf93a56be1ffa",
+    "q2/model.py": "369351f3291f753e5bd636b12f4bdfe3ae02bbc624b1aec29d848f9405284980",
+    "q2/precision.py": "40f5d7a53e674bbeb81e2312501a9da646ef875968d8beddd6d85c6fb871196b",
+    "q2/run.py": "e942dc812bc0c9d0e2b68dd269bc29faac4a42b75a7a86f1390f2c4d6c57174a"
+  },
+  "python": "3.10.11",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "kaiwu": "1.4.3",
+    "kaiwu-community": "1.0.7"
+  },
+  "artifacts_sha256": {
+    "decoded_samples.csv": "fa9c6c7fb8ff993c7aef246c62bdcc7459133bae344f09047cb6b2198e821124",
+    "error_attribution.csv": "da294cc76ec1d4c94788c86f58c601bee5f2ca34a77703d18e738d5b139d739d",
+    "hardware_jobs.json": "d107493ab72bd6dbacd33929bb83e66249dcb541ccde0d869d53fa9ec9571ffb",
+    "ising_equivalence.csv": "17668d2a5db0738c6acdadc3fe4773501d5c72b03f9ab20f65dc21fa46b4537b",
+    "ising_float.npz": "d47202d1f8437cd1a4e0f43190c89a458a075879a5cf1a147588666a2b891260",
+    "ising_hardware_int8.csv": "3cfd67dc209b6b8273cf98d138287541d90f109c99aae393e4c8094b755bed8e",
+    "ising_int8.npz": "d0ef3313780ca68be1cd41906ab1edc38146745caa39ec096ce3cd88ffd3acef",
+    "ising_mapping.json": "dfb2573efe1cc4880ad37d96eb99a5cd5b30b0f1383277331a87be597e4d88a8",
+    "precision_selection.json": "348bb9952eb4e97cc9226ce31d87e0cd3eba84f87dd3414ffcd56ba4a9c8728a",
+    "precision_sweep.csv": "1823cc18a5d3dcdb883d5c6192a77ff8d20ab8b940c866bc416d346f657e1861",
+    "q3_energy_audit.json": "6ed7f6f5eb681515bb95e93549fdaac68ac0dd827967236b282bfab50e5b0046",
+    "q3_mapping.json": "158231da5cb5bcfb86eb7de50ecb9dd4f8baa14596bfa61a509188bb55cce940",
+    "q3_oracle.csv": "e0146647a90b7df4d17ac4a086f3e7e187aade12ef880bfc08abf0403baa353c",
+    "q3_qubo.npz": "78f906890d1a8c38fb7e496f17fab86760a63d0ff4b04222eca43ab7ad4943f6",
+    "resource_cost.csv": "3c7a2a3a54399793306ded905c7700a697c56d7f9f6efa1685f976280600dec5",
+    "samples_raw/certified_int8.npz": "fa4fe4735bd4f64f74686647a5eb99666e7a0e4e201bd2dfb20cac71c7c7728b",
+    "samples_raw/direct_int8.npz": "2a4d436b9258dcdb6976a9a75186ee4bb5f24b0c69b2057fa37bfb3be68f0741",
+    "samples_raw/float.npz": "8dfc621f985b98a5b006f05a2affb1194ac82f90e49e11263cae7243ec644f5b",
+    "solver_runs.csv": "3a7b198bfe1de47eb387a86d259c4b4b39d75e9067625653eb8dcdf1de0b4008",
+    "solver_summary.json": "c967f8ae4b1443c9b6c2b688a3043a248f3526a5ec5ca1660c3b0937b441c6e3"
+  }
+}

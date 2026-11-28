@@ -1,0 +1,12 @@
+{
+  "bootstrap_paired.json": "139b623bba12eb68043dd8e104eb71766b56d5255c18ceb81d1afccb3a4128d6",
+  "classifier_metrics.csv": "e76438c58fb73211e076d7ad91a96fab6cbd706611f8dd0493ba845b88dd0553",
+  "experiment_config.json": "f07b85d1cb9d235594fb86f11f1d7546cf0d573a14debab0f6540af34cd5679d",
+  "failure_cases.csv": "500018638c237493519163040389d31cdb7479118fc1a47d6158293c3dd66249",
+  "fold_metrics.csv": "abffda551e4fb43138ba85bb87df8355c422f96a41cdff6b17d161c125179e37",
+  "fold_scale_drift.csv": "4b2e905e25035d1bfaaad4c2ebdc00c02472c8da987e3c301256f6de05357d9a",
+  "metrics_summary.csv": "4edfa5928de34542b45e0bd1d4f290f9301f2a82b7d6744ccfef362775addd14",
+  "model_comparison.csv": "20f720e0ff0ea61e58c25e964781715a6032abb816a98ed50c459f7853971fcc",
+  "oof_predictions.csv": "85d29fda7cb94c5c9f5299016380dab4da43e369edebd12b3797ba94e7bbc4ae",
+  "submodel_metrics.csv": "747d24b26c7a98a7ab25c2a5e9b4cd7662154d254f7ab0fb043a2be1756afaf0"
+}

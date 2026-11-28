@@ -1,0 +1,11 @@
+sample_index,reference_spin,ising_energy,reported_energy,count_group1,count_group2,one_hot,legal,id,formula,A,B,X,V_hat,oracle_rank,hit_oracle
+0,1,-11238,-11238.0,1,1,True,True,13153,LaTiO2N,La,Ti,NO2,0.009086168073952993,1,True
+1,1,-11234,-11234.0,0,1,False,False,,,,Ti,,,,False
+2,1,-11234,-11234.0,1,0,False,False,,,Sn,,NO2,,,False
+3,1,-11234,-11234.0,0,1,False,False,,,,Bi,,,,False
+4,1,-11234,-11234.0,1,0,False,False,,,Be,,NO2,,,False
+5,1,-11234,-11234.0,1,0,False,False,,,La,,NO2,,,False
+6,1,-11234,-11234.0,1,0,False,False,,,As,,NO2,,,False
+7,1,-11234,-11234.0,1,0,False,False,,,Ag,,NO2,,,False
+8,1,-11230,-11230.0,2,0,False,False,,,,,,,,False
+9,1,-11230,-11230.0,0,0,False,False,,,,,,,,False

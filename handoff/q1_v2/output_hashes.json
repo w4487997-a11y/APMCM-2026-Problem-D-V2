@@ -1,0 +1,15 @@
+{
+  "ACCEPTANCE.md": "9b8b4a1e0acbf6c2686b039591eda07a5490f4c4d608ea34df9772bc766a5565",
+  "holdout_04_comparison.json": "4bd6f6cdf4cbb4a76f717f926c6c5a7d3f2d8e316230c0e4c8c05d9f745cf36f",
+  "manifest.json": "b9149cc3d4c81f0b9c1c5124a1d04fc923cf9357b0d2f9e281df8c7fdb67bfce",
+  "models/q1_v2_backup_b2.joblib": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+  "models/q1_v2_final.joblib": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+  "provenance/element_provenance.json": "77f6d3c5876cc455349bf1c6d234d259b8a42e26833b6c9b42a00223a56fe942",
+  "provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "q1_holdout_details_b2_backup.csv": "bb1249ecd212814f3c1ba8c2c78513834f2d0b8af3483a4b46db5e6ad1caba9f",
+  "q1_holdout_details_c5.csv": "9e4ed6fdbd7e571a4e778a22dfba4f033f3addde53ef123a7b47802ac1822b5b",
+  "q1_holdout_predictions.csv": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+  "q1_holdout_predictions_b2_backup.csv": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+  "q1_v2_source.bundle": "54fe4bb20d59788a7f397173dd2cbf1c3000709bf82f3e9e911504640570aed3",
+  "validation_03_summary.json": "d69fd29c17d13467875b670b86270bdc90c01d6939c4e3baf38e08f568e094c3"
+}

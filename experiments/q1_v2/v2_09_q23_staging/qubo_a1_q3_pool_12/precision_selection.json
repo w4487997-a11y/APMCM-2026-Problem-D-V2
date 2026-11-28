@@ -1,0 +1,89 @@
+{
+  "selected": {
+    "configuration": "count_shift_ceil_1",
+    "lambda": 0.5,
+    "scale": 8.0,
+    "int8": true,
+    "certified_legal_global_optimum": true,
+    "illegal_probe_beats_legal": false,
+    "illegal_probe_min_ising_energy": -14306.0,
+    "illegal_probe_active_bits": "156",
+    "legal_min_ising_energy": -14310.0,
+    "same_optimum_set": true,
+    "legal_optima": 1,
+    "distinct_legal_energies": 2,
+    "best_original_v_in_minimizers": 0.009565385484930964,
+    "worst_original_v_in_minimizers": 0.009565385484930964,
+    "v_hat_gap_after_id_tiebreak": 0.0,
+    "max_abs_coefficient": 94.0,
+    "top10_overlap": 0.1,
+    "top25_overlap": 0.08,
+    "top50_overlap": 0.04,
+    "top50_boundary_ties": 1586
+  },
+  "level": 1,
+  "lambda_U": 0.5,
+  "lambda_B": 4.0,
+  "balance_term": "-3*(m-1)*(n-1)",
+  "illegal_onehot_cost": 1.0,
+  "certified_illegal_lower_bound": 0.5,
+  "coefficient_trials": [
+    {
+      "levels": 1,
+      "min_coefficient": -94.0,
+      "max_coefficient": 3.0,
+      "int8": true,
+      "illegal_lower_bound_qubo_units": 0.5
+    },
+    {
+      "levels": 2,
+      "min_coefficient": -129.0,
+      "max_coefficient": 3.0,
+      "int8": false,
+      "illegal_lower_bound_qubo_units": 0.5
+    },
+    {
+      "levels": 3,
+      "min_coefficient": -153.0,
+      "max_coefficient": 3.0,
+      "int8": false,
+      "illegal_lower_bound_qubo_units": 0.5
+    },
+    {
+      "levels": 4,
+      "min_coefficient": -181.0,
+      "max_coefficient": 3.0,
+      "int8": false,
+      "illegal_lower_bound_qubo_units": 0.5
+    },
+    {
+      "levels": 5,
+      "min_coefficient": -211.0,
+      "max_coefficient": 3.0,
+      "int8": false,
+      "illegal_lower_bound_qubo_units": 0.5
+    },
+    {
+      "levels": 6,
+      "min_coefficient": -240.0,
+      "max_coefficient": 3.0,
+      "int8": false,
+      "illegal_lower_bound_qubo_units": 0.5
+    },
+    {
+      "levels": 7,
+      "min_coefficient": -268.0,
+      "max_coefficient": 3.0,
+      "int8": false,
+      "illegal_lower_bound_qubo_units": 0.5
+    },
+    {
+      "levels": 8,
+      "min_coefficient": -293.0,
+      "max_coefficient": 3.0,
+      "int8": false,
+      "illegal_lower_bound_qubo_units": 0.5
+    }
+  ],
+  "cim_job_executed": false
+}

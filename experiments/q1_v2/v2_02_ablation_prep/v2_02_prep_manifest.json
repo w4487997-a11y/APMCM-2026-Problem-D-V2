@@ -1,0 +1,388 @@
+{
+  "stage": "V2-02-PREP",
+  "compliance_status": "LOW_RISK_PENDING_OFFICIAL_CONFIRMATION",
+  "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "locked_choices": {
+    "P07": "covalent_radius_cordero2008_mid_pm",
+    "P09": "outer_s_electrons, outer_p_electrons, outer_d_electrons, inner_4f_electrons",
+    "X_aggregation": "stoichiometric mean + population std (ddof=0)"
+  },
+  "group_element_columns": {
+    "A": [
+      "group_iupac",
+      "pauling_en_allred1961",
+      "first_ie_nist_eV",
+      "covalent_radius_cordero2008_mid_pm",
+      "outer_s_electrons",
+      "outer_p_electrons",
+      "outer_d_electrons",
+      "inner_4f_electrons"
+    ],
+    "B": [
+      "atomic_number_Z",
+      "period",
+      "group_iupac",
+      "pauling_en_allred1961",
+      "first_ie_nist_eV",
+      "covalent_radius_cordero2008_mid_pm",
+      "outer_s_electrons",
+      "outer_p_electrons",
+      "outer_d_electrons",
+      "inner_4f_electrons"
+    ],
+    "C": [
+      "atomic_number_Z",
+      "period",
+      "group_iupac",
+      "atomic_weight_ciaaw_abridged",
+      "pauling_en_allred1961",
+      "first_ie_nist_eV",
+      "covalent_radius_cordero2008_mid_pm",
+      "atomic_radius_rahm_pm",
+      "outer_s_electrons",
+      "outer_p_electrons",
+      "outer_d_electrons",
+      "inner_4f_electrons"
+    ]
+  },
+  "feature_names": {
+    "A": [
+      "A_group_iupac",
+      "A_pauling_en_allred1961",
+      "A_first_ie_nist_eV",
+      "A_covalent_radius_cordero2008_mid_pm",
+      "A_outer_s_electrons",
+      "A_outer_p_electrons",
+      "A_outer_d_electrons",
+      "A_inner_4f_electrons",
+      "B_group_iupac",
+      "B_pauling_en_allred1961",
+      "B_first_ie_nist_eV",
+      "B_covalent_radius_cordero2008_mid_pm",
+      "B_outer_s_electrons",
+      "B_outer_p_electrons",
+      "B_outer_d_electrons",
+      "B_inner_4f_electrons",
+      "X_group_iupac_mean",
+      "X_group_iupac_pop_std",
+      "X_pauling_en_allred1961_mean",
+      "X_pauling_en_allred1961_pop_std",
+      "X_first_ie_nist_eV_mean",
+      "X_first_ie_nist_eV_pop_std",
+      "X_covalent_radius_cordero2008_mid_pm_mean",
+      "X_covalent_radius_cordero2008_mid_pm_pop_std",
+      "X_outer_s_electrons_mean",
+      "X_outer_s_electrons_pop_std",
+      "X_outer_p_electrons_mean",
+      "X_outer_p_electrons_pop_std",
+      "X_outer_d_electrons_mean",
+      "X_outer_d_electrons_pop_std",
+      "X_inner_4f_electrons_mean",
+      "X_inner_4f_electrons_pop_std"
+    ],
+    "B": [
+      "A_atomic_number_Z",
+      "A_period",
+      "A_group_iupac",
+      "A_pauling_en_allred1961",
+      "A_first_ie_nist_eV",
+      "A_covalent_radius_cordero2008_mid_pm",
+      "A_outer_s_electrons",
+      "A_outer_p_electrons",
+      "A_outer_d_electrons",
+      "A_inner_4f_electrons",
+      "B_atomic_number_Z",
+      "B_period",
+      "B_group_iupac",
+      "B_pauling_en_allred1961",
+      "B_first_ie_nist_eV",
+      "B_covalent_radius_cordero2008_mid_pm",
+      "B_outer_s_electrons",
+      "B_outer_p_electrons",
+      "B_outer_d_electrons",
+      "B_inner_4f_electrons",
+      "X_atomic_number_Z_mean",
+      "X_atomic_number_Z_pop_std",
+      "X_period_mean",
+      "X_period_pop_std",
+      "X_group_iupac_mean",
+      "X_group_iupac_pop_std",
+      "X_pauling_en_allred1961_mean",
+      "X_pauling_en_allred1961_pop_std",
+      "X_first_ie_nist_eV_mean",
+      "X_first_ie_nist_eV_pop_std",
+      "X_covalent_radius_cordero2008_mid_pm_mean",
+      "X_covalent_radius_cordero2008_mid_pm_pop_std",
+      "X_outer_s_electrons_mean",
+      "X_outer_s_electrons_pop_std",
+      "X_outer_p_electrons_mean",
+      "X_outer_p_electrons_pop_std",
+      "X_outer_d_electrons_mean",
+      "X_outer_d_electrons_pop_std",
+      "X_inner_4f_electrons_mean",
+      "X_inner_4f_electrons_pop_std"
+    ],
+    "C": [
+      "A_atomic_number_Z",
+      "A_period",
+      "A_group_iupac",
+      "A_atomic_weight_ciaaw_abridged",
+      "A_pauling_en_allred1961",
+      "A_first_ie_nist_eV",
+      "A_covalent_radius_cordero2008_mid_pm",
+      "A_atomic_radius_rahm_pm",
+      "A_outer_s_electrons",
+      "A_outer_p_electrons",
+      "A_outer_d_electrons",
+      "A_inner_4f_electrons",
+      "B_atomic_number_Z",
+      "B_period",
+      "B_group_iupac",
+      "B_atomic_weight_ciaaw_abridged",
+      "B_pauling_en_allred1961",
+      "B_first_ie_nist_eV",
+      "B_covalent_radius_cordero2008_mid_pm",
+      "B_atomic_radius_rahm_pm",
+      "B_outer_s_electrons",
+      "B_outer_p_electrons",
+      "B_outer_d_electrons",
+      "B_inner_4f_electrons",
+      "X_atomic_number_Z_mean",
+      "X_atomic_number_Z_pop_std",
+      "X_period_mean",
+      "X_period_pop_std",
+      "X_group_iupac_mean",
+      "X_group_iupac_pop_std",
+      "X_atomic_weight_ciaaw_abridged_mean",
+      "X_atomic_weight_ciaaw_abridged_pop_std",
+      "X_pauling_en_allred1961_mean",
+      "X_pauling_en_allred1961_pop_std",
+      "X_first_ie_nist_eV_mean",
+      "X_first_ie_nist_eV_pop_std",
+      "X_covalent_radius_cordero2008_mid_pm_mean",
+      "X_covalent_radius_cordero2008_mid_pm_pop_std",
+      "X_atomic_radius_rahm_pm_mean",
+      "X_atomic_radius_rahm_pm_pop_std",
+      "X_outer_s_electrons_mean",
+      "X_outer_s_electrons_pop_std",
+      "X_outer_p_electrons_mean",
+      "X_outer_p_electrons_pop_std",
+      "X_outer_d_electrons_mean",
+      "X_outer_d_electrons_pop_std",
+      "X_inner_4f_electrons_mean",
+      "X_inner_4f_electrons_pop_std"
+    ]
+  },
+  "pool_matrix_checks": {
+    "02": {
+      "file": "02_castelli_train.csv",
+      "rows": 11256,
+      "groups": {
+        "A": {
+          "shape": [
+            11256,
+            32
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "B": {
+          "shape": [
+            11256,
+            40
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "C": {
+          "shape": [
+            11256,
+            48
+          ],
+          "dtype": "float64",
+          "finite": true
+        }
+      }
+    },
+    "03": {
+      "file": "03_castelli_val.csv",
+      "rows": 3969,
+      "groups": {
+        "A": {
+          "shape": [
+            3969,
+            32
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "B": {
+          "shape": [
+            3969,
+            40
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "C": {
+          "shape": [
+            3969,
+            48
+          ],
+          "dtype": "float64",
+          "finite": true
+        }
+      }
+    },
+    "04": {
+      "file": "04_castelli_test_holdout.csv",
+      "rows": 3703,
+      "groups": {
+        "A": {
+          "shape": [
+            3703,
+            32
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "B": {
+          "shape": [
+            3703,
+            40
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "C": {
+          "shape": [
+            3703,
+            48
+          ],
+          "dtype": "float64",
+          "finite": true
+        }
+      }
+    },
+    "07": {
+      "file": "07_castelli_q2_pool.csv",
+      "rows": 2704,
+      "groups": {
+        "A": {
+          "shape": [
+            2704,
+            32
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "B": {
+          "shape": [
+            2704,
+            40
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "C": {
+          "shape": [
+            2704,
+            48
+          ],
+          "dtype": "float64",
+          "finite": true
+        }
+      }
+    },
+    "08": {
+      "file": "08_castelli_q3_pool.csv",
+      "rows": 8112,
+      "groups": {
+        "A": {
+          "shape": [
+            8112,
+            32
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "B": {
+          "shape": [
+            8112,
+            40
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "C": {
+          "shape": [
+            8112,
+            48
+          ],
+          "dtype": "float64",
+          "finite": true
+        }
+      }
+    },
+    "11": {
+      "file": "11_castelli_q2_pool_blind.csv",
+      "rows": 529,
+      "groups": {
+        "A": {
+          "shape": [
+            529,
+            32
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "B": {
+          "shape": [
+            529,
+            40
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "C": {
+          "shape": [
+            529,
+            48
+          ],
+          "dtype": "float64",
+          "finite": true
+        }
+      }
+    },
+    "12": {
+      "file": "12_castelli_q3_pool_blind.csv",
+      "rows": 1587,
+      "groups": {
+        "A": {
+          "shape": [
+            1587,
+            32
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "B": {
+          "shape": [
+            1587,
+            40
+          ],
+          "dtype": "float64",
+          "finite": true
+        },
+        "C": {
+          "shape": [
+            1587,
+            48
+          ],
+          "dtype": "float64",
+          "finite": true
+        }
+      }
+    }
+  }
+}

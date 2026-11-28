@@ -1,0 +1,30 @@
+{
+  "selected": {
+    "configuration": "ceil_3",
+    "lambda": 0.5,
+    "scale": 8.0,
+    "int8": true,
+    "certified_legal_global_optimum": true,
+    "illegal_probe_beats_legal": false,
+    "illegal_probe_min_ising_energy": -11234.0,
+    "illegal_probe_active_bits": "0",
+    "legal_min_ising_energy": -11238.0,
+    "same_optimum_set": true,
+    "legal_optima": 1,
+    "distinct_legal_energies": 4,
+    "best_original_v_in_minimizers": 0.009086168073952993,
+    "worst_original_v_in_minimizers": 0.009086168073952993,
+    "v_hat_gap_after_id_tiebreak": 0.0,
+    "max_abs_coefficient": 122.0,
+    "top10_overlap": 0.1,
+    "top25_overlap": 0.12,
+    "top50_overlap": 0.32,
+    "top50_boundary_ties": 193
+  },
+  "legal_cost": "ceil(3 * scaled_cost)",
+  "illegal_cost": 1.0,
+  "one_hot_penalty": 0.5,
+  "legal_optimization_certificate": "Zero-cost legal optima are preserved by upward rounding; invalid energy is at least 0.5 in QUBO units.",
+  "integer_ising_conversion": "8 * J derived from the half-integral QUBO without coefficient rounding",
+  "cim_job_executed": false
+}

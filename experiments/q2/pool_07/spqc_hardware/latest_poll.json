@@ -1,0 +1,35 @@
+{
+  "queried_at": "2026-11-28T14:59:43+08:00",
+  "get_task_result": {
+    "code": "0",
+    "data": {
+      "result": "https://cim-task-manager-prod.oss-cn-beijing.aliyuncs.com/files/c/3/c381dddee6bb46bba2f38b393d9106b3.pkl?[SIGNED_PARAMS_REDACTED]",
+      "desc": "",
+      "failed_desc": "",
+      "task_status": "计算成功",
+      "code": "1000",
+      "time_consume": "1150.968",
+      "estimated_time": "2026-12-05 14:57:04"
+    },
+    "msg": "success"
+  },
+  "extracted": {
+    "response_code": "0",
+    "response_msg": "success",
+    "raw_status": "1000",
+    "normalized_status": "COMPLETED",
+    "task_id": null,
+    "device": null,
+    "timing_fields": {
+      "time_consume": "1150.968",
+      "estimated_time": "2026-12-05 14:57:04",
+      "desc": "",
+      "failed_desc": ""
+    }
+  },
+  "checkpoints": [],
+  "fetch_solve_shape": [
+    10,
+    105
+  ]
+}

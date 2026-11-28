@@ -1,0 +1,62 @@
+{
+  "stage": "V2-02",
+  "external_compliance_status": "LOW_RISK_PENDING_OFFICIAL_CONFIRMATION",
+  "train": {
+    "file": "02_castelli_train.csv",
+    "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "rows": 11256
+  },
+  "splits_sha256": "072dff2bcc81717e90449869a85b7d95ee2391bacc747fce40876da697ce24f1",
+  "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "locked_choices": {
+    "P07": "covalent_radius_cordero2008_mid_pm",
+    "P09": "outer_s, outer_p, outer_d, inner_4f",
+    "X": "stoichiometric mean + population std"
+  },
+  "hist_params_base": {
+    "learning_rate": 0.075,
+    "max_iter": 180,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "ablation_specs": {
+    "F0": {
+      "name": "F0",
+      "use_categorical": true,
+      "phys_group": null
+    },
+    "F1-A": {
+      "name": "F1-A",
+      "use_categorical": false,
+      "phys_group": "A"
+    },
+    "F1-B": {
+      "name": "F1-B",
+      "use_categorical": false,
+      "phys_group": "B"
+    },
+    "F1-C": {
+      "name": "F1-C",
+      "use_categorical": false,
+      "phys_group": "C"
+    },
+    "F2-A": {
+      "name": "F2-A",
+      "use_categorical": true,
+      "phys_group": "A"
+    },
+    "F2-B": {
+      "name": "F2-B",
+      "use_categorical": true,
+      "phys_group": "B"
+    },
+    "F2-C": {
+      "name": "F2-C",
+      "use_categorical": true,
+      "phys_group": "C"
+    }
+  },
+  "bootstrap_draws": 1000
+}

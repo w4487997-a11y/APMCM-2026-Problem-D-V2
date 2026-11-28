@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "pool": "11",
+  "toy": [
+    {
+      "case": "full",
+      "states_checked": 16,
+      "winning_pair_indices": [
+        0,
+        0
+      ],
+      "maximum_residual": 4.440892098500626e-16
+    },
+    {
+      "case": "masked_original_winner",
+      "states_checked": 16,
+      "winning_pair_indices": [
+        1,
+        0
+      ],
+      "maximum_residual": 8.881784197001252e-16
+    }
+  ],
+  "checked_legal_states": 529,
+  "retained_a_eq_b": 10,
+  "maximum_absolute_residual": 3.0531133177191805e-16,
+  "absolute_tolerance": 1e-08,
+  "optimum_ids": [
+    13153
+  ],
+  "minimum_illegal_energy_lower_bound": 2,
+  "minimum_legal_energy": 0.0,
+  "nonzero_qubo_couplings": 5355
+}

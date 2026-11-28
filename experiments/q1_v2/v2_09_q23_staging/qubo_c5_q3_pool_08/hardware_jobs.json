@@ -1,0 +1,12 @@
+{
+  "status": "NOT_SUBMITTED",
+  "pool": "08",
+  "matrix": "ising_hardware_int8.csv",
+  "matrix_sha256": "3cfd67dc209b6b8273cf98d138287541d90f109c99aae393e4c8094b755bed8e",
+  "ising_spins": 209,
+  "task_id": null,
+  "device": null,
+  "queue_seconds": null,
+  "reference_spin_index": 208,
+  "result": null
+}

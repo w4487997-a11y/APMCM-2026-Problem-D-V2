@@ -1,0 +1,103 @@
+{
+  "backend": "Kaiwu local simulated annealing",
+  "seed_start": 20261127,
+  "pool": "08",
+  "configurations": {
+    "float": {
+      "parameters": {
+        "initial_temperature": 8.0,
+        "cutoff_temperature": 0.001,
+        "alpha": 0.96,
+        "iterations_per_t": 100,
+        "size_limit": 128,
+        "process_num": 1
+      },
+      "runs": 30,
+      "raw_samples": 3840,
+      "legal_samples": 293,
+      "feasible_rate": 0.07630208333333334,
+      "oracle_hits": 0,
+      "hit_rate_all": 0.0,
+      "hit_rate_legal": 0.0,
+      "runs_with_hit": 0,
+      "runs_with_legal_sdk_minimum": 30,
+      "solve_seconds": 3.0610523999994257,
+      "verify_decode_seconds": 0.04674150000073496,
+      "best_legal_sdk_sample": {
+        "configuration": "float",
+        "seed": 20261136,
+        "sample_index": 98,
+        "ising_energy": -13889.747193626701,
+        "count_U": 1,
+        "count_B": 1,
+        "legal": true,
+        "id": "15668",
+        "A": "La",
+        "B": "Si",
+        "X": "NO2",
+        "V_hat": 0.061811672548944235,
+        "gap_to_float_oracle": 0.05272550447499124,
+        "hit": false
+      }
+    },
+    "direct_int8": {
+      "parameters": {
+        "initial_temperature": 12.597439091443274,
+        "cutoff_temperature": 0.0015746798864304092,
+        "alpha": 0.96,
+        "iterations_per_t": 100,
+        "size_limit": 128,
+        "process_num": 1
+      },
+      "runs": 30,
+      "raw_samples": 3840,
+      "legal_samples": 0,
+      "feasible_rate": 0.0,
+      "oracle_hits": 0,
+      "hit_rate_all": 0.0,
+      "hit_rate_legal": null,
+      "runs_with_hit": 0,
+      "runs_with_legal_sdk_minimum": 0,
+      "solve_seconds": 3.2435961999999563,
+      "verify_decode_seconds": 0.0455191999994895,
+      "best_legal_sdk_sample": null
+    },
+    "certified_int8": {
+      "parameters": {
+        "initial_temperature": 64.0,
+        "cutoff_temperature": 0.008,
+        "alpha": 0.96,
+        "iterations_per_t": 100,
+        "size_limit": 128,
+        "process_num": 1
+      },
+      "runs": 30,
+      "raw_samples": 3840,
+      "legal_samples": 1232,
+      "feasible_rate": 0.32083333333333336,
+      "oracle_hits": 1,
+      "hit_rate_all": 0.00026041666666666666,
+      "hit_rate_legal": 0.0008116883116883117,
+      "runs_with_hit": 1,
+      "runs_with_legal_sdk_minimum": 1,
+      "solve_seconds": 3.2306595999984893,
+      "verify_decode_seconds": 0.05042869999897448,
+      "best_legal_sdk_sample": {
+        "configuration": "certified_int8",
+        "seed": 20261144,
+        "sample_index": 127,
+        "ising_energy": -14310.0,
+        "count_U": 1,
+        "count_B": 1,
+        "legal": true,
+        "id": "13153",
+        "A": "La",
+        "B": "Ti",
+        "X": "NO2",
+        "V_hat": 0.009086168073952993,
+        "gap_to_float_oracle": 0.0,
+        "hit": true
+      }
+    }
+  }
+}

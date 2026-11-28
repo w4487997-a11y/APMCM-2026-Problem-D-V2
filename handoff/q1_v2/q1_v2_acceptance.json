@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "handoff_dir": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\apmcmdq1-v2\\handoff\\q1_v2",
+  "files_verified": 13,
+  "primary_04_replay_max_diff": 0.0,
+  "backup_b2_04_replay_max_diff": 0.0,
+  "backup_b2_missing_table_isolation": "PASS",
+  "v12_non_interference": "PASS",
+  "source_bundle_commit": "3292315be0d1795ee245a82b2d4f939b10ca1e6e"
+}

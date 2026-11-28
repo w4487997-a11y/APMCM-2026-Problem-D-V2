@@ -1,0 +1,47 @@
+{
+  "model_version": "q23_v2_planc_c5_bag5",
+  "input_sha256": {
+    "2026 APMCM Problem D/date/08_castelli_q3_pool.csv": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b",
+    "handoff/v2/q3_pool_predictions.csv": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+    "handoff/v2/manifest.json": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a"
+  },
+  "projection": "pairwise ordinary least squares",
+  "fit_build_audit_seconds": 0.16650110000000495,
+  "metrics": {
+    "rows": 8112,
+    "logical_variables": 107,
+    "float_ising_spins": 108,
+    "projection_mae": 1.5653575670280346,
+    "projection_rmse": 2.7403969421370142,
+    "projected_winner_id": 18771,
+    "projected_winner_formula": "AlZrO2N",
+    "projected_winner_original_v_hat": 7.048544930378157,
+    "projected_winner_raw_gap": 7.039458762304204,
+    "exact_winner_selected": false,
+    "coefficient_nonnegative_penalty": 2.098209794069553,
+    "lowest_feasible_sum_of_pair_costs": 0.09820979406955288,
+    "int8_affine_scale": 4.4910554627173696,
+    "int8_legal_optima": 120,
+    "int8_best_raw_v_in_optima": 0.038085625846273494,
+    "int8_worst_raw_v_in_optima": 58.09682564396254,
+    "int8_preserves_projection_optimum_set": false,
+    "top10_overlap": 0.4,
+    "top25_overlap": 0.28,
+    "top50_overlap": 0.4,
+    "top100_overlap": 0.38
+  },
+  "source_sha256": "a32c09b636a9e8df1b8b320319a1746260ce85bfa76e19da6e0817a851ebd84f",
+  "artifacts_sha256": {
+    "decoded_samples.csv": "8bf7077a55d7fc580fb0c66a5171b35cf29e5dc5ee73244fb88c641cf5c74ba4",
+    "ising_equivalence.csv": "165c962f14e72a336c87a490e3387d3ef470d4e0172a8c8466c092e8ce07fbd9",
+    "ising_float.npz": "752655a906d699ac48467d204a8895a0bfcbabcfb65ea4c0c8ebeabb2211230c",
+    "ising_mapping.json": "8ca7d7b507ec465396cfacb1be9f2e75a06cdf3ba4845f50bd72356a27a2f2df",
+    "projection_scores.csv": "aada4b3598bfc0e76955b503fc5388ef39b13ad03ee93d406abbaa5e9b46d3b6",
+    "q3_projection_metrics.csv": "1504dbe66720c02918cafe2da035e776555175fde0241897c2fc406a84bbae02",
+    "q3_projection_qubo.npz": "39695c90a9887bee3a950bf8c6438a7aded55889ad7f3942c903b075a259f6c1",
+    "samples_direct_int8.npz": "46da7d9b282782b9aaa44a6c781db74fef532b93fac912d33659e376497eb89a",
+    "samples_float.npz": "66432a82901e745e5d54f0ddd34adae13379f5995490d55549812aa9d617270a",
+    "solver_runs.csv": "3a9aeb59936adcd93ce0ae161ebc1f79cf24772e1b009c3b061b79a529e94aad",
+    "solver_summary.json": "1b5b22c76f64dbb02935b5ae22cd52a28db1f139746753633ae1a647f1a9520f"
+  }
+}

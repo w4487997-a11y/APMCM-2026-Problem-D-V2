@@ -1,6 +1,11 @@
-# Q1 与 Q2 Q3 数据契约
+# Q1 与 Q2 Q3 数据契约（V2 正式版）
 
-接口版本 1.2，2026-11-27。交接文件位于 `handoff/v1_2`，使用冻结的 v1 模型和原始尺度评分。QUBO 负责人签收待登记。赛事专用格式和提交入口以实际平台为准。[统一清单](handoff/manifest.json)
+当前正式接口版本 V2（2026-11-28）。当前正式交接入口为 [handoff/v2/manifest.json](handoff/v2/manifest.json)，完整验收说明见 [handoff/v2/ACCEPTANCE.md](handoff/v2/ACCEPTANCE.md)。
+
+* **当前 V2 正式模型分工**：
+  * **Q1**：采用仅由 `02`（11,256 行）训练的 **`PlanC_C5__bag5` (`q1_v2_planc_c5_bag5`) 主模型**，并保留零外部属性的 **`PlanB_B2__single` (`q1_v2_planb_b2_single`) 备选**。
+  * **Q2 / Q3**：采用由 `02+03`（15,225 行）联合重训的 **`PlanC_C5__bag5` (`q23_v2_planc_c5_bag5`)**。
+* **历史归档**：既有 **V1.2**（[handoff/manifest.json](handoff/manifest.json)、[handoff/v1/](handoff/v1/)、[handoff/v1_2/](handoff/v1_2/)）完整保留为历史归档，不再作为当前正式交付入口。赛事专用 `04` 提交格式与上传入口以竞赛平台实际为准。
 
 ## 输入与划分
 
@@ -17,7 +22,7 @@
 | 11 | 529 | Q2 盲池，07 与 04 的交集 |
 | 12 | 1,587 | Q3 盲池，08 与 04 的交集 |
 
-02/03 另含 `a_lat,volume,e_form,gap,gap_is_direct,vbm,cbm,mu_b,fermi_level,fermi_width,v_form,v_gap_low,v_gap_high,v_vbm,v_cbm,V`。基础模型输入白名单为 `A,B,X`。可以提出成分确定性派生或有审计来源的元素级描述符。标识、行号、分区归属和真实物性禁止作为输入。监督列从已授权的标签文件读取。候选池全量评分不读取真实物性。
+02/03 另含 `a_lat,volume,e_form,gap,gap_is_direct,vbm,cbm,mu_b,fermi_level,fermi_width,v_form,v_gap_low,v_gap_high,v_vbm,v_cbm,V`。基础模型输入白名单为 `A,B,X`。可以提出成分确定性派生或有审计来源的元素级描述符（当前 V2 `C5` 主模型已正式采纳经核验锁定的 56 元素属性表 `V2_ELEMENT_PROPERTIES_CANDIDATE.csv`；备选 `B2` 保持严格零外部属性）。标识、行号、分区归属和真实物性禁止作为输入。监督列从已授权的标签文件读取。候选池全量评分不读取真实物性。
 
 ## 目标量
 
@@ -36,8 +41,8 @@ V = h(e_form - 0.21) + h(1.4 - gap) + h(gap - 3.1)
 
 | 文件 | 内容 |
 | --- | --- |
-| `q1_holdout_predictions.csv` | 04 的每行按原顺序保留官方六列，追加 `V_hat,pool,model_version,source_pool`。权重和拟合预处理只以 02 训练。 |
-| `candidate_predictions.csv` | 每个 Q2/Q3 池构成一个区块，区块内保留原顺序和官方六列，追加 `V_hat,pool,model_version,source_pool`。按 07、08、11、12 的顺序串接。评分使用 02+03 重训产物。 |
+| `q1_holdout_predictions.csv` | 04 的每行按原顺序保留官方六列，追加 `V_hat,pool,model_version,source_pool`。正式主预测使用仅以 02 训练的 `C5`（`q1_v2_planc_c5_bag5`）；另附零外部属性 `B2` 备选表 `q1_holdout_predictions_b2_backup.csv`。 |
+| `candidate_predictions.csv` | 每个 Q2/Q3 池构成一个区块，区块内保留原顺序和官方六列，追加 `V_hat,pool,model_version,source_pool`。按 07、08、11、12 的顺序串接。评分使用 `02+03` 重训的 `C5` 正式产物（`q23_v2_planc_c5_bag5`）。 |
 | 按池文件 | 主池为 `q2_pool_predictions.csv`（07）、`q3_pool_predictions.csv`（08）。备选盲池为 `q2_blind_predictions.csv`（11）、`q3_blind_predictions.csv`（12）。 |
 
 - `pool` 采用两位字符串 `04`、`07`、`08`、`11`、`12`，按字符串读取以保留前导零。`source_pool` 为同值兼容字段。`(pool,id)` 在合并表中唯一。跨池的相同 id 合法，同一模型版本的原始分数一致。保留不同来源池的相同 ID。

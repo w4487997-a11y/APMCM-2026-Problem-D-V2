@@ -1,0 +1,989 @@
+{
+  "pool": "07",
+  "X": "NO2",
+  "model_version": "q23_v2_planc_c5_bag5",
+  "variables": [
+    {
+      "variable": "A_Ag",
+      "assignments": {
+        "A": "Ag"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Al",
+      "assignments": {
+        "A": "Al"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_As",
+      "assignments": {
+        "A": "As"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Au",
+      "assignments": {
+        "A": "Au"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_B",
+      "assignments": {
+        "A": "B"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ba",
+      "assignments": {
+        "A": "Ba"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Be",
+      "assignments": {
+        "A": "Be"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Bi",
+      "assignments": {
+        "A": "Bi"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ca",
+      "assignments": {
+        "A": "Ca"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Cd",
+      "assignments": {
+        "A": "Cd"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Co",
+      "assignments": {
+        "A": "Co"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Cr",
+      "assignments": {
+        "A": "Cr"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Cs",
+      "assignments": {
+        "A": "Cs"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Cu",
+      "assignments": {
+        "A": "Cu"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Fe",
+      "assignments": {
+        "A": "Fe"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ga",
+      "assignments": {
+        "A": "Ga"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ge",
+      "assignments": {
+        "A": "Ge"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Hf",
+      "assignments": {
+        "A": "Hf"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Hg",
+      "assignments": {
+        "A": "Hg"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_In",
+      "assignments": {
+        "A": "In"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ir",
+      "assignments": {
+        "A": "Ir"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_K",
+      "assignments": {
+        "A": "K"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_La",
+      "assignments": {
+        "A": "La"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Li",
+      "assignments": {
+        "A": "Li"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Mg",
+      "assignments": {
+        "A": "Mg"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Mn",
+      "assignments": {
+        "A": "Mn"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Mo",
+      "assignments": {
+        "A": "Mo"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Na",
+      "assignments": {
+        "A": "Na"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Nb",
+      "assignments": {
+        "A": "Nb"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ni",
+      "assignments": {
+        "A": "Ni"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Os",
+      "assignments": {
+        "A": "Os"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Pb",
+      "assignments": {
+        "A": "Pb"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Pd",
+      "assignments": {
+        "A": "Pd"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Pt",
+      "assignments": {
+        "A": "Pt"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Rb",
+      "assignments": {
+        "A": "Rb"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Re",
+      "assignments": {
+        "A": "Re"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Rh",
+      "assignments": {
+        "A": "Rh"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ru",
+      "assignments": {
+        "A": "Ru"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Sb",
+      "assignments": {
+        "A": "Sb"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Sc",
+      "assignments": {
+        "A": "Sc"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Si",
+      "assignments": {
+        "A": "Si"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Sn",
+      "assignments": {
+        "A": "Sn"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Sr",
+      "assignments": {
+        "A": "Sr"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ta",
+      "assignments": {
+        "A": "Ta"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Te",
+      "assignments": {
+        "A": "Te"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Ti",
+      "assignments": {
+        "A": "Ti"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Tl",
+      "assignments": {
+        "A": "Tl"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_V",
+      "assignments": {
+        "A": "V"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_W",
+      "assignments": {
+        "A": "W"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Y",
+      "assignments": {
+        "A": "Y"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Zn",
+      "assignments": {
+        "A": "Zn"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "A_Zr",
+      "assignments": {
+        "A": "Zr"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ag",
+      "assignments": {
+        "B": "Ag"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Al",
+      "assignments": {
+        "B": "Al"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_As",
+      "assignments": {
+        "B": "As"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Au",
+      "assignments": {
+        "B": "Au"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_B",
+      "assignments": {
+        "B": "B"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ba",
+      "assignments": {
+        "B": "Ba"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Be",
+      "assignments": {
+        "B": "Be"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Bi",
+      "assignments": {
+        "B": "Bi"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ca",
+      "assignments": {
+        "B": "Ca"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Cd",
+      "assignments": {
+        "B": "Cd"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Co",
+      "assignments": {
+        "B": "Co"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Cr",
+      "assignments": {
+        "B": "Cr"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Cs",
+      "assignments": {
+        "B": "Cs"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Cu",
+      "assignments": {
+        "B": "Cu"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Fe",
+      "assignments": {
+        "B": "Fe"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ga",
+      "assignments": {
+        "B": "Ga"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ge",
+      "assignments": {
+        "B": "Ge"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Hf",
+      "assignments": {
+        "B": "Hf"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Hg",
+      "assignments": {
+        "B": "Hg"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_In",
+      "assignments": {
+        "B": "In"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ir",
+      "assignments": {
+        "B": "Ir"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_K",
+      "assignments": {
+        "B": "K"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_La",
+      "assignments": {
+        "B": "La"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Li",
+      "assignments": {
+        "B": "Li"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Mg",
+      "assignments": {
+        "B": "Mg"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Mn",
+      "assignments": {
+        "B": "Mn"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Mo",
+      "assignments": {
+        "B": "Mo"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Na",
+      "assignments": {
+        "B": "Na"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Nb",
+      "assignments": {
+        "B": "Nb"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ni",
+      "assignments": {
+        "B": "Ni"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Os",
+      "assignments": {
+        "B": "Os"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Pb",
+      "assignments": {
+        "B": "Pb"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Pd",
+      "assignments": {
+        "B": "Pd"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Pt",
+      "assignments": {
+        "B": "Pt"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Rb",
+      "assignments": {
+        "B": "Rb"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Re",
+      "assignments": {
+        "B": "Re"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Rh",
+      "assignments": {
+        "B": "Rh"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ru",
+      "assignments": {
+        "B": "Ru"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Sb",
+      "assignments": {
+        "B": "Sb"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Sc",
+      "assignments": {
+        "B": "Sc"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Si",
+      "assignments": {
+        "B": "Si"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Sn",
+      "assignments": {
+        "B": "Sn"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Sr",
+      "assignments": {
+        "B": "Sr"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ta",
+      "assignments": {
+        "B": "Ta"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Te",
+      "assignments": {
+        "B": "Te"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Ti",
+      "assignments": {
+        "B": "Ti"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Tl",
+      "assignments": {
+        "B": "Tl"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_V",
+      "assignments": {
+        "B": "V"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_W",
+      "assignments": {
+        "B": "W"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Y",
+      "assignments": {
+        "B": "Y"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Zn",
+      "assignments": {
+        "B": "Zn"
+      },
+      "role": "decision"
+    },
+    {
+      "variable": "B_Zr",
+      "assignments": {
+        "B": "Zr"
+      },
+      "role": "decision"
+    }
+  ],
+  "groups": [
+    {
+      "name": "A",
+      "size": 52,
+      "variables": [
+        "A_Ag",
+        "A_Al",
+        "A_As",
+        "A_Au",
+        "A_B",
+        "A_Ba",
+        "A_Be",
+        "A_Bi",
+        "A_Ca",
+        "A_Cd",
+        "A_Co",
+        "A_Cr",
+        "A_Cs",
+        "A_Cu",
+        "A_Fe",
+        "A_Ga",
+        "A_Ge",
+        "A_Hf",
+        "A_Hg",
+        "A_In",
+        "A_Ir",
+        "A_K",
+        "A_La",
+        "A_Li",
+        "A_Mg",
+        "A_Mn",
+        "A_Mo",
+        "A_Na",
+        "A_Nb",
+        "A_Ni",
+        "A_Os",
+        "A_Pb",
+        "A_Pd",
+        "A_Pt",
+        "A_Rb",
+        "A_Re",
+        "A_Rh",
+        "A_Ru",
+        "A_Sb",
+        "A_Sc",
+        "A_Si",
+        "A_Sn",
+        "A_Sr",
+        "A_Ta",
+        "A_Te",
+        "A_Ti",
+        "A_Tl",
+        "A_V",
+        "A_W",
+        "A_Y",
+        "A_Zn",
+        "A_Zr"
+      ],
+      "constraint": "one_hot"
+    },
+    {
+      "name": "B",
+      "size": 52,
+      "variables": [
+        "B_Ag",
+        "B_Al",
+        "B_As",
+        "B_Au",
+        "B_B",
+        "B_Ba",
+        "B_Be",
+        "B_Bi",
+        "B_Ca",
+        "B_Cd",
+        "B_Co",
+        "B_Cr",
+        "B_Cs",
+        "B_Cu",
+        "B_Fe",
+        "B_Ga",
+        "B_Ge",
+        "B_Hf",
+        "B_Hg",
+        "B_In",
+        "B_Ir",
+        "B_K",
+        "B_La",
+        "B_Li",
+        "B_Mg",
+        "B_Mn",
+        "B_Mo",
+        "B_Na",
+        "B_Nb",
+        "B_Ni",
+        "B_Os",
+        "B_Pb",
+        "B_Pd",
+        "B_Pt",
+        "B_Rb",
+        "B_Re",
+        "B_Rh",
+        "B_Ru",
+        "B_Sb",
+        "B_Sc",
+        "B_Si",
+        "B_Sn",
+        "B_Sr",
+        "B_Ta",
+        "B_Te",
+        "B_Ti",
+        "B_Tl",
+        "B_V",
+        "B_W",
+        "B_Y",
+        "B_Zn",
+        "B_Zr"
+      ],
+      "constraint": "one_hot"
+    }
+  ],
+  "scaling": {
+    "axes": [
+      {
+        "name": "A",
+        "candidates": [
+          "Ag",
+          "Al",
+          "As",
+          "Au",
+          "B",
+          "Ba",
+          "Be",
+          "Bi",
+          "Ca",
+          "Cd",
+          "Co",
+          "Cr",
+          "Cs",
+          "Cu",
+          "Fe",
+          "Ga",
+          "Ge",
+          "Hf",
+          "Hg",
+          "In",
+          "Ir",
+          "K",
+          "La",
+          "Li",
+          "Mg",
+          "Mn",
+          "Mo",
+          "Na",
+          "Nb",
+          "Ni",
+          "Os",
+          "Pb",
+          "Pd",
+          "Pt",
+          "Rb",
+          "Re",
+          "Rh",
+          "Ru",
+          "Sb",
+          "Sc",
+          "Si",
+          "Sn",
+          "Sr",
+          "Ta",
+          "Te",
+          "Ti",
+          "Tl",
+          "V",
+          "W",
+          "Y",
+          "Zn",
+          "Zr"
+        ]
+      },
+      {
+        "name": "B",
+        "candidates": [
+          "Ag",
+          "Al",
+          "As",
+          "Au",
+          "B",
+          "Ba",
+          "Be",
+          "Bi",
+          "Ca",
+          "Cd",
+          "Co",
+          "Cr",
+          "Cs",
+          "Cu",
+          "Fe",
+          "Ga",
+          "Ge",
+          "Hf",
+          "Hg",
+          "In",
+          "Ir",
+          "K",
+          "La",
+          "Li",
+          "Mg",
+          "Mn",
+          "Mo",
+          "Na",
+          "Nb",
+          "Ni",
+          "Os",
+          "Pb",
+          "Pd",
+          "Pt",
+          "Rb",
+          "Re",
+          "Rh",
+          "Ru",
+          "Sb",
+          "Sc",
+          "Si",
+          "Sn",
+          "Sr",
+          "Ta",
+          "Te",
+          "Ti",
+          "Tl",
+          "V",
+          "W",
+          "Y",
+          "Zn",
+          "Zr"
+        ]
+      }
+    ],
+    "method": "lookup",
+    "raw_sense": "minimize",
+    "recovery": "raw_cost_lookup",
+    "rule": "min-max on legal cells; zero if constant; illegal cells use 2 and raw placeholder 0",
+    "min_v_hat": 0.009086168073952993,
+    "max_v_hat": 67.28778415772298
+  },
+  "penalties": {
+    "lambda_A": 2.0,
+    "lambda_B": 2.0,
+    "illegal_cost": 2.0
+  },
+  "source_sha256": {
+    "2026 APMCM Problem D/date/07_castelli_q2_pool.csv": "a0cd72b4b0ca52269277d4e8287da92d8d8751a291733586fba8a08d8d3f91fe",
+    "experiments/q1_v2/v2_09_q23_staging/handoff_staging_c5/q2_pool_predictions.csv": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+    "experiments/q1_v2/v2_09_q23_staging/handoff_staging_c5/manifest.json": "90a1a7405795a05c7dc828519ef6bd65751782cbe0727ee4a32dcc1b36e27c6a"
+  }
+}

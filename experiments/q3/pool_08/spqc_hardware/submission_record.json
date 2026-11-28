@@ -1,0 +1,55 @@
+{
+  "pool": "08",
+  "task_name": "apmcm_d_v2_q3_08",
+  "project_no": null,
+  "task_mode": "optimization",
+  "matrix_path": "experiments/q3/pool_08/ising_hardware_int8.csv",
+  "matrix_sha256": "3cfd67dc209b6b8273cf98d138287541d90f109c99aae393e4c8094b755bed8e",
+  "spins": 209,
+  "logical_variables": 208,
+  "reference_spin_index": 208,
+  "submitted_at": "2026-11-28T14:57:34+08:00",
+  "status": "COMPLETED",
+  "task_id": null,
+  "device": null,
+  "events": [
+    {
+      "time": "2026-11-28T14:57:34+08:00",
+      "event": "SUBMIT_INITIATED"
+    },
+    {
+      "time": "2026-11-28T14:57:36+08:00",
+      "event": "SUBMIT_RESPONSE",
+      "status": "计算中",
+      "response_code": "0",
+      "task_id": null,
+      "device": null
+    },
+    {
+      "time": "2026-11-28T14:58:18+08:00",
+      "event": "POLL",
+      "status": "COMPLETED",
+      "response_code": "0",
+      "raw_status": "1000",
+      "has_raw_spins": true
+    }
+  ],
+  "last_queried_at": "2026-11-28T14:58:18+08:00",
+  "solve_error": null,
+  "query_error": null,
+  "latest_extracted": {
+    "response_code": "0",
+    "response_msg": "success",
+    "raw_status": "1000",
+    "normalized_status": "COMPLETED",
+    "task_id": null,
+    "device": null,
+    "timing_fields": {
+      "time_consume": "15695.4",
+      "estimated_time": "2026-12-05 14:57:35",
+      "desc": "",
+      "failed_desc": ""
+    }
+  },
+  "completed_at": "2026-11-28T14:58:18+08:00"
+}

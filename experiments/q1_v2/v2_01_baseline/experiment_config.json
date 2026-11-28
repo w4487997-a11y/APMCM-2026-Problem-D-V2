@@ -1,0 +1,87 @@
+{
+  "stage": "V2-01",
+  "purpose": "Unified merged-OOF and per-fold historical benchmark replay on 02 across 3 fixed splits (no preset promotion gate).",
+  "git_branch": "feat/q1-v2-deep-opt",
+  "git_commit": "6c1590955c4fdfa9875640a119996888cb31a4e2",
+  "dataset": {
+    "file": "02_castelli_train.csv",
+    "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "rows": 11256
+  },
+  "three_splits": {
+    "42": {
+      "source": "folds_02.csv",
+      "ordered_pairs": 1608,
+      "fold_sizes": {
+        "1": 2254,
+        "2": 2254,
+        "3": 2254,
+        "4": 2247,
+        "5": 2247
+      },
+      "missing_train_categories": 0
+    },
+    "1729": {
+      "source": "q1.v12_supplement.group_assignment(seed=1729)",
+      "ordered_pairs": 1608,
+      "fold_sizes": {
+        "1": 2254,
+        "2": 2254,
+        "3": 2254,
+        "4": 2247,
+        "5": 2247
+      },
+      "missing_train_categories": 0
+    },
+    "31415": {
+      "source": "q1.v12_supplement.group_assignment(seed=31415)",
+      "ordered_pairs": 1608,
+      "fold_sizes": {
+        "1": 2254,
+        "2": 2254,
+        "3": 2254,
+        "4": 2247,
+        "5": 2247
+      },
+      "missing_train_categories": 0
+    }
+  },
+  "models": [
+    "median",
+    "ridge",
+    "random_forest",
+    "ridge_interaction",
+    "ridge_indirect",
+    "hgb_direct",
+    "hgb_tail",
+    "hgb_indirect",
+    "hgb_gap_hard",
+    "hgb_gap_soft",
+    "hgb_gap_mix",
+    "hgb_gap_expected"
+  ],
+  "seed": 42,
+  "hist_params": {
+    "learning_rate": 0.075,
+    "max_iter": 180,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "categorical_features": [
+      true,
+      true,
+      true
+    ]
+  },
+  "bootstrap_draws": 1000,
+  "python": "3.10.11",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "external_features_used": false
+}

@@ -1,79 +1,36 @@
-# 2026 APMCM D 题队内协作仓库
+# 2026 APMCM D 题队内协作仓库（V2 正式版）
 
-Q1 模型 v1 已冻结，V1.2 包含预测交接、补充实验和验收记录。最终模型从组成预测四项物性，并对零带隙与正带隙的罚值作概率混合。03 验证的 MAE 为 2.4715，RMSE 为 4.5827，Spearman 为 0.9383，Top-25 和 Top-50 重合分别为 8/25 和 20/50。模型选用依据与冻结后的补充实验见[选模记录](experiments/q1_v12/model_selection.md)。
+团队已正式切换至 **Q1/Q2/Q3 V2 统一交付（`PlanC_C5__bag5` + 锁定 56 元素属性表）**，交付入口为 [handoff/v2/manifest.json](handoff/v2/manifest.json) 与 [handoff/v2/ACCEPTANCE.md](handoff/v2/ACCEPTANCE.md)。既有 **V1.2 档案**（[handoff/v1/](handoff/v1/)、[handoff/v1_2/](handoff/v1_2/)、[handoff/manifest.json](handoff/manifest.json) 及 `apmcmdq1` 主分支）完整保留未修改。
 
-## Q2 和 Q3 从这里开始
+> **代理首选与求解披露**。`LaTiO2N`（ID `13153`）为 V2 代理模型的首选候选，真实物性尚待验证。Q2 的 `07`、`11` 各命中 1/10。Q3 首轮真机 0/10 合法。补充真机任务返回 10 个样本，`08` 有 7 个合法样本，`12` 复用同批回传后有 4 个合法样本，两池均命中 ID `13153` 一次。 [论文补充证据](experiments/q3/hardware_followup/PAPER_EVIDENCE.md) · [复核资料包](handoff/v2_q3_hardware_supplement.zip)
 
-1. 阅读 [V1.2 执行书](APMCM_D_final_execution_V1.2.md)的第 07–10 节和[数据契约](DATA_CONTRACT.md)。默认用 Q2 的 07 全池和 Q3 的 08 全池。两份 CSV 中的 `V_hat` 已用 02+03 拟合的 `q23_final` 打分，可直接用于编码，无需重训 Q1。
-2. 对照[统一清单](handoff/manifest.json)核验输入名、行数、模型版本和 SHA-256。按字符串读取 `pool`，保留有序 A/B 和合法的 A=B。使用汇总表时按 `pool` 过滤，以 `(pool,id)` 作为键。
-3. 建议在各自的分支开发 QUBO 和 Kaiwu 求解入口，留存矩阵约定、解码映射、原始样本和运行配置。将缩放或量化后的代价单独保存。全池 07/08 是正式主线，11/12 可另做盲池对照。`deliverable/` 中矩阵对应旧基线，可用于核对能量和接口。
+## 核心模型与交付入口
 
-## 项目结构
+* **Q1 正式主模型**：`PlanC_C5__bag5`（`02` 拟合，`74` 特征，`03` MAE `2.0724`、Low-V MAE `3.2794`、Screening `0.6600`），附零外部属性备选 `PlanB_B2__single`（`03` MAE `2.3061`、Screening `0.4600`，缺表独立运行）。
+* **Q2/Q3 正式主模型**：`q23_v2_planc_c5_bag5`（`02+03` 15,225 行联合重训），对 `07`、`11`、`08`、`12` 合计 `12,932` 条候选输出统一 `10` 列契约表，并在 Kaiwu SDK 1.4.3 完成精确 QUBO、保最优 `int8` 量化、本地 30/120 轮模拟退火及 SPQC 真机实测验证。[Q2 正式报告](experiments/q2/REPORT.md) · [Q3 正式报告](experiments/q3/REPORT.md)
 
-| 路径 | 内容 |
-| --- | --- |
-| [`2026 APMCM Problem D/`](2026%20APMCM%20Problem%20D/) | 官方英文题面、原始 CSV、数据说明和公开哈希，按原始目录保存。04 含成分与 ID。 |
-| [`q1/`](q1/)、[`tests/`](tests/) | 目标违背度、训练、推理、验证、交接导出与测试。 |
-| [`handoff/v1/`](handoff/v1/)、[`handoff/v1_2/`](handoff/v1_2/) | 冻结模型、原始发布与 V1.2 按池预测。 |
-| [`experiments/`](experiments/)、[`audit/`](audit/) | 实验配置、预测、指标、图表、复跑记录、独立程序审计及审计脚本。 |
-| [`deliverable/`](deliverable/)、[Kaiwu 前置总结](Kaiwu_Precheck_Phase1_Summary.md) | 前置数据审计、基线、QUBO 矩阵、能量校验和 SDK 可行性记录。 |
-| [项目进度](PROJECT_STATUS.md)、[决策](DECISIONS.md)、[实验日志](EXPERIMENT_LOG.md)、[协作规范](AGENTS.md) | 选模过程、进度、已知限制和队内复核要求。 |
+| 用途 | 路径 |
+| :--- | :--- |
+| **V2 统一清单与验收** | [V2 统一清单](handoff/v2/manifest.json) · [V2 验收说明](handoff/v2/ACCEPTANCE.md) · [V2 机审记录](audit/v2_acceptance.json) |
+| **V2 盲测 `04` 预测** | [04 主预测 (C5)](handoff/v2/q1_holdout_predictions.csv) · [04 零外部备选 (B2)](handoff/v2/q1_holdout_predictions_b2_backup.csv) |
+| **V2 四池预测 (`12,932` 行)** | [汇总表](handoff/v2/candidate_predictions.csv) · [07 主池](handoff/v2/q2_pool_predictions.csv) · [08 主池](handoff/v2/q3_pool_predictions.csv) · [11 盲池](handoff/v2/q2_blind_predictions.csv) · [12 盲池](handoff/v2/q3_blind_predictions.csv) |
+| **V2 模型与溯源快照** | [Q1 主模型](handoff/v2/models/q1_v2_final.joblib) · [Q1 备选 B2](handoff/v2/models/q1_v2_backup_b2.joblib) · [Q2/Q3 主模型](handoff/v2/models/q23_v2_final.joblib) · [V2 源码快照](handoff/v2/v2_source.bundle) · [元素属性表](handoff/v2/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv) |
+| **Q2 / Q3 正式实验** | [Q2 实验报告](experiments/q2/REPORT.md) · [Q3 实验报告](experiments/q3/REPORT.md) · [V2-08 验证备忘](experiments/q1_v2/v2_08_validation/V2_08_DECISION_MEMO.md) · [V2-09 阶段验收](experiments/q1_v2/v2_09_q23_staging/V2_09_Q23_STAGING_ACCEPTANCE.md) |
+| **V1.2 保留归档** | [V1.2 清单](handoff/manifest.json) · [V1.2 验收](handoff/v1_2/ACCEPTANCE.md) · [V1.2 预测目录](handoff/v1_2/) |
 
-仓库用于队内协作。官方附件和冻结产物按原始字节保存，Git 禁用自动换行转换以便跨平台核验 SHA-256。Kaiwu 凭据在各自机器上配置，队内共享前置日志前先检查凭据和账号信息。
-
-## 交付文件
-
-| 用途 | 文件 |
-| --- | --- |
-| Q1 盲测 3,703 条 | [V1.2 的 04 预测](handoff/v1_2/q1_holdout_predictions.csv) |
-| Q2/Q3 的四池 12,932 条 | [候选汇总](handoff/v1_2/candidate_predictions.csv) · [Q2 全池](handoff/v1_2/q2_pool_predictions.csv) · [Q3 全池](handoff/v1_2/q3_pool_predictions.csv) · [Q2 盲池](handoff/v1_2/q2_blind_predictions.csv) · [Q3 盲池](handoff/v1_2/q3_blind_predictions.csv) |
-| 最终模型与预处理 | [Q1，02 拟合](handoff/v1/models/q1_final.joblib) · [Q2/Q3，02+03 拟合](handoff/v1/models/q23_final.joblib) · [V1.2 统一清单](handoff/manifest.json) |
-| 实验与论文材料 | [原英文研究报告](experiments/q1_ablation_v1/REPORT.md) · [V1.2 英文补证、图表](experiments/q1_v12/REPORT.md) · [03 完整指标](experiments/q1_v12/model_comparison.csv) · [03 预测](experiments/q1_v12/validation_predictions_03.csv) |
-| 稳定性与质量 | [新增稳定性](experiments/q1_v12/stability.csv) · [数据审计索引](audit/precheck_index.md) · [V1.2 验收](handoff/v1_2/ACCEPTANCE.md) · [私有 Git 源码快照](handoff/v1_2/q1_source.bundle) |
-
-Q1 和 Q2/Q3 的模型结构相同，训练范围及版本标识各自独立。候选汇总表按 `pool` 选择分析范围，`source_pool` 为相同的兼容列，联合键为 `(pool,id)`。官方原始数据留在 `2026 APMCM Problem D/date`。[数据契约](DATA_CONTRACT.md)
-
-## 复现 Q1
-
-在项目根目录打开 PowerShell。测试过的环境为 Windows、Python 3.10.11 和 [固定依赖](requirements-baseline.txt)。已有 `.venv-q1` 时可从运行命令开始。
+## 独立复现与核验命令
 
 ```powershell
-uv venv --python 3.10 .venv-q1
-uv pip install --python .venv-q1/Scripts/python.exe -r requirements-baseline.txt
-$env:LOKY_MAX_CPU_COUNT = '1'
-$q1Python = '.\.venv-q1\Scripts\python.exe'
+# 1. Q1 + V2 统一全量重放、缺表隔离、V1.2 非干扰及单测
+$q1Python = '..\apmcmdq1\.venv-q1\Scripts\python.exe'
 & $q1Python -B -m unittest discover -s tests -v
-New-Item -ItemType Directory -Force .local | Out-Null
+& $q1Python -B -m unittest discover -s experiments/q1_v2/tests -v
 & $q1Python -B -m audit.v12_acceptance --out .local/v12_acceptance.json
+& $q1Python -B -m audit.v2_acceptance
+
+# 2. Q2 / Q3 Kaiwu SDK 验收（含 sdk_int8_preflight）
+$kwPython = 'C:\Users\diana\Desktop\Kaiwu_Precheck\.venv\Scripts\python.exe'
+$env:OPENBLAS_NUM_THREADS = '1'; $env:OMP_NUM_THREADS = '1'
+& $kwPython -B -m q2.audit experiments/q2/pool_07 experiments/q2/pool_11 --write-summary experiments/q2/independent_audit.json
+& $kwPython -B -m q3.compare
 ```
-
-验收命令核对官方数据哈希、训练池隔离、已保存模型的逐行推理、预测表、补充指标和源码快照。未安装 `uv` 时，可以使用 Python 3.10 的 `py -3.10 -m venv .venv-q1`，并用 `.venv-q1\Scripts\python.exe -m pip install -r requirements-baseline.txt` 安装同一组依赖。
-
-如需从训练开始复跑，选择新的输出目录。消融使用已随仓库提供的三种基线折外预测，前两条命令单独验证这份历史基线可复算。基线记录的输入哈希与 02 和分折哈希必须一致。
-
-```powershell
-& $q1Python -B -m q1.baselines --out-dir experiments/replay_baseline
-& $q1Python -B -m audit.baseline_check --replay-dir experiments/replay_baseline
-& $q1Python -B -m q1.experiments --out-dir experiments/replay_ablation
-& $q1Python -B -m q1.delivery --cv-dir experiments/replay_ablation --out-dir handoff/replay_v1
-& $q1Python -B -m audit.final_check --cv experiments/replay_ablation --release handoff/replay_v1
-```
-
-独立打分可使用任意官方格式成分 CSV。模型文件用 joblib 保存，加载本项目可信产物。
-
-```powershell
-& $q1Python -B -m q1.predict --model handoff/v1/models/q1_final.joblib --input '2026 APMCM Problem D/date/04_castelli_test_holdout.csv' --source-pool 04 --output handoff/replayed_04.csv
-```
-
-Python 接口为 `joblib.load(path)['model'].predict(composition)`，其中 `composition` 的三列为 A、B、X。图表使用 Matplotlib 3.10.3 与 NumPy 2.2.6 运行 `python -B -m audit.plot_phase1` 和 `python -B -m audit.plot_final`，输出 300 dpi PNG 和 SVG。
-
-## V1.2 补证复现
-
-```powershell
-& $q1Python -B -m q1.v12_supplement --out-dir experiments/replay_q1_v12
-& $q1Python -B -m q1.v12_handoff --out-dir handoff/replay_v1_2 --manifest handoff/replay_v1_2_manifest.json
-```
-
-`audit.v12_labels` 从 02、03 重建公开标签核对表。需要重画图时，可在虚拟环境额外安装 `matplotlib==3.10.3`，再运行 `python -B -m audit.plot_v12` 等绘图命令。Git 源码快照可通过 `git clone -c core.autocrlf=false -b q1-v1-2 handoff/v1_2/q1_source.bundle <new_directory>` 查看。快照包含源码、测试和固定依赖。
-
-队员 B 的独立复核和下游签收仍待登记。04 交接 CSV 为队内格式，官方提交字段以竞赛平台为准。[V1.2 验收](handoff/v1_2/ACCEPTANCE.md) · [04 格式核对](audit/submission_format_check.md)

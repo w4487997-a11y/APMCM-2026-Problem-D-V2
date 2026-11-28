@@ -1,0 +1,248 @@
+{
+  "stage": "V2-07",
+  "external_compliance_status": "LOW_RISK_PENDING_OFFICIAL_CONFIRMATION",
+  "train": {
+    "file": "02_castelli_train.csv",
+    "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "rows": 11256
+  },
+  "splits_sha256": "072dff2bcc81717e90449869a85b7d95ee2391bacc747fce40876da697ce24f1",
+  "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "hist_params_base": {
+    "learning_rate": 0.075,
+    "max_iter": 180,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "experiments": [
+    {
+      "name": "PlanC_C5__single",
+      "phys_group": "C",
+      "ext_mode": "D4_p09_val",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "N2",
+      "bag_seeds": [
+        42
+      ],
+      "max_features": 1.0
+    },
+    {
+      "name": "PlanC_C8N6__single",
+      "phys_group": "C",
+      "ext_mode": "D4_p09_val",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "N6",
+      "bag_seeds": [
+        42
+      ],
+      "max_features": 1.0
+    },
+    {
+      "name": "PlanB_B2__single",
+      "phys_group": null,
+      "ext_mode": "none",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "N2",
+      "gap_mode": "base",
+      "bag_seeds": [
+        42
+      ],
+      "max_features": 1.0
+    },
+    {
+      "name": "PlanC_C5__bag5",
+      "phys_group": "C",
+      "ext_mode": "D4_p09_val",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "N2",
+      "bag_seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "max_features": 0.85
+    },
+    {
+      "name": "PlanC_C8N6__bag5",
+      "phys_group": "C",
+      "ext_mode": "D4_p09_val",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "N6",
+      "bag_seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "max_features": 0.85
+    },
+    {
+      "name": "PlanC_C5_C8N6_blend__bag5",
+      "phys_group": "C",
+      "ext_mode": "D4_p09_val",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "blend_N2_N6",
+      "bag_seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "max_features": 0.85
+    },
+    {
+      "name": "PlanC_C6_cal__bag3_reg5",
+      "phys_group": "C",
+      "ext_mode": "D4_p09_val",
+      "use_categorical": true,
+      "clf_mode": "C8_platt",
+      "band_mode": "N2",
+      "bag_seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "clf_seeds": [
+        42,
+        1729,
+        31415
+      ],
+      "max_features": 0.85
+    },
+    {
+      "name": "PlanC_D1__bag5",
+      "phys_group": "C",
+      "ext_mode": "D_all_ext",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "N2",
+      "bag_seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "max_features": 0.85
+    },
+    {
+      "name": "PlanB_B2__bag5",
+      "phys_group": null,
+      "ext_mode": "none",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "N2",
+      "gap_mode": "base",
+      "bag_seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "max_features": 0.85
+    },
+    {
+      "name": "PlanB_B5_C3__bag5",
+      "phys_group": null,
+      "ext_mode": "D1_stoich_te_reg",
+      "use_categorical": true,
+      "clf_mode": "C3",
+      "band_mode": "N2",
+      "gap_mode": "G2",
+      "bag_seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "max_features": 0.85
+    },
+    {
+      "name": "PlanB_B5_cal__bag3_reg5",
+      "phys_group": null,
+      "ext_mode": "D1_stoich_te_reg",
+      "use_categorical": true,
+      "clf_mode": "C8_platt",
+      "band_mode": "N2",
+      "gap_mode": "G2",
+      "bag_seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "clf_seeds": [
+        42,
+        1729,
+        31415
+      ],
+      "max_features": 0.85
+    }
+  ],
+  "baseline_pairs": [
+    [
+      "PlanC_C5__single",
+      "PlanC_C5__bag5"
+    ],
+    [
+      "PlanC_C8N6__single",
+      "PlanC_C8N6__bag5"
+    ],
+    [
+      "PlanC_C5__single",
+      "PlanC_C5_C8N6_blend__bag5"
+    ],
+    [
+      "PlanC_C8N6__single",
+      "PlanC_C5_C8N6_blend__bag5"
+    ],
+    [
+      "PlanC_C5__single",
+      "PlanC_C6_cal__bag3_reg5"
+    ],
+    [
+      "PlanC_C5__single",
+      "PlanC_D1__bag5"
+    ],
+    [
+      "PlanB_B2__single",
+      "PlanB_B2__bag5"
+    ],
+    [
+      "PlanB_B2__single",
+      "PlanB_B5_C3__bag5"
+    ],
+    [
+      "PlanB_B2__single",
+      "PlanB_B5_cal__bag3_reg5"
+    ],
+    [
+      "PlanB_B2__bag5",
+      "PlanC_C5__bag5"
+    ],
+    [
+      "PlanB_B2__bag5",
+      "PlanC_C5_C8N6_blend__bag5"
+    ]
+  ],
+  "bootstrap_draws": 1000,
+  "elapsed_seconds": 4849.56,
+  "design_note": "Within-fold multi-seed feature-subsampled (max_features=0.85) HGB bagging & N2/N6 band blend stability validation across Plan B and Plan C."
+}

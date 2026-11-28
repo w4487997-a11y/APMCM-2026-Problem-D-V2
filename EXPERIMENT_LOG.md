@@ -105,3 +105,21 @@
 2026-11-27 项目负责人要求按最终 V1.2 执行书修正 Q1。Codex 补齐标签审计、对照实验、复跑、交接格式和本地验收，未变更冻结选模、权重或分数。团队人工签收和比赛披露按实际采用情况补录。
 
 2026-11-27 项目负责人要求补齐同预算随机搜索对照。Codex 基于冻结的 03 预测计算随机基准，复核其概率分布并整理结果。团队复核和论文采用情况待登记。
+
+## V2-08 单次冻结验证与正式切换交付（2026-11-28）
+
+- **V2-08 单次冻结验证**：按先冻结 `02`-only 模型（`PlanB_B2__single` 缺表独立运行通过，最大重放差 `0.0`、`PlanC_C5__bag5`、`A1__F2A_D4_C3_G2_N2_N7`）后单次前向推理 `03`（`3,969` 行 / `567` 未知 `(A,B)` 对）：`PlanC_C5__bag5` 取得 `ALL_03 MAE 2.0724`、`Low-V MAE 3.2794`、`Spearman 0.9525`、`Screening 0.6600`（较 `V1.2` 提升 `+0.3000`）；`PlanB_B2__single` 取得 `MAE 2.3061`、`Screening 0.4600`。证据见 [V2_08_DECISION_MEMO.md](experiments/q1_v2/v2_08_validation/V2_08_DECISION_MEMO.md)。
+- **V2-09 阶段验收与正式切换 (`handoff/v2/`)**：团队正式确认 `PlanC_C5__bag5` 为 Q1 与 Q2/Q3 主模型、`PlanB_B2__single` 为 Q1 零外部属性备选并保留 `V1.2` 归档。
+  - `q1_v2` / `handoff/v2/` 输出 `04`（`3,703` 行）及 `07/08/11/12`（`12,932` 行），全量模型重放差异均 `0.0`。
+  - 纳入 `03` 的 `C5 (02+03)` 将 `V2-08` 曾误判的 `1449 BaAlO2F`、`7208 SrAlO2F`、`13685 CaAlO2F` 压退至 `08` 池 `7,886 / 8,027 / 7,921` 位，并与单点对照 `A1` 在四池一致将盲区 `13153 LaTiO2N`（`V_hat=0.009086`）排第 1（真实物性仍待独立验证）。
+  - Q2 (`07/11`) 与 Q3 (`08/12`、120 轮盲池重启、`107` 变量投影对照) 已通过 Kaiwu SDK 1.4.3 本地模拟退火与独立整数下界/解码审计，`certified_int8` 于 `07/11/08/12` 分别命中 `1/30`、`5/30`、`1/30`、`1/30`（`12` 追加 120 轮命中 `2/120`）。
+- **V2-10 文档口径修正与 SPQC 真机实测（2026-11-28）**：
+  - 修正 [DATA_CONTRACT.md](DATA_CONTRACT.md) 正式入口及模型分工，修正 [experiments/q2/REPORT.md](experiments/q2/REPORT.md) 每轮样本上限表述（保留 `07 direct_int8` `3,516` 实测样本及全表数字）。
+  - 使用冻结 `int8` 矩阵实际提交 Kaiwu SPQC（`TaskMode.OPTIMIZATION`，每任务返回 10 样本）：Q2 `07`（`apmcm_d_v2_q2_07`）`1/10` 合法并命中代理首选 `13153 LaTiO2N`（`E=-10,510`）；Q2 盲池 `11`（`apmcm_d_v2_q2_11`）`1/10` 合法并命中 `13153 LaTiO2N`（`E=-11,238`）；Q3 `08`（`apmcm_d_v2_q3_08`）及复用同批样本的盲池 `12` 为 `0/10` 合法 / `0` 命中（最低能量 `-14,306` 落在已知非法亚稳能级，差全局最优 `4` 单位）。详见 [experiments/q2/REPORT.md](experiments/q2/REPORT.md)、[experiments/q3/REPORT.md](experiments/q3/REPORT.md) 与 [handoff/v2/ACCEPTANCE.md](handoff/v2/ACCEPTANCE.md)。
+
+## Q3 联合模型真机补充验证（2026-11-28）
+
+- 从本地后台任务 `1880` 的标准输出恢复 39 条模拟汇总。用冻结池和计数惩罚重建矩阵并核对系数和非法能量下界。原始逐轮样本未找到。取 4 个候选和原矩阵，以 `20270101–20270160` 对照验证，归档 38,400 个本地自旋样本。[实验汇总](experiments/q3/hardware_followup/summary.json)
+- 选中 `A=1 B=6 G=-3 DU=-1 DB=0` 并将矩阵整体加倍，整数系数范围 `[-110,14]`，合法最优与非法状态的能量下界间隔由 4 增至 16。209 自旋通过 Kaiwu 1.4.3 预检。从当前优化配额提交一项 SPQC-550 任务 `84480e66fc1a4e279ee0c4127e45d9a6`。[矩阵证书](experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/certificate.json)
+- 主池 `08` 真机样本 7/10 合法，盲池 `12` 共用回传样本 4/10 合法，两池均命中代理整数模型唯一最优一次。最优为 ID `13153`，`V_hat=0.0090861681`，复算 Ising 能量 `-17,796`。原预测、原交付包和先前真机产物继续作为归档。[论文补充证据](experiments/q3/hardware_followup/PAPER_EVIDENCE.md) · [独立复核](experiments/q3/hardware_followup/independent_verification.json)
+- Codex 根据本地冻结模型、后台任务日志和平台回传，辅助矩阵认证、复核和附录证据整理。队员采纳、独立审核与正式披露情况由团队补录。

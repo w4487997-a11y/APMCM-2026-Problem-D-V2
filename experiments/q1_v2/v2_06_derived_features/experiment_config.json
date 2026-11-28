@@ -1,0 +1,224 @@
+{
+  "stage": "V2-06A",
+  "external_compliance_status": "LOW_RISK_PENDING_OFFICIAL_CONFIRMATION",
+  "train": {
+    "file": "02_castelli_train.csv",
+    "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "rows": 11256
+  },
+  "splits_sha256": "072dff2bcc81717e90449869a85b7d95ee2391bacc747fce40876da697ce24f1",
+  "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "hist_params_base": {
+    "learning_rate": 0.075,
+    "max_iter": 180,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "early_stopping": false
+  },
+  "experiments": [
+    {
+      "name": "F0__base",
+      "base": "F0",
+      "use_categorical": true,
+      "phys_group": null,
+      "stoich": false,
+      "contrasts": false,
+      "p09_val": false,
+      "pair_te": false
+    },
+    {
+      "name": "F0__D1_stoich",
+      "base": "F0",
+      "use_categorical": true,
+      "phys_group": null,
+      "stoich": true,
+      "contrasts": false,
+      "p09_val": false,
+      "pair_te": false
+    },
+    {
+      "name": "F0__D2_pair_te",
+      "base": "F0",
+      "use_categorical": true,
+      "phys_group": null,
+      "stoich": false,
+      "contrasts": false,
+      "p09_val": false,
+      "pair_te": true
+    },
+    {
+      "name": "F0__D1D2_planb_all",
+      "base": "F0",
+      "use_categorical": true,
+      "phys_group": null,
+      "stoich": true,
+      "contrasts": false,
+      "p09_val": false,
+      "pair_te": true
+    },
+    {
+      "name": "F2-A__base",
+      "base": "F2-A",
+      "use_categorical": true,
+      "phys_group": "A",
+      "stoich": false,
+      "contrasts": false,
+      "p09_val": false,
+      "pair_te": false
+    },
+    {
+      "name": "F2-A__D1_stoich",
+      "base": "F2-A",
+      "use_categorical": true,
+      "phys_group": "A",
+      "stoich": true,
+      "contrasts": false,
+      "p09_val": false,
+      "pair_te": false
+    },
+    {
+      "name": "F2-A__D3_contrasts",
+      "base": "F2-A",
+      "use_categorical": true,
+      "phys_group": "A",
+      "stoich": false,
+      "contrasts": true,
+      "p09_val": false,
+      "pair_te": false
+    },
+    {
+      "name": "F2-A__D4_p09_valence",
+      "base": "F2-A",
+      "use_categorical": true,
+      "phys_group": "A",
+      "stoich": true,
+      "contrasts": false,
+      "p09_val": true,
+      "pair_te": false
+    },
+    {
+      "name": "F2-A__D_all_ext",
+      "base": "F2-A",
+      "use_categorical": true,
+      "phys_group": "A",
+      "stoich": true,
+      "contrasts": true,
+      "p09_val": true,
+      "pair_te": false
+    },
+    {
+      "name": "F2-A__D_all_plus_te",
+      "base": "F2-A",
+      "use_categorical": true,
+      "phys_group": "A",
+      "stoich": true,
+      "contrasts": true,
+      "p09_val": true,
+      "pair_te": true
+    },
+    {
+      "name": "F2-C__base",
+      "base": "F2-C",
+      "use_categorical": true,
+      "phys_group": "C",
+      "stoich": false,
+      "contrasts": false,
+      "p09_val": false,
+      "pair_te": false
+    },
+    {
+      "name": "F2-C__D3_contrasts",
+      "base": "F2-C",
+      "use_categorical": true,
+      "phys_group": "C",
+      "stoich": false,
+      "contrasts": true,
+      "p09_val": false,
+      "pair_te": false
+    },
+    {
+      "name": "F2-C__D4_p09_valence",
+      "base": "F2-C",
+      "use_categorical": true,
+      "phys_group": "C",
+      "stoich": true,
+      "contrasts": false,
+      "p09_val": true,
+      "pair_te": false
+    },
+    {
+      "name": "F2-C__D_all_ext",
+      "base": "F2-C",
+      "use_categorical": true,
+      "phys_group": "C",
+      "stoich": true,
+      "contrasts": true,
+      "p09_val": true,
+      "pair_te": false
+    },
+    {
+      "name": "F2-C__D_all_plus_te",
+      "base": "F2-C",
+      "use_categorical": true,
+      "phys_group": "C",
+      "stoich": true,
+      "contrasts": true,
+      "p09_val": true,
+      "pair_te": true
+    }
+  ],
+  "baseline_pairs": [
+    [
+      "F0__base",
+      "F0__D1_stoich"
+    ],
+    [
+      "F0__base",
+      "F0__D2_pair_te"
+    ],
+    [
+      "F0__base",
+      "F0__D1D2_planb_all"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__D1_stoich"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__D3_contrasts"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__D4_p09_valence"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__D_all_ext"
+    ],
+    [
+      "F2-A__base",
+      "F2-A__D_all_plus_te"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__D3_contrasts"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__D4_p09_valence"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__D_all_ext"
+    ],
+    [
+      "F2-C__base",
+      "F2-C__D_all_plus_te"
+    ]
+  ],
+  "bootstrap_draws": 1000,
+  "elapsed_seconds": 1022.3,
+  "design_note": "Controlled derived features (Plan B stoichiometry & leak-free grouped A|X,B|X OOF encoding vs Plan C site contrasts, Goldschmidt tolerance, P09 electron counts & unit-cell electron parity) with locked base model params."
+}

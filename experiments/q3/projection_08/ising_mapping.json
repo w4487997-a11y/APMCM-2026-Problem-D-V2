@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "matrix_import": "kaiwu.core.qubo_matrix_to_qubo_model",
+  "converter": "kaiwu.core.qubo_matrix_to_ising_matrix(decimal=False)",
+  "energy": "-s.T @ J @ s",
+  "reference_index": 107,
+  "decision": "(s[i] * s[reference_index] + 1) // 2",
+  "recover_qubo": "ising_energy + bias + offset",
+  "bias": 2813.551711114196,
+  "offset": 6.294629382208659,
+  "checks": 8112,
+  "maximum_qubo_residual": 3.895550548804749e-12,
+  "maximum_sdk_residual": 4.547473508864641e-13
+}

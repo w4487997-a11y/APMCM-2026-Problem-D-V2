@@ -1,0 +1,46 @@
+{
+  "stage": "V2-09 Q2/Q3 Staging Retrain (02+03)",
+  "joint_manifest": {
+    "02": {
+      "file": "02_castelli_train.csv",
+      "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+      "rows": 11256
+    },
+    "03": {
+      "file": "03_castelli_val.csv",
+      "sha256": "42a62b0fa114a736ea5003ad48615359d8d1046bf73286c8ccefc5a386df2d3d",
+      "rows": 3969
+    },
+    "joint_rows": 15225,
+    "joint_unique_ab_pairs": 2175
+  },
+  "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+  "reload_checks": {
+    "q23_v2_planc_c5_bag5": {
+      "sample_rows": 364,
+      "max_v_diff": 0.0,
+      "max_e_form_diff": 0.0,
+      "max_positive_diff": 0.0,
+      "fit_seconds": 59.1291,
+      "model_sha256": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+      "size_bytes": 22840852
+    },
+    "q23_v2_planc_a1_single": {
+      "sample_rows": 364,
+      "max_v_diff": 0.0,
+      "max_e_form_diff": 0.0,
+      "max_positive_diff": 0.0,
+      "fit_seconds": 8.9265,
+      "model_sha256": "96eff8548cc209b3454e01ad49cb47da0e4a5d5fce873eaa258239cf9bb09f46",
+      "size_bytes": 4505295
+    }
+  },
+  "python": "3.10.11",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.7.2",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  }
+}

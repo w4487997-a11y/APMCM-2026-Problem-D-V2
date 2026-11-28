@@ -1,0 +1,325 @@
+{
+  "handoff_version": "q23_staging_q23_v2_planc_c5_bag5",
+  "staging_only": true,
+  "export_root": "experiments/q1_v2/v2_09_q23_staging/handoff_staging_c5",
+  "primary_pools": {
+    "Q2": "07",
+    "Q3": "08"
+  },
+  "blind_alternatives": {
+    "Q2": "11",
+    "Q3": "12"
+  },
+  "inputs": {
+    "02": {
+      "file": "02_castelli_train.csv",
+      "sha256": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+      "rows": 11256
+    },
+    "03": {
+      "file": "03_castelli_val.csv",
+      "sha256": "42a62b0fa114a736ea5003ad48615359d8d1046bf73286c8ccefc5a386df2d3d",
+      "rows": 3969
+    },
+    "07": {
+      "file": "07_castelli_q2_pool.csv",
+      "sha256": "a0cd72b4b0ca52269277d4e8287da92d8d8751a291733586fba8a08d8d3f91fe",
+      "rows": 2704
+    },
+    "11": {
+      "file": "11_castelli_q2_pool_blind.csv",
+      "sha256": "8227db4320dd5a435e993a261ede446ee2068382ee8e4648152fd42a593c0721",
+      "rows": 529
+    },
+    "08": {
+      "file": "08_castelli_q3_pool.csv",
+      "sha256": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b",
+      "rows": 8112
+    },
+    "12": {
+      "file": "12_castelli_q3_pool_blind.csv",
+      "sha256": "321cef2c4fafcf66b7141360e7dc247b9f6f71ac60c6206c0f910303a3f67868",
+      "rows": 1587
+    }
+  },
+  "score_columns": [
+    "id",
+    "formula",
+    "A",
+    "B",
+    "X",
+    "a_eq_b",
+    "V_hat",
+    "pool",
+    "model_version",
+    "source_pool"
+  ],
+  "model_training": {
+    "q23_v2_planc_c5_bag5": {
+      "version": "q23_v2_planc_c5_bag5",
+      "name": "PlanC_C5__bag5",
+      "route": "Plan C",
+      "compliance_status": "APPROVED_CANDIDATE_WITH_PROVENANCE",
+      "train_splits": [
+        "02",
+        "03"
+      ],
+      "joint_rows": 15225,
+      "seeds": [
+        42,
+        1729,
+        31415,
+        2026,
+        777
+      ],
+      "max_features": 0.85,
+      "feature_count": 74,
+      "model_file": "experiments/q1_v2/v2_09_q23_staging/models/q23_v2_planc_c5_bag5.joblib",
+      "model_sha256": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+      "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+      "timings": {
+        "feature_seconds": 0.0943,
+        "head_fit_seconds": {
+          "positive": 18.5385,
+          "gap_positive": 2.3176,
+          "e_form": 15.2842,
+          "vbm_zero": 5.6806,
+          "cbm_zero": 5.7712,
+          "vbm_pos": 5.628,
+          "cbm_pos": 5.8146
+        },
+        "total_head_fit_seconds": 59.0348,
+        "total_fit_seconds": 59.1291
+      }
+    }
+  },
+  "outputs": {
+    "07": {
+      "file": "q2_pool_predictions.csv",
+      "sha256": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+      "rows": 2704,
+      "min_score": 0.009086168073952993,
+      "max_score": 67.28778415772298,
+      "first_to_second_gap": 0.008154944524241774,
+      "tied_minima": 1,
+      "top25_boundary_ties": 1,
+      "top50_boundary_ties": 1,
+      "raw_negative_count": 0,
+      "lowest_5": [
+        {
+          "id": "13153",
+          "formula": "LaTiO2N",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": "0.0090861680739529934"
+        },
+        {
+          "id": "12156",
+          "formula": "SrNbO2N",
+          "A": "Sr",
+          "B": "Nb",
+          "X": "NO2",
+          "V_hat": "0.017241112598194767"
+        },
+        {
+          "id": "2269",
+          "formula": "SrTaO2N",
+          "A": "Sr",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": "0.017392306599315253"
+        },
+        {
+          "id": "14912",
+          "formula": "CaTaO2N",
+          "A": "Ca",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": "0.025257755543554944"
+        },
+        {
+          "id": "8713",
+          "formula": "CaNbO2N",
+          "A": "Ca",
+          "B": "Nb",
+          "X": "NO2",
+          "V_hat": "0.028768310089879158"
+        }
+      ]
+    },
+    "11": {
+      "file": "q2_blind_predictions.csv",
+      "sha256": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+      "rows": 529,
+      "min_score": 0.009086168073952993,
+      "max_score": 53.519268796049424,
+      "first_to_second_gap": 0.008154944524241774,
+      "tied_minima": 1,
+      "top25_boundary_ties": 1,
+      "top50_boundary_ties": 1,
+      "raw_negative_count": 0,
+      "lowest_5": [
+        {
+          "id": "13153",
+          "formula": "LaTiO2N",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": "0.0090861680739529934"
+        },
+        {
+          "id": "12156",
+          "formula": "SrNbO2N",
+          "A": "Sr",
+          "B": "Nb",
+          "X": "NO2",
+          "V_hat": "0.017241112598194767"
+        },
+        {
+          "id": "2269",
+          "formula": "SrTaO2N",
+          "A": "Sr",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": "0.017392306599315253"
+        },
+        {
+          "id": "14912",
+          "formula": "CaTaO2N",
+          "A": "Ca",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": "0.025257755543554944"
+        },
+        {
+          "id": "8713",
+          "formula": "CaNbO2N",
+          "A": "Ca",
+          "B": "Nb",
+          "X": "NO2",
+          "V_hat": "0.028768310089879158"
+        }
+      ]
+    },
+    "08": {
+      "file": "q3_pool_predictions.csv",
+      "sha256": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+      "rows": 8112,
+      "min_score": 0.009086168073952993,
+      "max_score": 67.28778415772298,
+      "first_to_second_gap": 0.0031383560467555145,
+      "tied_minima": 1,
+      "top25_boundary_ties": 1,
+      "top50_boundary_ties": 1,
+      "raw_negative_count": 0,
+      "lowest_5": [
+        {
+          "id": "13153",
+          "formula": "LaTiO2N",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": "0.0090861680739529934"
+        },
+        {
+          "id": "8760",
+          "formula": "SnTiO3",
+          "A": "Sn",
+          "B": "Ti",
+          "X": "O3",
+          "V_hat": "0.012224524120708508"
+        },
+        {
+          "id": "12156",
+          "formula": "SrNbO2N",
+          "A": "Sr",
+          "B": "Nb",
+          "X": "NO2",
+          "V_hat": "0.017241112598194767"
+        },
+        {
+          "id": "2269",
+          "formula": "SrTaO2N",
+          "A": "Sr",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": "0.017392306599315253"
+        },
+        {
+          "id": "12035",
+          "formula": "SrSnO3",
+          "A": "Sr",
+          "B": "Sn",
+          "X": "O3",
+          "V_hat": "0.018073618178136054"
+        }
+      ]
+    },
+    "12": {
+      "file": "q3_blind_predictions.csv",
+      "sha256": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719",
+      "rows": 1587,
+      "min_score": 0.009086168073952993,
+      "max_score": 55.707469668401195,
+      "first_to_second_gap": 0.008154944524241774,
+      "tied_minima": 1,
+      "top25_boundary_ties": 1,
+      "top50_boundary_ties": 1,
+      "raw_negative_count": 0,
+      "lowest_5": [
+        {
+          "id": "13153",
+          "formula": "LaTiO2N",
+          "A": "La",
+          "B": "Ti",
+          "X": "NO2",
+          "V_hat": "0.0090861680739529934"
+        },
+        {
+          "id": "12156",
+          "formula": "SrNbO2N",
+          "A": "Sr",
+          "B": "Nb",
+          "X": "NO2",
+          "V_hat": "0.017241112598194767"
+        },
+        {
+          "id": "2269",
+          "formula": "SrTaO2N",
+          "A": "Sr",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": "0.017392306599315253"
+        },
+        {
+          "id": "12035",
+          "formula": "SrSnO3",
+          "A": "Sr",
+          "B": "Sn",
+          "X": "O3",
+          "V_hat": "0.018073618178136054"
+        },
+        {
+          "id": "14912",
+          "formula": "CaTaO2N",
+          "A": "Ca",
+          "B": "Ta",
+          "X": "NO2",
+          "V_hat": "0.025257755543554944"
+        }
+      ]
+    }
+  },
+  "combined_output": {
+    "file": "candidate_predictions.csv",
+    "rows": 12932,
+    "sha256": "77657e59f46afd22c1e23a8e74cc1a4d5a8be6f950a6fb77152741ab117ca30e"
+  },
+  "submodel_details": {
+    "file": "submodel_details_union.csv",
+    "rows": 8112,
+    "sha256": "92c6981f53bc7bd7823d2238e21a4656f1cadb231c96a9b6ee409cd0fdc57e66"
+  },
+  "union_predict_seconds": 8.3314
+}
