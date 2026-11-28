@@ -1,6 +1,6 @@
 # APMCM 2026 Problem D — V2.2 Final Integration 验收总结报告 (`V2_2_FINAL_INTEGRATION_ACCEPTANCE.md`)
 
-> **版本隔离与交付定位**：本工作区 `apmcmdq1-v2.2`（分支 `feat/v2.2-final-integration`）严格独立于 V1 仓库（`apmcmdq1`，严格只读）、V2 正式版（`apmcmdq1-v2` / `main` @ `6e0542127e198cab216499f30b8cbe41103e22d3` / 标签 `v2.0.0`）以及 V2.1 专项研究分支（`apmcmdq1-v2.1` / `feat/v2.1-targeted-optimization` @ `4ca52a8eb5f23712864242bfe79f58ef055e4e1e` / 标签 `v2.1.0` @ `355735ed0d01f6002879e403b34f071c74866076`）。本轮未合并至 `main`，未生成 `v2.2.0` 标签，亦未提交任何 SPQC 真机付费任务。
+> **版本发布与交付定位**：`V2.2`（`main` 分支，正式标签 **`v2.2.0`**）现已作为 `APMCM-2026-Problem-D-V2` 仓库**唯一正式终版**发布，统一交付入口为 [handoff/final/](handoff/final/)。历史工作区 V1 仓库（`apmcmdq1`）保持严格只读；V2.0（`v2.0.0` @ `6e0542127e198cab216499f30b8cbe41103e22d3`）、V2.1（`feat/v2.1-targeted-optimization` @ `4ca52a8eb5f23712864242bfe79f58ef055e4e1e` / `v2.1.0`）及 V1.2 仅保留为历史归档、对照实验与溯源记录，不再作为并列正式交付版本。本轮未重训模型、未消耗 SPQC 真机额度（`spqc_submission_executed_in_v2_2 = false`）。
 
 ---
 
@@ -22,5 +22,5 @@
    - `v2_2.build_final_handoff` + `v2_2.final_acceptance`: **`PASS`**（全部交付物哈希校验、`6` 份预测 CSV 重放 `max_diff=0.0`、安全/体积 `<50MB`、`repository_protection_audit=PASS`）
    - 独立随机目录克隆自包含测试、V2/V1.2 保留验收与全套 `unittest` 实测结果详见下方最终核验记录（V2.2 全程 `spqc_submission_executed=false`）。
 7. **SPQC 硬件提交状态**：`spqc_submission_executed_in_v2_2 = false`（零付费提交）；待授权前预检提案归档于 [spqc_hardware_proposal_v22.json](handoff/final/quantum/spqc_hardware_proposal_v22.json)。
-8. **Git 推送与远程对齐状态**：提交并仅推送独立分支 `feat/v2.2-final-integration` 至 `https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git`，通过短路径浅克隆核验远程 SHA-256 与本地一致；原 `main` (`v2.0.0`)、`v2.1.0` 与 V1 仓库完全不动。
-9. **待人工最终确认合并与打标事项**：如审阅认可本报告及 [handoff/final/](handoff/final/)，请授权决定是否将 `feat/v2.2-final-integration` 合入 `APMCM-2026-Problem-D-V2` `main` 并打标签 `v2.2.0`，以及是否需额外执行 `apmcm_v21_q3_L3_08` 等 SPQC 对比验证。
+8. **Git 正式发布与远程对齐状态**：已将 `feat/v2.2-final-integration` 完整合入 `APMCM-2026-Problem-D-V2` `main` 分支并建立正式发布标签 **`v2.2.0`**（非强制推送，保留 V2.0/V2.1 全部历史提交与标签）；直接访问仓库 `main` 即可获取完整 V2.2 终版与 [handoff/final/](handoff/final/)，通过远程浅克隆核验 SHA-256 与本地逐字节一致，V1 仓库完全不动。
+9. **最终冻结声明**：`V2.2`（`main` / `v2.2.0`）为唯一正式主分支与唯一正式版本，[handoff/final/](handoff/final/) 为唯一正式交付入口；V2.0 (`v2.0.0`)、V2.1 (`v2.1.0`) 与 V1.2 均仅作历史归档与实验对照记录，不再开启 V2.3。

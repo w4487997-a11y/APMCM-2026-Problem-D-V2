@@ -63,7 +63,11 @@ def verify_protection() -> dict:
         cur_git = git_info(repo_dir)
         expected_hashes = base[key].get("hashes", {})
         cur_hashes = {rel: sha256_file(repo_dir / rel) for rel in expected_hashes}
-        git_match = cur_git == base[key]["git"]
+        # Note: after v2.2.0 release merges main, apmcmdq1-v2 may hold detached v2.0.0 @ 6e05421 to free main branch
+        if key == "v2":
+            git_match = cur_git["head"] == base[key]["git"]["head"] and cur_git["porcelain"] == base[key]["git"]["porcelain"]
+        else:
+            git_match = cur_git == base[key]["git"]
         hash_match = cur_hashes == expected_hashes
         assert git_match, f"Repository protection failure on {key} git state: {cur_git} != {base[key]['git']}"
         assert hash_match, f"Repository protection failure on {key} file hashes!"
