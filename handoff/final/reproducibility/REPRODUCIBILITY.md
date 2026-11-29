@@ -2,6 +2,21 @@
 
 所有 V2.2 复现与审计均在 `feat/v2.2-final-integration` 工作树（`apmcmdq1-v2.2`）内运行，绝对不写入或修改 V1 (`apmcmdq1`)、`V2 main` (`6e054212`) 或 `V2.1` (`4ca52a8e`)。
 
+## 源码Bundle独立恢复
+
+`handoff/v2/v2_source.bundle`是V2源码历史归档，不代表当前GitHub `main`或审计修复分支HEAD。其固定引用为`5e07a00b998cd9298fcbbe957b4b05ce30b8993e refs/heads/v2`，Bundle SHA-256为`da4cff8f1a69c2f326943da1bc28fcbe35e79b661b39996580a7afd8edd73265`。
+
+```bash
+git bundle verify handoff/v2/v2_source.bundle
+git bundle list-heads handoff/v2/v2_source.bundle
+restore_dir="$(mktemp -d)"
+git clone -b v2 handoff/v2/v2_source.bundle "$restore_dir/v2-source"
+git -C "$restore_dir/v2-source" rev-parse HEAD
+git -C "$restore_dir/v2-source" cat-file -e '5e07a00b998cd9298fcbbe957b4b05ce30b8993e^{commit}'
+```
+
+Windows PowerShell可将`$restore_dir`替换为`Join-Path $env:TEMP 'apmcm-v2-source-restore'`；恢复目录必须位于当前仓库之外，不得覆盖现有工作树。
+
 ## 一键全量验收步骤
 
 ```powershell

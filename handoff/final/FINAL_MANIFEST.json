@@ -36,6 +36,14 @@
   },
   "v2_manifest_sha256": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
   "v2_source_bundle_commit": "5e07a00b998cd9298fcbbe957b4b05ce30b8993e",
+  "source_bundle": {
+    "path": "../v2/v2_source.bundle",
+    "sha256": "da4cff8f1a69c2f326943da1bc28fcbe35e79b661b39996580a7afd8edd73265",
+    "source_commit": "5e07a00b998cd9298fcbbe957b4b05ce30b8993e",
+    "ref": "refs/heads/v2",
+    "scope": "HISTORICAL_SOURCE_ARCHIVE_NOT_CURRENT_REMOTE_HEAD",
+    "note": "The commit and ref belong to the self-contained V2 source archive. They are not the current GitHub main HEAD or the audit-fix branch HEAD."
+  },
   "inputs": {
     "02": {
       "file": "02_castelli_train.csv",

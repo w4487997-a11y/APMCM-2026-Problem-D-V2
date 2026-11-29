@@ -2,7 +2,7 @@
 
 所有论文正文表格、公式、模型配置与量子回执结论均可直接溯源至本索引中的确定性机器产物：
 
-| 论文章节主题 | 核心文件指针（均位于仓库 `apmcmdq1-v2.2`） | 关键核验字段 / 指标 |
+| 论文章节主题 | 核心文件指针（均相对于当前仓库） | 关键核验字段 / 指标 |
 |---|---|---|
 | **总表（V1 → V1.2 → V2 → V2.2 演进）** | [FINAL_RESULTS_TABLE.csv](FINAL_RESULTS_TABLE.csv) · [evaluation/v1_v2_v21_final_comparison.csv](../evaluation/v1_v2_v21_final_comparison.csv) | `02` 3-split CV, `03` historical, `04/07/11/08/12`, Q2/Q3 SA & SPQC |
 | **正式模型选择与权重指纹** | [FINAL_MODEL_SPECIFICATION.md](../FINAL_MODEL_SPECIFICATION.md) · [evaluation/formal_model_selection_evidence.json](../evaluation/formal_model_selection_evidence.json) | `PlanC_C5__bag5` SHA-256、与 `A1_58d_bag7` / `C5_bag7` / `noD4` 受控对比、`03` 历史重放 |

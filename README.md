@@ -35,7 +35,7 @@ $py = '..\apmcmdq1\.venv-q1\Scripts\python.exe'  # 或任意满足 requirements 
 
 # 2. V2 历史契约与 V1.2 归档一致性检查
 & $py -B -m audit.v2_acceptance
-& $py -B -m audit.v12_acceptance --out C:\Temp\v12_acceptance.json
+& $py -B -m audit.v12_acceptance --out "$env:TEMP\v12_acceptance.json"
 
 # 3. 单元测试套件（tests + v2_2 + q1_v2）
 & $py -B -m unittest discover -s tests -p "test_*.py"
@@ -53,5 +53,6 @@ $kwPy = $env:KAIWU_PYTHON  # optional local SDK interpreter; no repository-pinne
 ## 三、历史归档与溯源说明（非并列正式交付）
 
 - **V2.0 历史快照（`v2.0.0`, `6e05421`）**：完整保留于 [handoff/v2/](handoff/v2/)、`experiments/q2/`、`experiments/q3/` 与 `v2_source.bundle`。
+- **Q1 V2历史副本**：[handoff/q1_v2/](handoff/q1_v2/)仅用于保留Q1阶段交付历史，不是并列正式入口。其中`q1_holdout_predictions.csv`与`handoff/v2/`、`handoff/final/predictions/`副本逐字节相同（SHA-256 `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b`），B2备份预测亦相同（SHA-256 `df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75`）；论文与竞赛交付只使用`handoff/final/`。
 - **V2.1 研究归档（`v2.1.0`, `4ca52a8`）**：保留于 `v2_1/` 与 [experiments/v2_1/](experiments/v2_1/)，对应探索成果已完成评估，正式采纳部分已整合进 V2.2，淘汰及未上真机部分已在 [FINAL_MODULE_INTEGRATION_MATRIX.csv](handoff/final/evaluation/final_module_integration_matrix.csv) 与 [LIMITATIONS.md](handoff/final/paper/LIMITATIONS.md) 中严格降格标注。
 - **V1.2 历史归档**：保留于 [handoff/v1/](handoff/v1/)、[handoff/v1_2/](handoff/v1_2/) 与 [handoff/manifest.json](handoff/manifest.json) 供历史对照。
