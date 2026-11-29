@@ -1,0 +1,3447 @@
+{
+  "schema_version": 1,
+  "branch": "main",
+  "source_commit": "55017b64119a330fd423ccdc83e7dfbf1ba63ef5",
+  "portfolio": "apmcm26312030",
+  "source_repository": "https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2",
+  "archive_name": "Dapmcm26312030fj.zip",
+  "manuscript_verification": {
+    "pdf_sha256": "21fdd7bab069eca9425a0cf00daf071c491a08aeab143f59345610af8d111640",
+    "pdf_pages": 30,
+    "body_and_references_pages": 22,
+    "appendix_physical_pages": [
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "source_manifest_pair_sha256": "01e45da530e0f954ecd396118974d3060e3f0b57c9f16c3afc2a0f7ab5cde8af",
+    "external_appendix_manifest_sha256": "b6c3e7258237d9bebb7674ce8267c092f36adbefa2b5c1ade5ead110a38a1189",
+    "all_programs_verified": 71,
+    "total_lines": 16436,
+    "roles": {
+      "VERIFICATION": 21,
+      "DEPENDENCY": 14,
+      "FIGURE": 6,
+      "CORE": 26,
+      "ARCHIVED_COMPARE": 4
+    },
+    "excerpt_count": 5,
+    "excerpt_lines": 94,
+    "preexisting_doc_only_source_variants": {
+      "S23": [
+        308
+      ],
+      "S28": [
+        148
+      ]
+    }
+  },
+  "programs": 71,
+  "appendix_path_aliases": 71,
+  "support_manifest_self_hash": "external SHA-256 list",
+  "full_member_count": 308,
+  "unique_payloads": 236,
+  "previous_submission_sha256": "b174a9b9e5d27ea098b4a7904e04096b4b41f95afbff9a906c280f7cf6d0e42c",
+  "previous_complete_hash_review": {
+    "formal_outputs": 47,
+    "models": 3
+  },
+  "official_handoff": {
+    "formal_source": 47,
+    "included_verified": 46,
+    "models_verified": 3,
+    "withheld": {
+      "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84"
+    }
+  },
+  "official_data": {
+    "raw_source_assets_excluded": 11,
+    "archive_output": "09_04_Predictions/q1_holdout_predictions.csv",
+    "rows": 3703,
+    "columns": 10,
+    "sha256": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b"
+  },
+  "historical_path_sanitization": [
+    {
+      "source_path": "deliverable/results/audit_result.json",
+      "archive_path": "04_Experiment_Results/deliverable/results/audit_result.json",
+      "line": 3,
+      "source_sha256": "1f0d8a387c91e6d0b6972efa18b919f002aae2744179a8c20772ba82af4f26ca",
+      "previous_package_sha256": "39d3765adbc206ac66cdd79605b907ce365b98efe267211883f66565c6ada4d4",
+      "submission_sha256": "676d1a20505c6b5ba9ab7d0352268069f0f91664f28cb192379fe5c28c06fa33"
+    },
+    {
+      "source_path": "audit/replay_v1.txt",
+      "archive_path": "05_Validation_and_Audit/audit/replay_v1.txt",
+      "line": 1,
+      "source_sha256": "e0d8718e04ab681c02ba67ca230cd974a1c95b6e2fbc17a2bbf700112461e427",
+      "previous_package_sha256": "5997e9f5747e34c8884af8892b2289a9d17444a9451eeafb0ea122e8280d2dcc",
+      "submission_sha256": "3798fe6b5071662d77e728d446c0e4795e68797179293e93d178a02ab6be180b"
+    },
+    {
+      "source_path": "audit/v12_replay.txt",
+      "archive_path": "05_Validation_and_Audit/audit/v12_replay.txt",
+      "line": 7,
+      "source_sha256": "27e153f98c2146795418463e970e49d83c54b65ee30e5023672011df8c6e1dec",
+      "previous_package_sha256": "cc53bbc797bd712f6a77a0318e206a2d00758ac6f6fe8c8ea5d19d4767940b45",
+      "submission_sha256": "62573aa4ec936d9717815df9cc1d803c55ee9daaffb2d04679b43cfb11520dbc"
+    }
+  ],
+  "privacy_scanned_text_payloads": 280,
+  "selection_policy": "Only the 71 Appendix A programs and a targeted evidence allowlist from the 741-member prior submission.",
+  "deliberate_duplicate_groups": [
+    [
+      "01_Source_Code/audit/baseline_check.py",
+      "audit/baseline_check.py"
+    ],
+    [
+      "01_Source_Code/audit/init_check.py",
+      "audit/init_check.py"
+    ],
+    [
+      "01_Source_Code/audit/reviews/scripts/verify_final_data_compliance.py",
+      "audit/reviews/scripts/verify_final_data_compliance.py"
+    ],
+    [
+      "01_Source_Code/audit/reviews/scripts/verify_q1_model_features.py",
+      "audit/reviews/scripts/verify_q1_model_features.py"
+    ],
+    [
+      "01_Source_Code/audit/reviews/scripts/verify_q3_energy_consistency.py",
+      "audit/reviews/scripts/verify_q3_energy_consistency.py"
+    ],
+    [
+      "01_Source_Code/audit/reviews/scripts/verify_v22_fix_acceptance.py",
+      "audit/reviews/scripts/verify_v22_fix_acceptance.py"
+    ],
+    [
+      "01_Source_Code/audit/reviews/windows_prediction_replay/verify_frozen_predictions.py",
+      "audit/reviews/windows_prediction_replay/verify_frozen_predictions.py"
+    ],
+    [
+      "01_Source_Code/audit/v2_acceptance.py",
+      "audit/v2_acceptance.py"
+    ],
+    [
+      "01_Source_Code/paper_v2/figures/source/build_figures.py",
+      "paper_v2/figures/source/build_figures.py"
+    ],
+    [
+      "01_Source_Code/paper_v2/figures/source/common.py",
+      "paper_v2/figures/source/common.py"
+    ],
+    [
+      "01_Source_Code/paper_v2/figures/source/framework_and_pools.py",
+      "paper_v2/figures/source/framework_and_pools.py"
+    ],
+    [
+      "01_Source_Code/paper_v2/figures/source/mapping_and_hardware.py",
+      "paper_v2/figures/source/mapping_and_hardware.py"
+    ],
+    [
+      "01_Source_Code/paper_v2/figures/source/surrogate.py",
+      "paper_v2/figures/source/surrogate.py"
+    ],
+    [
+      "01_Source_Code/paper_v2/figures/source/validation_plots.py",
+      "paper_v2/figures/source/validation_plots.py"
+    ],
+    [
+      "01_Source_Code/q1/baselines.py",
+      "q1/baselines.py"
+    ],
+    [
+      "01_Source_Code/q1/delivery.py",
+      "q1/delivery.py"
+    ],
+    [
+      "01_Source_Code/q1/experiments.py",
+      "q1/experiments.py"
+    ],
+    [
+      "01_Source_Code/q1/metrics.py",
+      "q1/metrics.py"
+    ],
+    [
+      "01_Source_Code/q1/surrogates.py",
+      "q1/surrogates.py"
+    ],
+    [
+      "01_Source_Code/q1/v12_supplement.py",
+      "q1/v12_supplement.py"
+    ],
+    [
+      "01_Source_Code/q1/violation.py",
+      "q1/violation.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/__init__.py",
+      "q1_v2/__init__.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/delivery_v2.py",
+      "q1_v2/delivery_v2.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/evaluation.py",
+      "q1_v2/evaluation.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/features.py",
+      "q1_v2/features.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/features_v2_06.py",
+      "q1_v2/features_v2_06.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/opt_harness.py",
+      "q1_v2/opt_harness.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/publish_v2.py",
+      "q1_v2/publish_v2.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/run_v2_06_combo.py",
+      "q1_v2/run_v2_06_combo.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/run_v2_07_ensemble.py",
+      "q1_v2/run_v2_07_ensemble.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/run_v2_08.py",
+      "q1_v2/run_v2_08.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/splits.py",
+      "q1_v2/splits.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/v2_08_pipeline.py",
+      "q1_v2/v2_08_pipeline.py"
+    ],
+    [
+      "01_Source_Code/q2/audit.py",
+      "q2/audit.py"
+    ],
+    [
+      "01_Source_Code/q2/model.py",
+      "q2/model.py"
+    ],
+    [
+      "01_Source_Code/q2/precision.py",
+      "q2/precision.py"
+    ],
+    [
+      "01_Source_Code/q2/run.py",
+      "q2/run.py"
+    ],
+    [
+      "01_Source_Code/q3/audit.py",
+      "q3/audit.py"
+    ],
+    [
+      "01_Source_Code/q3/compare.py",
+      "q3/compare.py"
+    ],
+    [
+      "01_Source_Code/q3/followup.py",
+      "q3/followup.py"
+    ],
+    [
+      "01_Source_Code/q3/model.py",
+      "q3/model.py"
+    ],
+    [
+      "01_Source_Code/q3/precision.py",
+      "q3/precision.py"
+    ],
+    [
+      "01_Source_Code/q3/projection.py",
+      "q3/projection.py"
+    ],
+    [
+      "01_Source_Code/q3/run.py",
+      "q3/run.py"
+    ],
+    [
+      "01_Source_Code/spqc/__init__.py",
+      "spqc/__init__.py"
+    ],
+    [
+      "01_Source_Code/spqc/q3_followup.py",
+      "spqc/q3_followup.py"
+    ],
+    [
+      "01_Source_Code/spqc/spqc_runner.py",
+      "spqc/spqc_runner.py"
+    ],
+    [
+      "01_Source_Code/v2_1/__init__.py",
+      "v2_1/__init__.py"
+    ],
+    [
+      "01_Source_Code/v2_1/track1_track2_cache.py",
+      "v2_1/track1_track2_cache.py"
+    ],
+    [
+      "01_Source_Code/v2_1/track3_advanced_opt.py",
+      "v2_1/track3_advanced_opt.py"
+    ],
+    [
+      "01_Source_Code/v2_1/track3_quantum_audit.py",
+      "v2_1/track3_quantum_audit.py"
+    ],
+    [
+      "01_Source_Code/v2_2/__init__.py",
+      "v2_2/__init__.py"
+    ],
+    [
+      "01_Source_Code/v2_2/build_final_handoff.py",
+      "v2_2/build_final_handoff.py"
+    ],
+    [
+      "01_Source_Code/v2_2/final_acceptance.py",
+      "v2_2/final_acceptance.py"
+    ],
+    [
+      "01_Source_Code/v2_2/generate_ledgers.py",
+      "v2_2/generate_ledgers.py"
+    ],
+    [
+      "01_Source_Code/v2_2/kaiwu_q3_fair_benchmark.py",
+      "v2_2/kaiwu_q3_fair_benchmark.py"
+    ],
+    [
+      "01_Source_Code/v2_2/run_model_and_uncertainty_audit.py",
+      "v2_2/run_model_and_uncertainty_audit.py"
+    ],
+    [
+      "01_Source_Code/v2_2/run_nested_top1_and_conformal.py",
+      "v2_2/run_nested_top1_and_conformal.py"
+    ],
+    [
+      "01_Source_Code/v2_2/run_q3_prelocked_and_blind12.py",
+      "v2_2/run_q3_prelocked_and_blind12.py"
+    ],
+    [
+      "01_Source_Code/v2_2/run_quantum_and_p0_audit.py",
+      "v2_2/run_quantum_and_p0_audit.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/q23_staging.py",
+      "q1_v2/q23_staging.py"
+    ],
+    [
+      "01_Source_Code/q1_v2/audit_q1_v2.py",
+      "q1_v2/audit_q1_v2.py"
+    ],
+    [
+      "01_Source_Code/audit/reviews/scripts/verify_q2_model_solver.py",
+      "audit/reviews/scripts/verify_q2_model_solver.py"
+    ],
+    [
+      "01_Source_Code/audit/reviews/scripts/verify_q3_summary_correction.py",
+      "audit/reviews/scripts/verify_q3_summary_correction.py"
+    ],
+    [
+      "01_Source_Code/experiments/q3/hardware_followup/verify_saved_results.py",
+      "experiments/q3/hardware_followup/verify_saved_results.py"
+    ],
+    [
+      "01_Source_Code/audit/reviews/windows_prediction_replay/run_windows_replay.ps1",
+      "audit/reviews/windows_prediction_replay/run_windows_replay.ps1"
+    ],
+    [
+      "01_Source_Code/spqc/sync_v2_spqc.py",
+      "spqc/sync_v2_spqc.py"
+    ],
+    [
+      "01_Source_Code/v2_2/kaiwu_precheck_v22.py",
+      "v2_2/kaiwu_precheck_v22.py"
+    ],
+    [
+      "01_Source_Code/tests/test_pre_paper_scientific_scope.py",
+      "tests/test_pre_paper_scientific_scope.py"
+    ],
+    [
+      "01_Source_Code/tests/test_v22_spqc_claims.py",
+      "tests/test_v22_spqc_claims.py"
+    ],
+    [
+      "01_Source_Code/v2_2/test_final_integration.py",
+      "v2_2/test_final_integration.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "01_Source_Code/audit/baseline_check.py",
+      "bytes": 7084,
+      "sha256": "b41d8d8b073b487f7b4d23ab0c2b955218fbae64697ca59d0ef5c6a97f157175",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/baseline_check.py"
+      ],
+      "program_id": "S01",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/init_check.py",
+      "bytes": 10453,
+      "sha256": "b89207cbbb1774cb1780b99eee65d272571a434c8b2a9c336f3f3ad9ca017cde",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/init_check.py"
+      ],
+      "program_id": "S02",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/audit/reviews/scripts/verify_final_data_compliance.py",
+      "bytes": 6387,
+      "sha256": "c72e9e75ddd9130a3221435b854be6fe2211c0af22190f0fa368302c7a53b9da",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/reviews/scripts/verify_final_data_compliance.py"
+      ],
+      "program_id": "S03",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/reviews/scripts/verify_q1_model_features.py",
+      "bytes": 9844,
+      "sha256": "5e88f1269e5f8074e1239f9a2cb394c6455e7403142c543ddec48055804d3051",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/reviews/scripts/verify_q1_model_features.py"
+      ],
+      "program_id": "S04",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/reviews/scripts/verify_q2_model_solver.py",
+      "bytes": 4477,
+      "sha256": "e1a5e259bbaac36a175b5c7b1bf15ebc2bc73145112f99be8bc787f30eeafa57",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/reviews/scripts/verify_q2_model_solver.py"
+      ],
+      "program_id": "S63",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/reviews/scripts/verify_q3_energy_consistency.py",
+      "bytes": 21386,
+      "sha256": "a9cb9ddf8d9871e9c5a2dc09200c51fb202bcf8085c86e059ce73fd994aa884f",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/reviews/scripts/verify_q3_energy_consistency.py"
+      ],
+      "program_id": "S05",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/reviews/scripts/verify_q3_summary_correction.py",
+      "bytes": 1443,
+      "sha256": "9812702b227ff6cef203a3b4587e7fd28ca2e7a3be7d97d585eb45d3df586cee",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/reviews/scripts/verify_q3_summary_correction.py"
+      ],
+      "program_id": "S64",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/reviews/scripts/verify_v22_fix_acceptance.py",
+      "bytes": 23744,
+      "sha256": "3cb301bd07cd4bfd8a8cb6dea36a72a7fead3aad84ee729128670da1a72548d7",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/reviews/scripts/verify_v22_fix_acceptance.py"
+      ],
+      "program_id": "S06",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/reviews/windows_prediction_replay/run_windows_replay.ps1",
+      "bytes": 4599,
+      "sha256": "d8d1f7c10f34dd7cb98306cb7bfeccf359ba1b908d6b83f155780a693ff057fd",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/reviews/windows_prediction_replay/run_windows_replay.ps1"
+      ],
+      "program_id": "S66",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/reviews/windows_prediction_replay/verify_frozen_predictions.py",
+      "bytes": 18771,
+      "sha256": "e2657563b6a3b337f86b72510c723e722d64a6af93b7fc3b01a4a97e4daf2151",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/reviews/windows_prediction_replay/verify_frozen_predictions.py"
+      ],
+      "program_id": "S07",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/audit/v2_acceptance.py",
+      "bytes": 8718,
+      "sha256": "f1c152b96bc0622075f7bfc23ff90a40494665c4bce08c0e6b5bc02574f7ebba",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "audit/v2_acceptance.py"
+      ],
+      "program_id": "S08",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/experiments/q3/hardware_followup/verify_saved_results.py",
+      "bytes": 4374,
+      "sha256": "b13a5b5211146eb34a809c8123360990b9339b94f2296db2ac184b676415b71c",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/verify_saved_results.py"
+      ],
+      "program_id": "S65",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/paper_v2/figures/source/build_figures.py",
+      "bytes": 2624,
+      "sha256": "c852d29bbb374962a9156f6901fe6253ab6f664fddd2c38ed7ebbeb3ad3a80a7",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "paper_v2/figures/source/build_figures.py"
+      ],
+      "program_id": "S09",
+      "role": "FIGURE"
+    },
+    {
+      "path": "01_Source_Code/paper_v2/figures/source/common.py",
+      "bytes": 2834,
+      "sha256": "c34e031bd8bf0c63e999e0d5b14df45a4c32b04f99fdd526f96eaa95b9fffeee",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "paper_v2/figures/source/common.py"
+      ],
+      "program_id": "S10",
+      "role": "FIGURE"
+    },
+    {
+      "path": "01_Source_Code/paper_v2/figures/source/framework_and_pools.py",
+      "bytes": 7488,
+      "sha256": "5af3c70856ce79f6e2edae0216a0e5c1aad7ee04278be3ab6d758b5fdc3e16b8",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "paper_v2/figures/source/framework_and_pools.py"
+      ],
+      "program_id": "S11",
+      "role": "FIGURE"
+    },
+    {
+      "path": "01_Source_Code/paper_v2/figures/source/mapping_and_hardware.py",
+      "bytes": 8904,
+      "sha256": "222859feef72f5771fd89c2ab9bb4bca1fe022d215f36dc194ad29c4b36ece5d",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "paper_v2/figures/source/mapping_and_hardware.py"
+      ],
+      "program_id": "S12",
+      "role": "FIGURE"
+    },
+    {
+      "path": "01_Source_Code/paper_v2/figures/source/surrogate.py",
+      "bytes": 3570,
+      "sha256": "aa6b0cddfcec54a66a41e6a75a8bfd84c7c3744901325e6a50bb3944c83475d0",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "paper_v2/figures/source/surrogate.py"
+      ],
+      "program_id": "S13",
+      "role": "FIGURE"
+    },
+    {
+      "path": "01_Source_Code/paper_v2/figures/source/validation_plots.py",
+      "bytes": 7316,
+      "sha256": "384e5c440236ea76e8403d195062944bc908a7f3bdbce5e2ff1a21caeea4e086",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "paper_v2/figures/source/validation_plots.py"
+      ],
+      "program_id": "S14",
+      "role": "FIGURE"
+    },
+    {
+      "path": "01_Source_Code/q1/baselines.py",
+      "bytes": 10356,
+      "sha256": "8a3c2208666cee0fee714215bebad4c0816c6535ae7f846732bf797c2b0667ea",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1/baselines.py"
+      ],
+      "program_id": "S15",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/q1/delivery.py",
+      "bytes": 10537,
+      "sha256": "05f22135ad9c4cfb29b5427dc67d95d848205f014e7500108ce6d17b85d73c68",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1/delivery.py"
+      ],
+      "program_id": "S16",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/q1/experiments.py",
+      "bytes": 11325,
+      "sha256": "ce5c8cbb5b457eb20ba8b220e4e8d1f1a43a3aa6bbca91b8247c64bdf3e0ba40",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1/experiments.py"
+      ],
+      "program_id": "S17",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/q1/metrics.py",
+      "bytes": 2513,
+      "sha256": "36b89bffb4d48efca3f476828aaf7c75d33408b1ad83d50e1798c7ada7dd5322",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1/metrics.py"
+      ],
+      "program_id": "S18",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1/surrogates.py",
+      "bytes": 6441,
+      "sha256": "06ed4cf09d00fcae8c8445c1ce9e166b7f0013254bc392af165daa84ecfed07f",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1/surrogates.py"
+      ],
+      "program_id": "S19",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1/v12_supplement.py",
+      "bytes": 14982,
+      "sha256": "6c9029b97b694ae030f9d0d3ac2e6dbd867d9579db0260acf4ead2d4fbb0b599",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1/v12_supplement.py"
+      ],
+      "program_id": "S20",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/q1/violation.py",
+      "bytes": 1035,
+      "sha256": "1e8b3613045719a9355430dadd86961d515cdb23fcab1eb30be64bcfac45c87d",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1/violation.py"
+      ],
+      "program_id": "S21",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/__init__.py",
+      "bytes": 472,
+      "sha256": "3b3ba3c8d80c5411aa5b4c526d048dcbca08b871817e3cbe809ed6324fbc59d3",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/__init__.py"
+      ],
+      "program_id": "S22",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/audit_q1_v2.py",
+      "bytes": 6875,
+      "sha256": "6a1cf2f0a40e9809d42fd80f963e6ff0c02b488f0a77658ea1d1e2ed565d89b4",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/audit_q1_v2.py"
+      ],
+      "program_id": "S62",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/delivery_v2.py",
+      "bytes": 24423,
+      "sha256": "7682a61dfbf846e3152862d91c4ed496354b1b22d03667a4fee8bb94832e1b8c",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/delivery_v2.py"
+      ],
+      "program_id": "S23",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/evaluation.py",
+      "bytes": 13904,
+      "sha256": "7b45d34c9e25b0ad703fef4ffccb1ea90ef0ea7df72040be03446875963240ef",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/evaluation.py"
+      ],
+      "program_id": "S24",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/features.py",
+      "bytes": 5134,
+      "sha256": "25de66b36fafbaacb6fab8c3141afa783d4732d4a6e5b73e6b78d8c1558f7b1b",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/features.py"
+      ],
+      "program_id": "S25",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/features_v2_06.py",
+      "bytes": 10361,
+      "sha256": "0bef2effe238c85ebd46578b01eac6e1c217fa6dda61c09986b0223917dab0f0",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/features_v2_06.py"
+      ],
+      "program_id": "S26",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/opt_harness.py",
+      "bytes": 17602,
+      "sha256": "6cef71e9b8ed87e9ea2ca96c293044a8f54c92177af87bd81d08b41455efd235",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/opt_harness.py"
+      ],
+      "program_id": "S27",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/publish_v2.py",
+      "bytes": 23009,
+      "sha256": "505097c6b192f79ed36382419919796790f35b65d00b57def0a52626d96716ce",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/publish_v2.py"
+      ],
+      "program_id": "S28",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/q23_staging.py",
+      "bytes": 19815,
+      "sha256": "710afdd8830feab59b98e74b23ade46ba380c7b1e81104f5732dd07d70442dc5",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/q23_staging.py"
+      ],
+      "program_id": "S61",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/run_v2_06_combo.py",
+      "bytes": 16087,
+      "sha256": "2e14b2df41d351b8deff99c9a88c0dc90e67949969c63a22aef98343a179286a",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/run_v2_06_combo.py"
+      ],
+      "program_id": "S29",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/run_v2_07_ensemble.py",
+      "bytes": 11536,
+      "sha256": "6866d20c5db912216aa529968bdf2c2513c0549a6e49664719c6058e9d40196c",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/run_v2_07_ensemble.py"
+      ],
+      "program_id": "S30",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/run_v2_08.py",
+      "bytes": 1063,
+      "sha256": "bff9a93b70c95dd8ac578fe6a9282cf2e94f671f8f54b4c8044ba5a752bdcb4a",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/run_v2_08.py"
+      ],
+      "program_id": "S31",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/splits.py",
+      "bytes": 4782,
+      "sha256": "95ae5ce9711d45299d13a3b53fecd1c551a46b3604a9f136e70fa7a5e27b7605",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/splits.py"
+      ],
+      "program_id": "S32",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q1_v2/v2_08_pipeline.py",
+      "bytes": 50427,
+      "sha256": "977bafab59289ec611584d738ee1375e49977befdbbbb199f936bb7cd6c497a6",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q1_v2/v2_08_pipeline.py"
+      ],
+      "program_id": "S33",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q2/audit.py",
+      "bytes": 8083,
+      "sha256": "1bf71daad8162ee36e5ec345229bbf6b2893e3bbed3a409f61e5ddb7d8a615b6",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q2/audit.py"
+      ],
+      "program_id": "S34",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/q2/model.py",
+      "bytes": 9237,
+      "sha256": "f65a188fc44fce038f8efab8f757a5f25b5c1078190d3655c51a4ecc225c6b5d",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q2/model.py"
+      ],
+      "program_id": "S35",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q2/precision.py",
+      "bytes": 9526,
+      "sha256": "c442fb6166488ed0c599b828baffc49ab9501dac797c3aca7a0855b9d6e80d04",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q2/precision.py"
+      ],
+      "program_id": "S36",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q2/run.py",
+      "bytes": 11767,
+      "sha256": "035fd9a09ad1353cca183865ee687940050d015264f89ae9d9e24b596b4579b1",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q2/run.py"
+      ],
+      "program_id": "S37",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q3/audit.py",
+      "bytes": 7811,
+      "sha256": "7d1bad6fdbe22e494670dddaa4de3d50b4bda2f9420a41c061e261fa9640383b",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q3/audit.py"
+      ],
+      "program_id": "S38",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/q3/compare.py",
+      "bytes": 8612,
+      "sha256": "6906a4060937013db1e16aed0096a43de599cdf54a6a1f63b58ee2ae2e07ec3a",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q3/compare.py"
+      ],
+      "program_id": "S39",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/q3/followup.py",
+      "bytes": 11103,
+      "sha256": "8bfad4e494d9e07feab71ab9a31d44fbd0c500f126bde66be1b27bde465a769c",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q3/followup.py"
+      ],
+      "program_id": "S40",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q3/model.py",
+      "bytes": 6950,
+      "sha256": "8f618a15f35ba0f8ab7673a13c6d5f5caf6a48486551bba401912788183c2ace",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q3/model.py"
+      ],
+      "program_id": "S41",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q3/precision.py",
+      "bytes": 3999,
+      "sha256": "bb0a0fb06760d7b1d069183d326b24e5bf8dc60705a7106325a3434dd8983ce6",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q3/precision.py"
+      ],
+      "program_id": "S42",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/q3/projection.py",
+      "bytes": 8902,
+      "sha256": "a32c09b636a9e8df1b8b320319a1746260ce85bfa76e19da6e0817a851ebd84f",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q3/projection.py"
+      ],
+      "program_id": "S43",
+      "role": "ARCHIVED_COMPARE"
+    },
+    {
+      "path": "01_Source_Code/q3/run.py",
+      "bytes": 9224,
+      "sha256": "b5499539d74be01fa50d8c30f402281f4fcf90a5f2e26329ad7fd203ae5704bc",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "q3/run.py"
+      ],
+      "program_id": "S44",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/spqc/__init__.py",
+      "bytes": 93,
+      "sha256": "c9432c3cd5039128f33fc3faa14e8d50e21f006ae9c62dfdad01039ec995aa3c",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "spqc/__init__.py"
+      ],
+      "program_id": "S45",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/spqc/q3_followup.py",
+      "bytes": 3824,
+      "sha256": "6fc506bfa5af95e41d925da33c5d1a38281f9fd19f37dddb800242a88a09e627",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "spqc/q3_followup.py"
+      ],
+      "program_id": "S46",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/spqc/spqc_runner.py",
+      "bytes": 35444,
+      "sha256": "d8562cd0548a850ab86acdb25308beda4b35e6fd7a98449c8129ba9cec6c0336",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "spqc/spqc_runner.py"
+      ],
+      "program_id": "S47",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/spqc/sync_v2_spqc.py",
+      "bytes": 10699,
+      "sha256": "4a05b7f2c3b491e753dff6f4e396d46cac9f93d2c1aedc1b21cc2d3e3b9bd6ea",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "spqc/sync_v2_spqc.py"
+      ],
+      "program_id": "S67",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/tests/test_pre_paper_scientific_scope.py",
+      "bytes": 4477,
+      "sha256": "8a50def6581453b548d8ea49a17a86d3f29267f1628bea4a4263c7a993439f95",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "tests/test_pre_paper_scientific_scope.py"
+      ],
+      "program_id": "S69",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/tests/test_v22_spqc_claims.py",
+      "bytes": 7366,
+      "sha256": "f899b58c47941984a67571fbbba719a0e2ed4a16501e41ae91ce09cc7ddf0424",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "tests/test_v22_spqc_claims.py"
+      ],
+      "program_id": "S70",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/v2_1/__init__.py",
+      "bytes": 436,
+      "sha256": "a17dc1f97bf931592b7da6b48215a9c47ff08a2d24f0b6c7ffb27d6948ec4db9",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_1/__init__.py"
+      ],
+      "program_id": "S48",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/v2_1/track1_track2_cache.py",
+      "bytes": 24696,
+      "sha256": "ae01a6413ac2066029e303dc879fb7e5839259c396cf2362fe87064e417bdd30",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_1/track1_track2_cache.py"
+      ],
+      "program_id": "S49",
+      "role": "ARCHIVED_COMPARE"
+    },
+    {
+      "path": "01_Source_Code/v2_1/track3_advanced_opt.py",
+      "bytes": 12970,
+      "sha256": "257836268b3003cea0e4c648749ee0efdd5eebf53e44467d1e9cf97ece0744ac",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_1/track3_advanced_opt.py"
+      ],
+      "program_id": "S50",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/v2_1/track3_quantum_audit.py",
+      "bytes": 25137,
+      "sha256": "bc9ddb1484286c8c1a9fab51fd640df40cd8d080ff25be85b8e9206e23ed138e",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_1/track3_quantum_audit.py"
+      ],
+      "program_id": "S51",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/v2_2/__init__.py",
+      "bytes": 477,
+      "sha256": "c4b94bc0c22c3c85d2ece22721bab91dd5c228b57dcbe455f809a0e27a029b92",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/__init__.py"
+      ],
+      "program_id": "S52",
+      "role": "DEPENDENCY"
+    },
+    {
+      "path": "01_Source_Code/v2_2/build_final_handoff.py",
+      "bytes": 18028,
+      "sha256": "650feb6ccb5c2c76a84a969af8bdea0f3c054ead0cc8bf748946eb5984624899",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/build_final_handoff.py"
+      ],
+      "program_id": "S53",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/v2_2/final_acceptance.py",
+      "bytes": 8876,
+      "sha256": "0f27089b9299adbf38f368079071ca876685989c46496f339cb00d2f68274b9b",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/final_acceptance.py"
+      ],
+      "program_id": "S54",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/v2_2/generate_ledgers.py",
+      "bytes": 12698,
+      "sha256": "42edf2e4bbb8fe2dbf42cca348e07e062bf68055eb35f852cf6b6ca5abea7685",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/generate_ledgers.py"
+      ],
+      "program_id": "S55",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/v2_2/kaiwu_precheck_v22.py",
+      "bytes": 3861,
+      "sha256": "a88669fe2013751bce9667b1864813accc32a3fa3a4dd22dd9397b00f882c969",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/kaiwu_precheck_v22.py"
+      ],
+      "program_id": "S68",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/v2_2/kaiwu_q3_fair_benchmark.py",
+      "bytes": 6216,
+      "sha256": "72d18ffbd90bd17aa7f3acf0882b2af733d8bad4e1c3832e42210df9f9de782b",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/kaiwu_q3_fair_benchmark.py"
+      ],
+      "program_id": "S56",
+      "role": "ARCHIVED_COMPARE"
+    },
+    {
+      "path": "01_Source_Code/v2_2/run_model_and_uncertainty_audit.py",
+      "bytes": 29517,
+      "sha256": "7f69a8bb8c986b576165d33f473e7c2f474b85f0692fc0f86ae88501800746c8",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/run_model_and_uncertainty_audit.py"
+      ],
+      "program_id": "S57",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/v2_2/run_nested_top1_and_conformal.py",
+      "bytes": 27092,
+      "sha256": "3d4d27a51012d3c22fef04217a1453b4d13760e4c9c35b8131adb3e61c86fada",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/run_nested_top1_and_conformal.py"
+      ],
+      "program_id": "S58",
+      "role": "CORE"
+    },
+    {
+      "path": "01_Source_Code/v2_2/run_q3_prelocked_and_blind12.py",
+      "bytes": 16040,
+      "sha256": "b433e1620d91f7f4b51974cd1bd80148a11513bc858fd4dcbcb1caf7a1d6b4f0",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/run_q3_prelocked_and_blind12.py"
+      ],
+      "program_id": "S59",
+      "role": "ARCHIVED_COMPARE"
+    },
+    {
+      "path": "01_Source_Code/v2_2/run_quantum_and_p0_audit.py",
+      "bytes": 28373,
+      "sha256": "243d18a4607f25d1e6e24f05f4921f61fb3a1dc0b2dbd813cbbd38f61bff7cac",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/run_quantum_and_p0_audit.py"
+      ],
+      "program_id": "S60",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "01_Source_Code/v2_2/test_final_integration.py",
+      "bytes": 12592,
+      "sha256": "eafc867f51d417fcb2baa5ba892ad9cdc039fee24d8df641ed5f7c76495d6955",
+      "kind": "appendix_program",
+      "repo_paths": [
+        "v2_2/test_final_integration.py"
+      ],
+      "program_id": "S71",
+      "role": "VERIFICATION"
+    },
+    {
+      "path": "02_Model_Artifacts/handoff/v2/models/q1_v2_backup_b2.joblib",
+      "bytes": 3083262,
+      "sha256": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/v2/models/q1_v2_backup_b2.joblib"
+      ],
+      "previous_archive_path": "02_Model_Artifacts/handoff/v2/models/q1_v2_backup_b2.joblib"
+    },
+    {
+      "path": "02_Model_Artifacts/handoff/v2/models/q1_v2_final.joblib",
+      "bytes": 22292636,
+      "sha256": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/v2/models/q1_v2_final.joblib"
+      ],
+      "previous_archive_path": "02_Model_Artifacts/handoff/v2/models/q1_v2_final.joblib"
+    },
+    {
+      "path": "02_Model_Artifacts/handoff/v2/models/q23_v2_final.joblib",
+      "bytes": 22840852,
+      "sha256": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/v2/models/q23_v2_final.joblib"
+      ],
+      "previous_archive_path": "02_Model_Artifacts/handoff/v2/models/q23_v2_final.joblib"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_a1_q2_pool_07/ising_hardware_int8.csv",
+      "bytes": 33489,
+      "sha256": "7691364cd5b04465dd88af9e459c6a0bccfd406f6279ed4030dfe1555e89ea22",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/ising_hardware_int8.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_a1_q2_pool_07/ising_hardware_int8.csv"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/ising_float.npz",
+      "bytes": 39925,
+      "sha256": "e6dd0132998bea97d33a164461e28a62780cf88b1970ad2cae5bab493571fd71",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/ising_float.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/ising_float.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/ising_int8.npz",
+      "bytes": 2254,
+      "sha256": "0c5f3fc4fbbd299dfbbdabd6aa78ad615e30717fce4546860484f382c9abaec2",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/ising_int8.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/ising_int8.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/q2_qubo.npz",
+      "bytes": 68038,
+      "sha256": "c3e7a70fcff10238b7a7570cf96a470bda53661ff4f51f9f429cb2e3a0f584ce",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/q2_qubo.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/q2_qubo.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/ising_float.npz",
+      "bytes": 11657,
+      "sha256": "739f95a06758cfd72894aeaf929f8889f83ce293e80d8047cd81870e80996655",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/ising_float.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/ising_float.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/ising_hardware_int8.csv",
+      "bytes": 33489,
+      "sha256": "809f80ab4f4cbe3a4d6a366f023b01f1b6a2413bb7f767d1e21a7913423bc0c4",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/ising_hardware_int8.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/ising_hardware_int8.csv"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/ising_int8.npz",
+      "bytes": 3983,
+      "sha256": "b6d268fe2d02f4eeb115180e2aea53cabbaa0d81016c514face5426e44dd062b",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/ising_int8.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/ising_int8.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/q2_qubo.npz",
+      "bytes": 21585,
+      "sha256": "ad124fe7a270e8361fe6c42ec8ab50cba3bdbcce93b745daa21c8d23c71346a0",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/q2_qubo.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/q2_qubo.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/ising_float.npz",
+      "bytes": 127348,
+      "sha256": "fb5d4c82aa45538547f687a0bf79f06dc3ba67023cd8ab9989ef1744fd49f4e7",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/ising_float.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/ising_float.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/ising_int8.npz",
+      "bytes": 6028,
+      "sha256": "8e32c8830d367eef9ece60aa461551031e1b45b01fecfc552aeb367b49a417e6",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/ising_int8.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/ising_int8.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/q3_qubo.npz",
+      "bytes": 188621,
+      "sha256": "600956c117d8fa6bb7452b444296da707193d2753afba958e76e77b993c533a8",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/q3_qubo.npz",
+        "experiments/q3/pool_08/q3_qubo.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/q3_qubo.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/ising_float.npz",
+      "bytes": 33486,
+      "sha256": "54146951333c036758018c663c447acadcbe48604b914ea5465d862670561e51",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_12/ising_float.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/ising_float.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/ising_int8.npz",
+      "bytes": 5901,
+      "sha256": "e925a25bf4435006e2bb05cda1782d63b49b4e187c504764b5e3b31f5733aa06",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_12/ising_int8.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/ising_int8.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/q3_qubo.npz",
+      "bytes": 48605,
+      "sha256": "fdd25746f031be27afd4c6ef7361ac503385c9bae9c23a8ca61dd420b6ef0b19",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/q3_qubo.npz",
+        "experiments/q3/pool_12/q3_qubo.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/q3_qubo.npz"
+    },
+    {
+      "path": "03_Derived_Data/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/ising_int8.npz",
+      "bytes": 1106,
+      "sha256": "54554000d5d499ca8c6e95857439920c9cb824c933d2f1ef3fb2c9ea5fd84d73",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/ising_int8.npz",
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/ising_int8.npz"
+      ],
+      "previous_archive_path": "03_Derived_Data/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/ising_int8.npz"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/predictions/candidate_predictions.csv",
+      "bytes": 910734,
+      "sha256": "be5d3a4f5966c29fc0f60cce29c4f81b6a99c9ef5ca623039e12190b0dd5e0fc",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/predictions/candidate_predictions.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/predictions/candidate_predictions.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/predictions/q1_holdout_predictions_b2_backup.csv",
+      "bytes": 264128,
+      "sha256": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/predictions/q1_holdout_predictions_b2_backup.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/predictions/q1_holdout_predictions_b2_backup.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/predictions/q2_blind_predictions.csv",
+      "bytes": 37558,
+      "sha256": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/predictions/q2_blind_predictions.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/predictions/q2_blind_predictions.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/predictions/q2_pool_predictions.csv",
+      "bytes": 191821,
+      "sha256": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/predictions/q2_pool_predictions.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/predictions/q2_pool_predictions.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/predictions/q3_blind_predictions.csv",
+      "bytes": 111511,
+      "sha256": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/predictions/q3_blind_predictions.csv",
+        "handoff/v2/q3_blind_predictions.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/predictions/q3_blind_predictions.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/predictions/q3_pool_predictions.csv",
+      "bytes": 570027,
+      "sha256": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/predictions/q3_pool_predictions.csv",
+        "handoff/v2/q3_pool_predictions.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/predictions/q3_pool_predictions.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/uncertainty/q1_04_uncertainty_and_risk.csv",
+      "bytes": 863150,
+      "sha256": "03361d9a8ce4d4d6b6ef5a12c2eab2319c1e956ca521f1b945ab15b54338cd76",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/uncertainty/q1_04_uncertainty_and_risk.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/uncertainty/q1_04_uncertainty_and_risk.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/uncertainty/q2_07_uncertainty_and_risk.csv",
+      "bytes": 648943,
+      "sha256": "f9871c8ae8a60d1e98ab2ded2bfe78dd6788af977be8d1e798e6e7fe3a207dbc",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/uncertainty/q2_07_uncertainty_and_risk.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/uncertainty/q2_07_uncertainty_and_risk.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/uncertainty/q2_11_uncertainty_and_risk.csv",
+      "bytes": 125678,
+      "sha256": "c24ff9fc8d3ee04ea9e08d343ff664f0b673028478d30d4cf053dac81c0b3906",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/uncertainty/q2_11_uncertainty_and_risk.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/uncertainty/q2_11_uncertainty_and_risk.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/uncertainty/q3_08_uncertainty_and_risk.csv",
+      "bytes": 1947639,
+      "sha256": "9c8f3779d61dc274a123a7e1b813f1feaa74c0217d9c7af4896de0044750661e",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/uncertainty/q3_08_uncertainty_and_risk.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/uncertainty/q3_08_uncertainty_and_risk.csv"
+    },
+    {
+      "path": "03_Derived_Data/handoff/final/uncertainty/q3_12_uncertainty_and_risk.csv",
+      "bytes": 377560,
+      "sha256": "44c9e366081fc99de75406e340ab1875132d0ab806f73a9d1e32bbc6bfe0ce35",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/uncertainty/q3_12_uncertainty_and_risk.csv"
+      ],
+      "previous_archive_path": "03_Derived_Data/handoff/final/uncertainty/q3_12_uncertainty_and_risk.csv"
+    },
+    {
+      "path": "04_Experiment_Results/deliverable/results/audit_result.json",
+      "bytes": 22492,
+      "sha256": "676d1a20505c6b5ba9ab7d0352268069f0f91664f28cb192379fe5c28c06fa33",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "deliverable/results/audit_result.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/deliverable/results/audit_result.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/final_integration/q3_prelocked_benchmark/matrices/v2_gap16_a1_b6_x2_08.csv",
+      "bytes": 118095,
+      "sha256": "5835ea660d4eaa6c0a109d92d3d62a5fba36a567281ae5a4e346b60155573099",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/ising_hardware_int8.csv",
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/ising_hardware_int8.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/final_integration/q3_prelocked_benchmark/matrices/v2_gap16_a1_b6_x2_08.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/final_integration/q3_prelocked_benchmark/matrices/v2_gap4_a1_b8_x1_08.csv",
+      "bytes": 115235,
+      "sha256": "3cfd67dc209b6b8273cf98d138287541d90f109c99aae393e4c8094b755bed8e",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/ising_hardware_int8.csv",
+        "experiments/q3/pool_12/ising_hardware_int8.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/final_integration/q3_prelocked_benchmark/matrices/v2_gap4_a1_b8_x1_08.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/precision_selection.json",
+      "bytes": 1107,
+      "sha256": "3d432583f962281074bbf56b279c31abdce3663ccc063e48b943216d32909e78",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/precision_selection.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/precision_selection.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/q2_energy_audit.json",
+      "bytes": 737,
+      "sha256": "8cfd0a6e26ddc059c80c311472ad2433f489d3edcca6917d9bcdda7b7a78c437",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/q2_energy_audit.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/q2_energy_audit.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/q2_oracle.csv",
+      "bytes": 309369,
+      "sha256": "1f2acea8e4610c9607d3977a59bf4fcf67a2c19ff3b35b20c83619100cb4ed35",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/q2_oracle.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_07/q2_oracle.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/precision_selection.json",
+      "bytes": 1106,
+      "sha256": "6ca642f1dbe8bd15a577e838349ae7ab94310999a7e1db549704d11fb947795d",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/precision_selection.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/precision_selection.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/q2_energy_audit.json",
+      "bytes": 736,
+      "sha256": "76a2129b2b8f74feaec7fdd0374235fcea2eadea93738c6db201c2fa0ca54cd7",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/q2_energy_audit.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/q2_energy_audit.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/q2_oracle.csv",
+      "bytes": 59967,
+      "sha256": "f912cfbbcf5bfbe3b43bc91000eae54018b4ae429159960f55ab70d3a47aa0eb",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/q2_oracle.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q2_pool_11/q2_oracle.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/precision_selection.json",
+      "bytes": 2309,
+      "sha256": "1c9def2d6db3fdd7a015df537a10e0a80176c81234a3b0779f93bb03e9421abb",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/precision_selection.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/precision_selection.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/q3_energy_audit.json",
+      "bytes": 967,
+      "sha256": "7aa582c284c908e3d8a2a086fe886b6223396cfc7822bcfb233c48bed20bac6e",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/q3_energy_audit.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/q3_energy_audit.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/q3_mapping.json",
+      "bytes": 18518,
+      "sha256": "99535f929d04e7766889cf1a7983b87ac4797c31eff002defdf6d640a4466f46",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/q3_mapping.json",
+        "experiments/q3/pool_08/q3_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_08/q3_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/precision_selection.json",
+      "bytes": 2309,
+      "sha256": "05335ad48c8fac44001c51839b16958b370a0a3416529b2d78558c70664f8394",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_12/precision_selection.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/precision_selection.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/q3_energy_audit.json",
+      "bytes": 965,
+      "sha256": "2deebeddfb2f3be797a17813af8853838ac6d8248c45595ebf260139840302ca",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_12/q3_energy_audit.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/q3_energy_audit.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/q3_mapping.json",
+      "bytes": 18519,
+      "sha256": "876d8623d18138e44ed687c668af973617bfcf1477c935bc98de31cbf6ec7730",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/q3_mapping.json",
+        "experiments/q3/pool_12/q3_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q1_v2/v2_09_q23_staging/qubo_c5_q3_pool_12/q3_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q2/pool_07/ising_mapping.json",
+      "bytes": 491,
+      "sha256": "b9ea69a85f920861ba579c50524f3ef3e06d2236b72160e3de3e49d22e1ab313",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/ising_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q2/pool_07/ising_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q2/pool_07/q2_mapping.json",
+      "bytes": 17357,
+      "sha256": "dc6763bcd1b5d4b602ce28700f92e9e95e116acad7fbfb4ddb6f167ee32e0379",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/q2_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q2/pool_07/q2_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q2/pool_07/resource_cost.csv",
+      "bytes": 1039,
+      "sha256": "4524d6a080939a1549198025fd52fa17ec9c9d0dd0b45c558cd3bf8df58eee5d",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/resource_cost.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q2/pool_07/resource_cost.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q2/pool_07/solver_summary.json",
+      "bytes": 3648,
+      "sha256": "9a6d7d0319e44acd40e1b14ce5d495959b88f7a9a31cf5e1d1531b856669a323",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/solver_summary.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q2/pool_07/solver_summary.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q2/pool_11/ising_mapping.json",
+      "bytes": 490,
+      "sha256": "da9967db45c3e29af79d4d5f511a55148a86e6e6d19fdbebb4bfbba1b9670fa7",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/ising_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q2/pool_11/ising_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q2/pool_11/q2_mapping.json",
+      "bytes": 17491,
+      "sha256": "e66e72383c40ecd9fb2d63f3cee316efd456c229fad9ce90a02aefa0cd211207",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/q2_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q2/pool_11/q2_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q2/pool_11/resource_cost.csv",
+      "bytes": 1037,
+      "sha256": "f597378d5aa9aabf9a9823b21672dad8081345ce4f6df640bf95425bedefc9f9",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/resource_cost.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q2/pool_11/resource_cost.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q2/pool_11/solver_summary.json",
+      "bytes": 3164,
+      "sha256": "ee5d356e70f89ae3fa3ee92ad548105b7be31ac7a581c334bd09acc809a4f52a",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/solver_summary.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q2/pool_11/solver_summary.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/ising_mapping.json",
+      "bytes": 98,
+      "sha256": "200699ea666ec020f115cc4df37b121734a448e5134de4cd269ac788d8f3617d",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/ising_mapping.json",
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/ising_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/ising_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/certificate.json",
+      "bytes": 2483,
+      "sha256": "82ceec447eb1264c6a52be6e7570d7075b1ee5192baa99c4946bf0630467dc6a",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/certificate.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/certificate.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q3/pool_08/ising_mapping.json",
+      "bytes": 490,
+      "sha256": "a3a4ad5e9332680bcdf517e485642e8c5ec011f3cb698a30c93c074bcf9041e2",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/ising_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q3/pool_08/ising_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q3/pool_08/resource_cost.csv",
+      "bytes": 795,
+      "sha256": "c98dcf002cb8d915b1b03d084d42964805999ae509edc17fef52f1fe13bb6200",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/resource_cost.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q3/pool_08/resource_cost.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q3/pool_08/solver_summary.json",
+      "bytes": 2952,
+      "sha256": "1cdcf0d16c3bafe66909f77b0789bba8a8bc37c4945462b8a4ac7332ba0d5af0",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/solver_summary.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q3/pool_08/solver_summary.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q3/pool_12/ising_mapping.json",
+      "bytes": 492,
+      "sha256": "32298a31ded7855c66cabfbe621fac53369ed4b31a808e77f145530185086cff",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_12/ising_mapping.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q3/pool_12/ising_mapping.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q3/pool_12/resource_cost.csv",
+      "bytes": 795,
+      "sha256": "597e06f50ad234cc2c85354d1079ab8c6e006e795ecbbb8ff5dc4a957c5233fa",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_12/resource_cost.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q3/pool_12/resource_cost.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/q3/pool_12/solver_summary.json",
+      "bytes": 2951,
+      "sha256": "2a2576ed77675acc2d58e10c0c71a0a2bac030e6811ae9203d50d35f46bba5a1",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_12/solver_summary.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/q3/pool_12/solver_summary.json"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/v2_1/02_feature_marginal_contribution/controlled_3split_metrics.csv",
+      "bytes": 167286,
+      "sha256": "05cae1d1023bd24abaa4c6a36994757a5c5ac857abb7cc3798a372252e8115c9",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/v2_1/02_feature_marginal_contribution/controlled_3split_metrics.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/v2_1/02_feature_marginal_contribution/controlled_3split_metrics.csv"
+    },
+    {
+      "path": "04_Experiment_Results/experiments/v2_1/FAILED_EXPERIMENTS.md",
+      "bytes": 6057,
+      "sha256": "11cfa3bde8874d12c6a88d7c5215c6df9d7826d2c9c83185dec1cb0c34042ac4",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/v2_1/FAILED_EXPERIMENTS.md"
+      ],
+      "previous_archive_path": "04_Experiment_Results/experiments/v2_1/FAILED_EXPERIMENTS.md"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/FINAL_ACCEPTANCE.md",
+      "bytes": 2050,
+      "sha256": "1f502fee334a5e3249269e21a200db353f135cea4c0dfd4bca22e50157b1f7ed",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/FINAL_ACCEPTANCE.md"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/FINAL_ACCEPTANCE.md"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/FINAL_MODEL_SPECIFICATION.md",
+      "bytes": 5000,
+      "sha256": "4818b2422cc6b34a2afa7d985073cc9c134072f000cd0ec325cc0ff1825e26aa",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/FINAL_MODEL_SPECIFICATION.md"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/FINAL_MODEL_SPECIFICATION.md"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/final_module_integration_matrix.csv",
+      "bytes": 8542,
+      "sha256": "5ee4b20f0d5b51dbb47ea1592d6d11041dc2c4f7cccf9c38281c67c2cceedaeb",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/evaluation/final_module_integration_matrix.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/final_module_integration_matrix.csv"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/formal_model_selection_evidence.json",
+      "bytes": 40509,
+      "sha256": "a9a5e8212d495944341ecc1dbaa3b882cccd2a1674a72cfc66ce2aeaf5babdf2",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/evaluation/formal_model_selection_evidence.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/formal_model_selection_evidence.json"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/nested_02_top1_cv_summary.csv",
+      "bytes": 6093,
+      "sha256": "8323550684577c4f6583e4b4f63b12d080d743282d5bc77b6d2572be1aa69bf0",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/evaluation/nested_02_top1_cv_summary.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/nested_02_top1_cv_summary.csv"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/nested_top1_and_head_diagnostics.json",
+      "bytes": 22447,
+      "sha256": "09e06010ddc549d5a83ffbea7743a07007982d6e2fde054b25cf3dc73cb066b3",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/evaluation/nested_top1_and_head_diagnostics.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/nested_top1_and_head_diagnostics.json"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/p0_conflict_reconciliation.csv",
+      "bytes": 5434,
+      "sha256": "75b2d60edb5724a20bee8c2bd72538ae4c7cc8765687cf2889c44ff88cc473c7",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/evaluation/p0_conflict_reconciliation.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/p0_conflict_reconciliation.csv"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/pool_truth_boundary.csv",
+      "bytes": 1588,
+      "sha256": "7c590ddf732376095347c1fbaa82d4ac73dba4583c5752d02905b105bb5e3017",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/evaluation/pool_truth_boundary.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/pool_truth_boundary.csv"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/q23_dependency_audit.json",
+      "bytes": 5321,
+      "sha256": "87d75aa0759b2ce93e18e5fc5ebe865460424653a2c34a00b96a72c9bdd71484",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/final_integration/Q23_DEPENDENCY_AUDIT.json",
+        "handoff/final/evaluation/q23_dependency_audit.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/q23_dependency_audit.json"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/shortlist_03_and_pools_check.json",
+      "bytes": 5084,
+      "sha256": "7edb8a66660102c08494838f53431926f0dc60c2e2cca0cdbdfa3705912c71f4",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/evaluation/shortlist_03_and_pools_check.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/shortlist_03_and_pools_check.json"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/evaluation/v1_v2_v21_final_comparison.csv",
+      "bytes": 4231,
+      "sha256": "47e0fd6356efa11f4229b7d2c4cc71eae8635edaf9164de81cc428bc53cfebf5",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/evaluation/v1_v2_v21_final_comparison.csv",
+        "handoff/final/paper/FINAL_RESULTS_TABLE.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/evaluation/v1_v2_v21_final_comparison.csv"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/provenance/V2_ELEMENT_SOURCE_AND_CONVENTION.md",
+      "bytes": 12864,
+      "sha256": "c1a8aa8552f3854c73c2f6d37ca304724609832e627c4d1b833553f47c4a6e0f",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/provenance/V2_ELEMENT_SOURCE_AND_CONVENTION.md"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/provenance/V2_ELEMENT_SOURCE_AND_CONVENTION.md"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/provenance/V2_P08_ATOMIC_RADIUS_VERIFICATION.md",
+      "bytes": 11919,
+      "sha256": "9c3d95bca7c9418290f6034ea08e2265bfea3a737e17a6f5165043272eae7980",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/provenance/V2_P08_ATOMIC_RADIUS_VERIFICATION.md"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/provenance/V2_P08_ATOMIC_RADIUS_VERIFICATION.md"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/quantum/q2_summary.json",
+      "bytes": 2523,
+      "sha256": "17f4b102e0736949f989c871787198e45bf118279d79f1a556d378a44475beb5",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/quantum/q2_summary.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/quantum/q2_summary.json"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv",
+      "bytes": 1314,
+      "sha256": "c5ccdd148da394146854dfd4d90ba7724bb128c1f6a84124279ace5844dc09a4",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/quantum/q3_rank_fidelity_benchmark.csv",
+      "bytes": 1567,
+      "sha256": "3268f178d3e61a174766b944682bd8b39e72d00871cf9f8c5ce059e1cabc7934",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/quantum/q3_rank_fidelity_benchmark.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/quantum/q3_rank_fidelity_benchmark.csv"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/quantum/q3_v22_matrix_catalog.csv",
+      "bytes": 3485,
+      "sha256": "fe1a3757278de316a355ff80a4028f77090f21e4eec7a872cbbb4cd30523c22c",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/quantum/q3_v22_matrix_catalog.csv"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/quantum/q3_v22_matrix_catalog.csv"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/uncertainty/conformal_02_validation.json",
+      "bytes": 8476,
+      "sha256": "aa0ce01746e86c5aa9618638b3b66eee880f8e5343be77668d5dc83385f74b65",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/uncertainty/conformal_02_validation.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/uncertainty/conformal_02_validation.json"
+    },
+    {
+      "path": "04_Experiment_Results/handoff/final/uncertainty/independent_conformal_audit.json",
+      "bytes": 6678,
+      "sha256": "9c2f65228d60516d6bd5e09a1f16df9dc30c1ab00b8378840441a4f2ae6eee81",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/uncertainty/independent_conformal_audit.json"
+      ],
+      "previous_archive_path": "04_Experiment_Results/handoff/final/uncertainty/independent_conformal_audit.json"
+    },
+    {
+      "path": "05_Validation_and_Audit/appendix/excerpts/ising_map.txt",
+      "bytes": 639,
+      "sha256": "23d678afdf1755ce68e57db1a250603657b577697a636116f6cebbc431f69b02",
+      "kind": "appendix_source_excerpt",
+      "repo_paths": [],
+      "program_id": "S36"
+    },
+    {
+      "path": "05_Validation_and_Audit/appendix/excerpts/q1_predict.txt",
+      "bytes": 1400,
+      "sha256": "fe91d186b09831ebf2c7bcf96764c5b2d6b84a2b90316fc62b41bfef193a7978",
+      "kind": "appendix_source_excerpt",
+      "repo_paths": [],
+      "program_id": "S33"
+    },
+    {
+      "path": "05_Validation_and_Audit/appendix/excerpts/q2_cost.txt",
+      "bytes": 407,
+      "sha256": "6fb2229104176a44466c48789687abafc566eb8d560a2731d7e8af3af252d941",
+      "kind": "appendix_source_excerpt",
+      "repo_paths": [],
+      "program_id": "S35"
+    },
+    {
+      "path": "05_Validation_and_Audit/appendix/excerpts/q3_certify.txt",
+      "bytes": 1659,
+      "sha256": "1b98487f45b18a848f21b9b8d506a9cd2728fae941e95fc02c8b732e32064496",
+      "kind": "appendix_source_excerpt",
+      "repo_paths": [],
+      "program_id": "S40"
+    },
+    {
+      "path": "05_Validation_and_Audit/appendix/excerpts/q3_decode.txt",
+      "bytes": 600,
+      "sha256": "ecfa9931ff2ce3b561ea78598c38711ce2733eef5d0683a3b7f37751ccfc3232",
+      "kind": "appendix_source_excerpt",
+      "repo_paths": [],
+      "program_id": "S40"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/phase1/REPORT.md",
+      "bytes": 7895,
+      "sha256": "6b354d2b5e4ba12b8081062900836baf2d2415c43b1fcc281187b653d7b35c51",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/phase1/REPORT.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/phase1/REPORT.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/q1_label_audit.json",
+      "bytes": 6149,
+      "sha256": "ffbe5565bebe00f6d95fee3fb7526a53548525fbc475320c007d518c3964e205",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/q1_label_audit.json"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/q1_label_audit.json"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/replay_v1.txt",
+      "bytes": 169,
+      "sha256": "3798fe6b5071662d77e728d446c0e4795e68797179293e93d178a02ab6be180b",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/replay_v1.txt"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/replay_v1.txt"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/reviews/PRE_PAPER_SCIENTIFIC_CORRECTION_REPORT.md",
+      "bytes": 9041,
+      "sha256": "ccd67de1a41606186919e64942ee6214f5f1de2a7abd3d0eeb4e6d548835b805",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/reviews/PRE_PAPER_SCIENTIFIC_CORRECTION_REPORT.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/reviews/PRE_PAPER_SCIENTIFIC_CORRECTION_REPORT.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/reviews/V2_Q1_model_feature_review_20261129.json",
+      "bytes": 19515,
+      "sha256": "06141a6b042a9da10df68886a0299e0b579e82e3d7c253ad59114319a835db02",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/reviews/V2_Q1_model_feature_review_20261129.json"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/reviews/V2_Q1_model_feature_review_20261129.json"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/CROSS_CHECK_VS_FIRST_REPLAY.md",
+      "bytes": 2742,
+      "sha256": "6a1e8c908b50f154e1e45450a75a0758e7538c4953a38c3f820c8ce9efd33512",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/reviews/windows_prediction_replay/CROSS_CHECK_VS_FIRST_REPLAY.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/CROSS_CHECK_VS_FIRST_REPLAY.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/FROZEN_ASSET_SHA256_AUDIT.json",
+      "bytes": 8332,
+      "sha256": "490370aeef41a491fc2d80343cfa65148b566c494250754bb6c67d633b77dee1",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/reviews/windows_prediction_replay/FROZEN_ASSET_SHA256_AUDIT.json"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/FROZEN_ASSET_SHA256_AUDIT.json"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/README.md",
+      "bytes": 3262,
+      "sha256": "7d7a79d6c74bfba264a356b262a604a3114f29be21721273777270f34cc7a3c7",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/reviews/windows_prediction_replay/README.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/README.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/requirements-replay.txt",
+      "bytes": 175,
+      "sha256": "f72f738650904194d9bef2b1863ce7d2e4440d74aa490f2a61db2f0474d56fdc",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/reviews/windows_prediction_replay/requirements-replay.txt"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/requirements-replay.txt"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/windows_replay_report.md",
+      "bytes": 3814,
+      "sha256": "2c56bcc333fd20a661567065d8d6be035b634b34075807094c4fdee46a3cf4c7",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/reviews/windows_prediction_replay/windows_replay_report.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/windows_replay_report.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/windows_replay_result.json",
+      "bytes": 8674,
+      "sha256": "1e7d6fefd9dd4347d843dd5ac653f24600345b59bd251c29ca881cc74db68c75",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/reviews/windows_prediction_replay/windows_replay_result.json"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/reviews/windows_prediction_replay/windows_replay_result.json"
+    },
+    {
+      "path": "05_Validation_and_Audit/audit/v12_replay.txt",
+      "bytes": 687,
+      "sha256": "62573aa4ec936d9717815df9cc1d803c55ee9daaffb2d04679b43cfb11520dbc",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "audit/v12_replay.txt"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/audit/v12_replay.txt"
+    },
+    {
+      "path": "05_Validation_and_Audit/handoff/final/paper/FINAL_PAPER_HANDOFF.md",
+      "bytes": 9568,
+      "sha256": "45639e894c08cd947519827b6bef15037aa5909db4cea4443e9b5e6685fa3aa4",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/paper/FINAL_PAPER_HANDOFF.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/handoff/final/paper/FINAL_PAPER_HANDOFF.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/handoff/final/paper/LIMITATIONS.md",
+      "bytes": 2642,
+      "sha256": "cb5fb8728e434a7793fb2863670107a83d586aaf938fe4e80e45bfaf30b39f0a",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/paper/LIMITATIONS.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/handoff/final/paper/LIMITATIONS.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/handoff/final/paper/MATHEMATICAL_FORMULAS.md",
+      "bytes": 7742,
+      "sha256": "8e8beac23f531f711343a1f9f245227eff3b19e4cad42c4a238d0da902398338",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/paper/MATHEMATICAL_FORMULAS.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/handoff/final/paper/MATHEMATICAL_FORMULAS.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/handoff/final/paper/PAPER_EVIDENCE_INDEX.md",
+      "bytes": 4892,
+      "sha256": "ea9a426378d16326e20aa1363d89455b9cf7b747e5864a5c652390697d6b16f2",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/paper/PAPER_EVIDENCE_INDEX.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/handoff/final/paper/PAPER_EVIDENCE_INDEX.md"
+    },
+    {
+      "path": "05_Validation_and_Audit/handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md",
+      "bytes": 4453,
+      "sha256": "88062224ecd0f0be5df05de1b1253aa6fd1ec1bc9db07bb50957990f9bb44346",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md"
+      ],
+      "previous_archive_path": "05_Validation_and_Audit/handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/hardware_jobs.json",
+      "bytes": 3624,
+      "sha256": "0adbd733ecf6cac44f64bae942592d94232be613fad35fbc70d8194962db15ed",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/hardware_jobs.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/hardware_jobs.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/checkpoints/apmcm_d_v2_q2_07_9ca4295209af0cadb70590b15d7d1e7d_results.pkl",
+      "bytes": 8553,
+      "sha256": "81983a1e0fd4a0a83ae5dff23c5c2d5b4a59977de4e228b1833268efdcc5e468",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/spqc_hardware/checkpoints/apmcm_d_v2_q2_07_9ca4295209af0cadb70590b15d7d1e7d_results.pkl"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/checkpoints/apmcm_d_v2_q2_07_9ca4295209af0cadb70590b15d7d1e7d_results.pkl"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/decoded_spqc_samples.csv",
+      "bytes": 679,
+      "sha256": "2efe78af3a75dbb9b249e393e51c268610cd6394343734e17bc2a641cc1e3146",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/spqc_hardware/decoded_spqc_samples.csv"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/decoded_spqc_samples.csv"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/latest_poll.json",
+      "bytes": 904,
+      "sha256": "5c801037d83ac901753709d599cf3de1f091317e04ae01042bb702882f26297e",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/spqc_hardware/latest_poll.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/latest_poll.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/raw_reported_energies.npy",
+      "bytes": 208,
+      "sha256": "21ac262a96ad296a6824577c5b2478205b79a98bc576a662081cfabd4ebed3e5",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/spqc_hardware/raw_reported_energies.npy"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/raw_reported_energies.npy"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/raw_spins.npy",
+      "bytes": 8528,
+      "sha256": "13eeedcbddd77d46e65957702304401239e614098cdc82df83174fc5ff1ef544",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/spqc_hardware/raw_spins.npy"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/raw_spins.npy"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/spqc_summary.json",
+      "bytes": 1682,
+      "sha256": "efd767760834ced6af0611c5e461a54c1bbedb8f3b1cb63db36c721c940d03f1",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/spqc_hardware/spqc_summary.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/spqc_summary.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/submission_record.json",
+      "bytes": 1883,
+      "sha256": "476fbb0d2425594e6dad51dfb000eaee2ee75cc3bc23bc2f6d359ef0689b4bcd",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/spqc_hardware/submission_record.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/submission_record.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/submit_raw.json",
+      "bytes": 529,
+      "sha256": "1a4c899887d967d908016dc8d2e5601683bc5195d15486c1da0c77d8e9108820",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/spqc_hardware/submit_raw.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_07/spqc_hardware/submit_raw.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/hardware_jobs.json",
+      "bytes": 3623,
+      "sha256": "70aa9286414c55729208496cd0f98c4e724ff55fcff979d80e8e8ea8ea9ef3b3",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/hardware_jobs.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/hardware_jobs.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/checkpoints/apmcm_d_v2_q2_11_a843c4b6ab036abfce71f8b16e9691e3_results.pkl",
+      "bytes": 8553,
+      "sha256": "394e1c3545cb786b84f68fd839dfcdd7518d67bb57bf42d6c7d4e754ec61183b",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/spqc_hardware/checkpoints/apmcm_d_v2_q2_11_a843c4b6ab036abfce71f8b16e9691e3_results.pkl"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/checkpoints/apmcm_d_v2_q2_11_a843c4b6ab036abfce71f8b16e9691e3_results.pkl"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/decoded_spqc_samples.csv",
+      "bytes": 710,
+      "sha256": "22fe0eafed0de636f8567f7ea498d5b593539f8fec6e38884565d1b434df6fc9",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/spqc_hardware/decoded_spqc_samples.csv"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/decoded_spqc_samples.csv"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/latest_poll.json",
+      "bytes": 904,
+      "sha256": "fbd7c1168fb864eec0925790d2b1cc345e873f6ca7893239a6051d2edbf76cd7",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/spqc_hardware/latest_poll.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/latest_poll.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/raw_reported_energies.npy",
+      "bytes": 208,
+      "sha256": "2b823515c99b51c165a0f1cf95e64056d19bb6c8171ef3cbc3f2cb08c2eb4748",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/spqc_hardware/raw_reported_energies.npy"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/raw_reported_energies.npy"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/raw_spins.npy",
+      "bytes": 8528,
+      "sha256": "fa1086ad6f31488df7bf33f04b1207c29b126821d146688af555de91aa9dd4ef",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/spqc_hardware/raw_spins.npy"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/raw_spins.npy"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/spqc_summary.json",
+      "bytes": 1682,
+      "sha256": "918b7d1fa4d5d039021358f2e4ee3fd1dbb1f5d851a2352985ef75908679d61e",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/spqc_hardware/spqc_summary.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/spqc_summary.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/submission_record.json",
+      "bytes": 1479,
+      "sha256": "04c69a10c9b8792650b214bd7825ee8846fb3b6319dfa1e91eaa6f53025a3925",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/spqc_hardware/submission_record.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/submission_record.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/submit_raw.json",
+      "bytes": 529,
+      "sha256": "5bf5024dfba7b071ef4c8d3c48cd4d1aa021b6d6ba8966aaf051ec707d45b603",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/spqc_hardware/submit_raw.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q2/pool_11/spqc_hardware/submit_raw.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/cloud_task.json",
+      "bytes": 802,
+      "sha256": "b2f40e74c97341770675fb7770418af874ce2e899f329c107caaf82f157fab94",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/cloud_task.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/cloud_task.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/checkpoints/apmcm_q3_gap16_b6_a27dc0e5e57d4182b7eb388d147a85cd_results.pkl",
+      "bytes": 16873,
+      "sha256": "706b2f9ba5c4d1af375ffbedff087cfbc0111e8d910ee1f103f616b06dd10a85",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/checkpoints/apmcm_q3_gap16_b6_a27dc0e5e57d4182b7eb388d147a85cd_results.pkl"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/checkpoints/apmcm_q3_gap16_b6_a27dc0e5e57d4182b7eb388d147a85cd_results.pkl"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/decoded_spqc_samples.csv",
+      "bytes": 897,
+      "sha256": "460100281609d415e00e746e4b7e693c586e000a805f8854ba6035ca6e3a19bb",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/decoded_spqc_samples.csv"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/decoded_spqc_samples.csv"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/latest_poll.json",
+      "bytes": 904,
+      "sha256": "d6bf90872555bfc761436c206b32804a2658344b57ac31caf0a9c2b38fa2a285",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/latest_poll.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/latest_poll.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/raw_reported_energies.npy",
+      "bytes": 208,
+      "sha256": "9b0989e145e33dd9345b21fe3d0caae78f0cf683020912df38ba9bd1865c9f70",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/raw_reported_energies.npy"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/raw_reported_energies.npy"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/raw_spins.npy",
+      "bytes": 16848,
+      "sha256": "87e400c38460d82f5df5129933855da356fab898b2c6141c5dded19fa67e41f1",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/raw_spins.npy"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/raw_spins.npy"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/spqc_summary.json",
+      "bytes": 1739,
+      "sha256": "56a3fc230df30d0ce8b3318fb2b4ce37202b71c0a38f7bb351d2f4941c1e4b28",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/spqc_summary.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/spqc_summary.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/submission_record.json",
+      "bytes": 1536,
+      "sha256": "3ed8fd92dab2756b975729402783cfe196f3b0e6ef2492679499c8d8782d2f15",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/submission_record.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/submission_record.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/submit_raw.json",
+      "bytes": 529,
+      "sha256": "7d65756fa14e18aa014ca5865443943c839252d7c1547d6077bbcc5121b05ab6",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/submit_raw.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/submit_raw.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/spqc_hardware/decoded_spqc_samples.csv",
+      "bytes": 800,
+      "sha256": "80cdc08ce9c894473d3d67a0fb8266df899828ddce8598bb2c14ca2482dea3d1",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/spqc_hardware/decoded_spqc_samples.csv"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/spqc_hardware/decoded_spqc_samples.csv"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/spqc_hardware/spqc_summary.json",
+      "bytes": 1739,
+      "sha256": "7976c83a55d2886c8c9f6775ed29530b34d6dd630146667621b0624a76ebffc2",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/spqc_hardware/spqc_summary.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/spqc_hardware/spqc_summary.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/hardware_jobs.json",
+      "bytes": 3177,
+      "sha256": "386f17f689a5a263ed069b835c02b7955cf5939a2b3ef2c2f4a0fba7864bfc11",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/hardware_jobs.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/hardware_jobs.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/checkpoints/apmcm_d_v2_q3_08_454a253c644fc1e90cde2094f4c3bc77_results.pkl",
+      "bytes": 16873,
+      "sha256": "9c41a327ae22b94cf0456607159939318c4f9f1d5a4c3a203aa856eb1b213af8",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/spqc_hardware/checkpoints/apmcm_d_v2_q3_08_454a253c644fc1e90cde2094f4c3bc77_results.pkl"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/checkpoints/apmcm_d_v2_q3_08_454a253c644fc1e90cde2094f4c3bc77_results.pkl"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/decoded_spqc_samples.csv",
+      "bytes": 656,
+      "sha256": "401fd43c1dd9fdd86ea8b19086eca31046d9bd8e5990cb078895b3fa29d95666",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/spqc_hardware/decoded_spqc_samples.csv"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/decoded_spqc_samples.csv"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/latest_poll.json",
+      "bytes": 902,
+      "sha256": "1576841d951d69e33709a3944c2c7045a3b49d88be04da457ec10689f477d95b",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/spqc_hardware/latest_poll.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/latest_poll.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/raw_reported_energies.npy",
+      "bytes": 208,
+      "sha256": "1f9f3753b3529a8d32c4ce321f4849ceff930f036324c3c333cd208bb1726bcd",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/spqc_hardware/raw_reported_energies.npy"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/raw_reported_energies.npy"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/raw_spins.npy",
+      "bytes": 16848,
+      "sha256": "c20abd8e6ec0152a9cfa28e2a71b1857643fe8a2ac33a3f4beffd9947cf58c5c",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/spqc_hardware/raw_spins.npy"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/raw_spins.npy"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/spqc_summary.json",
+      "bytes": 1272,
+      "sha256": "266700995b6604e5d61258925c04495e75ede540da6cfe0b624586845b818a26",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/spqc_hardware/spqc_summary.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/spqc_summary.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/submission_record.json",
+      "bytes": 1476,
+      "sha256": "0c5cc1c888c82ffccdc740c0a3d435aef9494af639419b8792329889da7adbd6",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/spqc_hardware/submission_record.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/submission_record.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/submit_raw.json",
+      "bytes": 529,
+      "sha256": "f4a2442424b760e4e1904db8911443a1f7e590b8f310f375e3bc41ebf3f9f3b1",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/spqc_hardware/submit_raw.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/experiments/q3/pool_08/spqc_hardware/submit_raw.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/handoff/final/quantum/q3_primary_spqc_summary.json",
+      "bytes": 2415,
+      "sha256": "2d723a0c64bec4c53a71a7cefe6610c5f987b28804b43c5644d7994f7df21bda",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/quantum/q3_primary_spqc_summary.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/handoff/final/quantum/q3_primary_spqc_summary.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/handoff/final/quantum/spqc_hardware_ledger.csv",
+      "bytes": 3633,
+      "sha256": "cb7422fe147808f1617f6f01124bb3d36f655161e6e9354507eb7c3f8790fe69",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/quantum/spqc_hardware_ledger.csv"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/handoff/final/quantum/spqc_hardware_ledger.csv"
+    },
+    {
+      "path": "06_Hardware_Evidence/handoff/final/quantum/spqc_hardware_proposal_v22.json",
+      "bytes": 1719,
+      "sha256": "c08d9d164f418b26f425c9cbf2ef2c81d801830677cd5ad8a08867dfdd648e22",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/quantum/spqc_hardware_proposal_v22.json"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/handoff/final/quantum/spqc_hardware_proposal_v22.json"
+    },
+    {
+      "path": "06_Hardware_Evidence/handoff/final/quantum/timing_and_cost_breakdown.csv",
+      "bytes": 3810,
+      "sha256": "f41c4f36b8071b9658a399a78faff7c9d00094ef850d157dcdefc440afffdc26",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/quantum/timing_and_cost_breakdown.csv"
+      ],
+      "previous_archive_path": "06_Hardware_Evidence/handoff/final/quantum/timing_and_cost_breakdown.csv"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/experiments/q2/pool_07/run_manifest.json",
+      "bytes": 3753,
+      "sha256": "ea7e6e2500e87eff3e28be2a93988301af6234b701cad10c0688ca10428ade08",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_07/run_manifest.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/experiments/q2/pool_07/run_manifest.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/experiments/q2/pool_11/run_manifest.json",
+      "bytes": 3885,
+      "sha256": "443b13c381f9e2bcfb9258c977c3613fb2661ca0fdea66c5653621bed9641a72",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q2/pool_11/run_manifest.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/experiments/q2/pool_11/run_manifest.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/experiments/q3/pool_08/run_manifest.json",
+      "bytes": 3838,
+      "sha256": "238b7da61b65acd692b627075808cfa8536fb9d7edfd76e2ffeef85c1d5995ec",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_08/run_manifest.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/experiments/q3/pool_08/run_manifest.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/experiments/q3/pool_12/run_manifest.json",
+      "bytes": 3425,
+      "sha256": "0c918ff30f0fc323c02a2ce614ee1ccf84d228c842c9bbaad47a7c7e2373154d",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "experiments/q3/pool_12/run_manifest.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/experiments/q3/pool_12/run_manifest.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/handoff/final/FINAL_MANIFEST.json",
+      "bytes": 5663,
+      "sha256": "8ba9cf623045051f77b453e2431a2c036e73a38956c184407844b670f3373210",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/FINAL_MANIFEST.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/handoff/final/FINAL_MANIFEST.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/handoff/final/OUTPUT_HASHES.json",
+      "bytes": 5180,
+      "sha256": "23d7696cf3e27ea6d115cff3c95e440f25f06ed03c6a4e3a04be4b1a70494593",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/OUTPUT_HASHES.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/handoff/final/OUTPUT_HASHES.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/handoff/final/provenance/element_provenance.json",
+      "bytes": 4408,
+      "sha256": "a335476096701e52895d3d324bb63ad09b437fa20066e6d0dc76a44293aac2e3",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/provenance/element_provenance.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/handoff/final/provenance/element_provenance.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/handoff/final/reproducibility/ENVIRONMENT.md",
+      "bytes": 1095,
+      "sha256": "da7ef44e2ee713bc13a1f841e8407cb82a7002a900805016334f90595621d288",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/reproducibility/ENVIRONMENT.md"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/handoff/final/reproducibility/ENVIRONMENT.md"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/handoff/v2/manifest.json",
+      "bytes": 46714,
+      "sha256": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/v2/manifest.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/handoff/v2/manifest.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/handoff/v2/output_hashes.json",
+      "bytes": 1825,
+      "sha256": "76afee6037031c70fb0e97287fde8777aa456ca32ea6e5bc4723c8735b561abc",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/v2/output_hashes.json"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/handoff/v2/output_hashes.json"
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/requirements-baseline.txt",
+      "bytes": 82,
+      "sha256": "957fbe9fd5a34d3ea5d6f651d08baf1fa30a35a87494ce382201af11660208a5",
+      "kind": "dependency_lock",
+      "repo_paths": [
+        "requirements-baseline.txt"
+      ]
+    },
+    {
+      "path": "07_Configuration_and_Dependencies/third_party/MENDELEEV_DATA_LICENSE.txt",
+      "bytes": 1070,
+      "sha256": "bcbc87d5f4ce66074a3a51d84a44df0de94d0f1a4cc794e4c17bc497b226e5eb",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "third_party/MENDELEEV_DATA_LICENSE.txt"
+      ],
+      "previous_archive_path": "07_Configuration_and_Dependencies/third_party/MENDELEEV_DATA_LICENSE.txt"
+    },
+    {
+      "path": "08_Reproduction_Guide/DATA_CONTRACT.md",
+      "bytes": 4874,
+      "sha256": "57bd630227b0f9903c2ac019d9e7474a0d96b5ae70519d368108b370e7c0d11b",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "DATA_CONTRACT.md"
+      ],
+      "previous_archive_path": "08_Reproduction_Guide/DATA_CONTRACT.md"
+    },
+    {
+      "path": "08_Reproduction_Guide/DECISIONS.md",
+      "bytes": 10237,
+      "sha256": "213c94b3aca29e82cbdb717f8a0128424ee8338c0c8d1c9ea53a17e923421656",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "DECISIONS.md"
+      ],
+      "previous_archive_path": "08_Reproduction_Guide/DECISIONS.md"
+    },
+    {
+      "path": "08_Reproduction_Guide/EXPERIMENT_LOG.md",
+      "bytes": 19449,
+      "sha256": "6c18d0ae6350dbfeb44afa4448030abe8c5387f462d535a7069529ace3f7c75f",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "EXPERIMENT_LOG.md"
+      ],
+      "previous_archive_path": "08_Reproduction_Guide/EXPERIMENT_LOG.md"
+    },
+    {
+      "path": "08_Reproduction_Guide/handoff/final/README.md",
+      "bytes": 2336,
+      "sha256": "674c52e57397654340b66fc888c9a94f74df6951b0b29d3d368806c28755e169",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/README.md"
+      ],
+      "previous_archive_path": "08_Reproduction_Guide/handoff/final/README.md"
+    },
+    {
+      "path": "09_04_Predictions/q1_holdout_predictions.csv",
+      "bytes": 256795,
+      "sha256": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/predictions/q1_holdout_predictions.csv"
+      ],
+      "previous_archive_path": "09_04_Predictions/q1_holdout_predictions.csv"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6463,
+      "sha256": "7bfe8b2a9773766c69648f9b66066e62465d8d027479cf644d2f129cb67e8aac",
+      "kind": "submission_readme",
+      "repo_paths": []
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 83284,
+      "sha256": "1a7ab61f3eb3d256b88b3c8e462d36d7a5444c6127f17f06b55f06a76f8a2720",
+      "kind": "appendix_program_manifest",
+      "repo_paths": []
+    },
+    {
+      "path": "audit/baseline_check.py",
+      "bytes": 7084,
+      "sha256": "b41d8d8b073b487f7b4d23ab0c2b955218fbae64697ca59d0ef5c6a97f157175",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/baseline_check.py",
+      "program_id": "S01"
+    },
+    {
+      "path": "audit/init_check.py",
+      "bytes": 10453,
+      "sha256": "b89207cbbb1774cb1780b99eee65d272571a434c8b2a9c336f3f3ad9ca017cde",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/init_check.py",
+      "program_id": "S02"
+    },
+    {
+      "path": "audit/reviews/scripts/verify_final_data_compliance.py",
+      "bytes": 6387,
+      "sha256": "c72e9e75ddd9130a3221435b854be6fe2211c0af22190f0fa368302c7a53b9da",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/reviews/scripts/verify_final_data_compliance.py",
+      "program_id": "S03"
+    },
+    {
+      "path": "audit/reviews/scripts/verify_q1_model_features.py",
+      "bytes": 9844,
+      "sha256": "5e88f1269e5f8074e1239f9a2cb394c6455e7403142c543ddec48055804d3051",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/reviews/scripts/verify_q1_model_features.py",
+      "program_id": "S04"
+    },
+    {
+      "path": "audit/reviews/scripts/verify_q2_model_solver.py",
+      "bytes": 4477,
+      "sha256": "e1a5e259bbaac36a175b5c7b1bf15ebc2bc73145112f99be8bc787f30eeafa57",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/reviews/scripts/verify_q2_model_solver.py",
+      "program_id": "S63"
+    },
+    {
+      "path": "audit/reviews/scripts/verify_q3_energy_consistency.py",
+      "bytes": 21386,
+      "sha256": "a9cb9ddf8d9871e9c5a2dc09200c51fb202bcf8085c86e059ce73fd994aa884f",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/reviews/scripts/verify_q3_energy_consistency.py",
+      "program_id": "S05"
+    },
+    {
+      "path": "audit/reviews/scripts/verify_q3_summary_correction.py",
+      "bytes": 1443,
+      "sha256": "9812702b227ff6cef203a3b4587e7fd28ca2e7a3be7d97d585eb45d3df586cee",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/reviews/scripts/verify_q3_summary_correction.py",
+      "program_id": "S64"
+    },
+    {
+      "path": "audit/reviews/scripts/verify_v22_fix_acceptance.py",
+      "bytes": 23744,
+      "sha256": "3cb301bd07cd4bfd8a8cb6dea36a72a7fead3aad84ee729128670da1a72548d7",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/reviews/scripts/verify_v22_fix_acceptance.py",
+      "program_id": "S06"
+    },
+    {
+      "path": "audit/reviews/windows_prediction_replay/run_windows_replay.ps1",
+      "bytes": 4599,
+      "sha256": "d8d1f7c10f34dd7cb98306cb7bfeccf359ba1b908d6b83f155780a693ff057fd",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/reviews/windows_prediction_replay/run_windows_replay.ps1",
+      "program_id": "S66"
+    },
+    {
+      "path": "audit/reviews/windows_prediction_replay/verify_frozen_predictions.py",
+      "bytes": 18771,
+      "sha256": "e2657563b6a3b337f86b72510c723e722d64a6af93b7fc3b01a4a97e4daf2151",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/reviews/windows_prediction_replay/verify_frozen_predictions.py",
+      "program_id": "S07"
+    },
+    {
+      "path": "audit/v2_acceptance.py",
+      "bytes": 8718,
+      "sha256": "f1c152b96bc0622075f7bfc23ff90a40494665c4bce08c0e6b5bc02574f7ebba",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/audit/v2_acceptance.py",
+      "program_id": "S08"
+    },
+    {
+      "path": "experiments/q3/hardware_followup/verify_saved_results.py",
+      "bytes": 4374,
+      "sha256": "b13a5b5211146eb34a809c8123360990b9339b94f2296db2ac184b676415b71c",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/experiments/q3/hardware_followup/verify_saved_results.py",
+      "program_id": "S65"
+    },
+    {
+      "path": "handoff/final/reproducibility/REPRODUCIBILITY.md",
+      "bytes": 3264,
+      "sha256": "f21bf02adabfcc51a598c420dd77f40d5458136ba10a6e15eb36f939c3f318e0",
+      "kind": "support_evidence",
+      "repo_paths": [
+        "handoff/final/reproducibility/REPRODUCIBILITY.md"
+      ],
+      "previous_archive_path": "08_Reproduction_Guide/handoff/final/reproducibility/REPRODUCIBILITY.md"
+    },
+    {
+      "path": "paper_v2/figures/source/build_figures.py",
+      "bytes": 2624,
+      "sha256": "c852d29bbb374962a9156f6901fe6253ab6f664fddd2c38ed7ebbeb3ad3a80a7",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/paper_v2/figures/source/build_figures.py",
+      "program_id": "S09"
+    },
+    {
+      "path": "paper_v2/figures/source/common.py",
+      "bytes": 2834,
+      "sha256": "c34e031bd8bf0c63e999e0d5b14df45a4c32b04f99fdd526f96eaa95b9fffeee",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/paper_v2/figures/source/common.py",
+      "program_id": "S10"
+    },
+    {
+      "path": "paper_v2/figures/source/framework_and_pools.py",
+      "bytes": 7488,
+      "sha256": "5af3c70856ce79f6e2edae0216a0e5c1aad7ee04278be3ab6d758b5fdc3e16b8",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/paper_v2/figures/source/framework_and_pools.py",
+      "program_id": "S11"
+    },
+    {
+      "path": "paper_v2/figures/source/mapping_and_hardware.py",
+      "bytes": 8904,
+      "sha256": "222859feef72f5771fd89c2ab9bb4bca1fe022d215f36dc194ad29c4b36ece5d",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/paper_v2/figures/source/mapping_and_hardware.py",
+      "program_id": "S12"
+    },
+    {
+      "path": "paper_v2/figures/source/surrogate.py",
+      "bytes": 3570,
+      "sha256": "aa6b0cddfcec54a66a41e6a75a8bfd84c7c3744901325e6a50bb3944c83475d0",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/paper_v2/figures/source/surrogate.py",
+      "program_id": "S13"
+    },
+    {
+      "path": "paper_v2/figures/source/validation_plots.py",
+      "bytes": 7316,
+      "sha256": "384e5c440236ea76e8403d195062944bc908a7f3bdbce5e2ff1a21caeea4e086",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/paper_v2/figures/source/validation_plots.py",
+      "program_id": "S14"
+    },
+    {
+      "path": "q1/baselines.py",
+      "bytes": 10356,
+      "sha256": "8a3c2208666cee0fee714215bebad4c0816c6535ae7f846732bf797c2b0667ea",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1/baselines.py",
+      "program_id": "S15"
+    },
+    {
+      "path": "q1/delivery.py",
+      "bytes": 10537,
+      "sha256": "05f22135ad9c4cfb29b5427dc67d95d848205f014e7500108ce6d17b85d73c68",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1/delivery.py",
+      "program_id": "S16"
+    },
+    {
+      "path": "q1/experiments.py",
+      "bytes": 11325,
+      "sha256": "ce5c8cbb5b457eb20ba8b220e4e8d1f1a43a3aa6bbca91b8247c64bdf3e0ba40",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1/experiments.py",
+      "program_id": "S17"
+    },
+    {
+      "path": "q1/metrics.py",
+      "bytes": 2513,
+      "sha256": "36b89bffb4d48efca3f476828aaf7c75d33408b1ad83d50e1798c7ada7dd5322",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1/metrics.py",
+      "program_id": "S18"
+    },
+    {
+      "path": "q1/surrogates.py",
+      "bytes": 6441,
+      "sha256": "06ed4cf09d00fcae8c8445c1ce9e166b7f0013254bc392af165daa84ecfed07f",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1/surrogates.py",
+      "program_id": "S19"
+    },
+    {
+      "path": "q1/v12_supplement.py",
+      "bytes": 14982,
+      "sha256": "6c9029b97b694ae030f9d0d3ac2e6dbd867d9579db0260acf4ead2d4fbb0b599",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1/v12_supplement.py",
+      "program_id": "S20"
+    },
+    {
+      "path": "q1/violation.py",
+      "bytes": 1035,
+      "sha256": "1e8b3613045719a9355430dadd86961d515cdb23fcab1eb30be64bcfac45c87d",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1/violation.py",
+      "program_id": "S21"
+    },
+    {
+      "path": "q1_v2/__init__.py",
+      "bytes": 472,
+      "sha256": "3b3ba3c8d80c5411aa5b4c526d048dcbca08b871817e3cbe809ed6324fbc59d3",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/__init__.py",
+      "program_id": "S22"
+    },
+    {
+      "path": "q1_v2/audit_q1_v2.py",
+      "bytes": 6875,
+      "sha256": "6a1cf2f0a40e9809d42fd80f963e6ff0c02b488f0a77658ea1d1e2ed565d89b4",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/audit_q1_v2.py",
+      "program_id": "S62"
+    },
+    {
+      "path": "q1_v2/delivery_v2.py",
+      "bytes": 24423,
+      "sha256": "7682a61dfbf846e3152862d91c4ed496354b1b22d03667a4fee8bb94832e1b8c",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/delivery_v2.py",
+      "program_id": "S23"
+    },
+    {
+      "path": "q1_v2/evaluation.py",
+      "bytes": 13904,
+      "sha256": "7b45d34c9e25b0ad703fef4ffccb1ea90ef0ea7df72040be03446875963240ef",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/evaluation.py",
+      "program_id": "S24"
+    },
+    {
+      "path": "q1_v2/features.py",
+      "bytes": 5134,
+      "sha256": "25de66b36fafbaacb6fab8c3141afa783d4732d4a6e5b73e6b78d8c1558f7b1b",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/features.py",
+      "program_id": "S25"
+    },
+    {
+      "path": "q1_v2/features_v2_06.py",
+      "bytes": 10361,
+      "sha256": "0bef2effe238c85ebd46578b01eac6e1c217fa6dda61c09986b0223917dab0f0",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/features_v2_06.py",
+      "program_id": "S26"
+    },
+    {
+      "path": "q1_v2/opt_harness.py",
+      "bytes": 17602,
+      "sha256": "6cef71e9b8ed87e9ea2ca96c293044a8f54c92177af87bd81d08b41455efd235",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/opt_harness.py",
+      "program_id": "S27"
+    },
+    {
+      "path": "q1_v2/publish_v2.py",
+      "bytes": 23009,
+      "sha256": "505097c6b192f79ed36382419919796790f35b65d00b57def0a52626d96716ce",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/publish_v2.py",
+      "program_id": "S28"
+    },
+    {
+      "path": "q1_v2/q23_staging.py",
+      "bytes": 19815,
+      "sha256": "710afdd8830feab59b98e74b23ade46ba380c7b1e81104f5732dd07d70442dc5",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/q23_staging.py",
+      "program_id": "S61"
+    },
+    {
+      "path": "q1_v2/run_v2_06_combo.py",
+      "bytes": 16087,
+      "sha256": "2e14b2df41d351b8deff99c9a88c0dc90e67949969c63a22aef98343a179286a",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/run_v2_06_combo.py",
+      "program_id": "S29"
+    },
+    {
+      "path": "q1_v2/run_v2_07_ensemble.py",
+      "bytes": 11536,
+      "sha256": "6866d20c5db912216aa529968bdf2c2513c0549a6e49664719c6058e9d40196c",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/run_v2_07_ensemble.py",
+      "program_id": "S30"
+    },
+    {
+      "path": "q1_v2/run_v2_08.py",
+      "bytes": 1063,
+      "sha256": "bff9a93b70c95dd8ac578fe6a9282cf2e94f671f8f54b4c8044ba5a752bdcb4a",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/run_v2_08.py",
+      "program_id": "S31"
+    },
+    {
+      "path": "q1_v2/splits.py",
+      "bytes": 4782,
+      "sha256": "95ae5ce9711d45299d13a3b53fecd1c551a46b3604a9f136e70fa7a5e27b7605",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/splits.py",
+      "program_id": "S32"
+    },
+    {
+      "path": "q1_v2/v2_08_pipeline.py",
+      "bytes": 50427,
+      "sha256": "977bafab59289ec611584d738ee1375e49977befdbbbb199f936bb7cd6c497a6",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q1_v2/v2_08_pipeline.py",
+      "program_id": "S33"
+    },
+    {
+      "path": "q2/audit.py",
+      "bytes": 8083,
+      "sha256": "1bf71daad8162ee36e5ec345229bbf6b2893e3bbed3a409f61e5ddb7d8a615b6",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q2/audit.py",
+      "program_id": "S34"
+    },
+    {
+      "path": "q2/model.py",
+      "bytes": 9237,
+      "sha256": "f65a188fc44fce038f8efab8f757a5f25b5c1078190d3655c51a4ecc225c6b5d",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q2/model.py",
+      "program_id": "S35"
+    },
+    {
+      "path": "q2/precision.py",
+      "bytes": 9526,
+      "sha256": "c442fb6166488ed0c599b828baffc49ab9501dac797c3aca7a0855b9d6e80d04",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q2/precision.py",
+      "program_id": "S36"
+    },
+    {
+      "path": "q2/run.py",
+      "bytes": 11767,
+      "sha256": "035fd9a09ad1353cca183865ee687940050d015264f89ae9d9e24b596b4579b1",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q2/run.py",
+      "program_id": "S37"
+    },
+    {
+      "path": "q3/audit.py",
+      "bytes": 7811,
+      "sha256": "7d1bad6fdbe22e494670dddaa4de3d50b4bda2f9420a41c061e261fa9640383b",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q3/audit.py",
+      "program_id": "S38"
+    },
+    {
+      "path": "q3/compare.py",
+      "bytes": 8612,
+      "sha256": "6906a4060937013db1e16aed0096a43de599cdf54a6a1f63b58ee2ae2e07ec3a",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q3/compare.py",
+      "program_id": "S39"
+    },
+    {
+      "path": "q3/followup.py",
+      "bytes": 11103,
+      "sha256": "8bfad4e494d9e07feab71ab9a31d44fbd0c500f126bde66be1b27bde465a769c",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q3/followup.py",
+      "program_id": "S40"
+    },
+    {
+      "path": "q3/model.py",
+      "bytes": 6950,
+      "sha256": "8f618a15f35ba0f8ab7673a13c6d5f5caf6a48486551bba401912788183c2ace",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q3/model.py",
+      "program_id": "S41"
+    },
+    {
+      "path": "q3/precision.py",
+      "bytes": 3999,
+      "sha256": "bb0a0fb06760d7b1d069183d326b24e5bf8dc60705a7106325a3434dd8983ce6",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q3/precision.py",
+      "program_id": "S42"
+    },
+    {
+      "path": "q3/projection.py",
+      "bytes": 8902,
+      "sha256": "a32c09b636a9e8df1b8b320319a1746260ce85bfa76e19da6e0817a851ebd84f",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q3/projection.py",
+      "program_id": "S43"
+    },
+    {
+      "path": "q3/run.py",
+      "bytes": 9224,
+      "sha256": "b5499539d74be01fa50d8c30f402281f4fcf90a5f2e26329ad7fd203ae5704bc",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/q3/run.py",
+      "program_id": "S44"
+    },
+    {
+      "path": "spqc/__init__.py",
+      "bytes": 93,
+      "sha256": "c9432c3cd5039128f33fc3faa14e8d50e21f006ae9c62dfdad01039ec995aa3c",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/spqc/__init__.py",
+      "program_id": "S45"
+    },
+    {
+      "path": "spqc/q3_followup.py",
+      "bytes": 3824,
+      "sha256": "6fc506bfa5af95e41d925da33c5d1a38281f9fd19f37dddb800242a88a09e627",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/spqc/q3_followup.py",
+      "program_id": "S46"
+    },
+    {
+      "path": "spqc/spqc_runner.py",
+      "bytes": 35444,
+      "sha256": "d8562cd0548a850ab86acdb25308beda4b35e6fd7a98449c8129ba9cec6c0336",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/spqc/spqc_runner.py",
+      "program_id": "S47"
+    },
+    {
+      "path": "spqc/sync_v2_spqc.py",
+      "bytes": 10699,
+      "sha256": "4a05b7f2c3b491e753dff6f4e396d46cac9f93d2c1aedc1b21cc2d3e3b9bd6ea",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/spqc/sync_v2_spqc.py",
+      "program_id": "S67"
+    },
+    {
+      "path": "tests/test_pre_paper_scientific_scope.py",
+      "bytes": 4477,
+      "sha256": "8a50def6581453b548d8ea49a17a86d3f29267f1628bea4a4263c7a993439f95",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/tests/test_pre_paper_scientific_scope.py",
+      "program_id": "S69"
+    },
+    {
+      "path": "tests/test_v22_spqc_claims.py",
+      "bytes": 7366,
+      "sha256": "f899b58c47941984a67571fbbba719a0e2ed4a16501e41ae91ce09cc7ddf0424",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/tests/test_v22_spqc_claims.py",
+      "program_id": "S70"
+    },
+    {
+      "path": "v2_1/__init__.py",
+      "bytes": 436,
+      "sha256": "a17dc1f97bf931592b7da6b48215a9c47ff08a2d24f0b6c7ffb27d6948ec4db9",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_1/__init__.py",
+      "program_id": "S48"
+    },
+    {
+      "path": "v2_1/track1_track2_cache.py",
+      "bytes": 24696,
+      "sha256": "ae01a6413ac2066029e303dc879fb7e5839259c396cf2362fe87064e417bdd30",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_1/track1_track2_cache.py",
+      "program_id": "S49"
+    },
+    {
+      "path": "v2_1/track3_advanced_opt.py",
+      "bytes": 12970,
+      "sha256": "257836268b3003cea0e4c648749ee0efdd5eebf53e44467d1e9cf97ece0744ac",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_1/track3_advanced_opt.py",
+      "program_id": "S50"
+    },
+    {
+      "path": "v2_1/track3_quantum_audit.py",
+      "bytes": 25137,
+      "sha256": "bc9ddb1484286c8c1a9fab51fd640df40cd8d080ff25be85b8e9206e23ed138e",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_1/track3_quantum_audit.py",
+      "program_id": "S51"
+    },
+    {
+      "path": "v2_2/__init__.py",
+      "bytes": 477,
+      "sha256": "c4b94bc0c22c3c85d2ece22721bab91dd5c228b57dcbe455f809a0e27a029b92",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/__init__.py",
+      "program_id": "S52"
+    },
+    {
+      "path": "v2_2/build_final_handoff.py",
+      "bytes": 18028,
+      "sha256": "650feb6ccb5c2c76a84a969af8bdea0f3c054ead0cc8bf748946eb5984624899",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/build_final_handoff.py",
+      "program_id": "S53"
+    },
+    {
+      "path": "v2_2/final_acceptance.py",
+      "bytes": 8876,
+      "sha256": "0f27089b9299adbf38f368079071ca876685989c46496f339cb00d2f68274b9b",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/final_acceptance.py",
+      "program_id": "S54"
+    },
+    {
+      "path": "v2_2/generate_ledgers.py",
+      "bytes": 12698,
+      "sha256": "42edf2e4bbb8fe2dbf42cca348e07e062bf68055eb35f852cf6b6ca5abea7685",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/generate_ledgers.py",
+      "program_id": "S55"
+    },
+    {
+      "path": "v2_2/kaiwu_precheck_v22.py",
+      "bytes": 3861,
+      "sha256": "a88669fe2013751bce9667b1864813accc32a3fa3a4dd22dd9397b00f882c969",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/kaiwu_precheck_v22.py",
+      "program_id": "S68"
+    },
+    {
+      "path": "v2_2/kaiwu_q3_fair_benchmark.py",
+      "bytes": 6216,
+      "sha256": "72d18ffbd90bd17aa7f3acf0882b2af733d8bad4e1c3832e42210df9f9de782b",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/kaiwu_q3_fair_benchmark.py",
+      "program_id": "S56"
+    },
+    {
+      "path": "v2_2/run_model_and_uncertainty_audit.py",
+      "bytes": 29517,
+      "sha256": "7f69a8bb8c986b576165d33f473e7c2f474b85f0692fc0f86ae88501800746c8",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/run_model_and_uncertainty_audit.py",
+      "program_id": "S57"
+    },
+    {
+      "path": "v2_2/run_nested_top1_and_conformal.py",
+      "bytes": 27092,
+      "sha256": "3d4d27a51012d3c22fef04217a1453b4d13760e4c9c35b8131adb3e61c86fada",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/run_nested_top1_and_conformal.py",
+      "program_id": "S58"
+    },
+    {
+      "path": "v2_2/run_q3_prelocked_and_blind12.py",
+      "bytes": 16040,
+      "sha256": "b433e1620d91f7f4b51974cd1bd80148a11513bc858fd4dcbcb1caf7a1d6b4f0",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/run_q3_prelocked_and_blind12.py",
+      "program_id": "S59"
+    },
+    {
+      "path": "v2_2/run_quantum_and_p0_audit.py",
+      "bytes": 28373,
+      "sha256": "243d18a4607f25d1e6e24f05f4921f61fb3a1dc0b2dbd813cbbd38f61bff7cac",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/run_quantum_and_p0_audit.py",
+      "program_id": "S60"
+    },
+    {
+      "path": "v2_2/test_final_integration.py",
+      "bytes": 12592,
+      "sha256": "eafc867f51d417fcb2baa5ba892ad9cdc039fee24d8df641ed5f7c76495d6955",
+      "kind": "appendix_exact_path_alias",
+      "repo_paths": [],
+      "alias_of": "01_Source_Code/v2_2/test_final_integration.py",
+      "program_id": "S71"
+    }
+  ]
+}
