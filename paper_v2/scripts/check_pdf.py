@@ -14,6 +14,10 @@ A4_HEIGHT_PT = 841.890
 TOLERANCE_PT = 1.0
 BODY_HEADER = re.compile(r"\bPage\s*(\d+)\s*of\s*(\d+)\b")
 FONT_FILES = ("/FontFile", "/FontFile2", "/FontFile3")
+TOC_ENTRY = re.compile(
+    r"^\\contentsline \{(?:section|subsection|subsubsection)\}.*\}\{(\d+)\}\{([^}]+)\}",
+    re.MULTILINE,
+)
 
 
 def is_embedded(font) -> bool:
@@ -58,6 +62,7 @@ def inspect_fonts(resources, seen: set[int]):
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("pdf", type=Path)
+    parser.add_argument("--toc", type=Path, help="Validate clickable contents links against the LaTeX TOC")
     args = parser.parse_args()
 
     try:
@@ -107,6 +112,30 @@ def main() -> int:
                 errors.append(f"PDF page {body_start + position}: expected Page {position} of {body_length}")
             if not re.search(r"Team\s*#\s*apmcm26312030", extracted[body_start + position - 1]):
                 errors.append(f"PDF page {body_start + position}: missing team header")
+
+    if args.toc is not None and body_start is not None:
+        if not args.toc.is_file():
+            errors.append(f"could not open the LaTeX TOC: {args.toc}")
+        else:
+            entries = TOC_ENTRY.findall(args.toc.read_text(encoding="utf-8"))
+            if not entries:
+                errors.append("no numbered contents entries found")
+            destinations = reader.named_destinations
+            linked = set()
+            for page in reader.pages[1:body_start]:
+                for item in page.get("/Annots", []):
+                    action = item.get_object().get("/A")
+                    if action is not None and action.get_object().get("/S") == "/GoTo":
+                        linked.add(str(action.get_object().get("/D")))
+            for number, target in entries:
+                destination = destinations.get(target)
+                expected = body_start + int(number)
+                if destination is None or target not in linked:
+                    errors.append(f"missing clickable contents link: {target}")
+                elif reader.get_destination_page_number(destination) + 1 != expected:
+                    errors.append(f"contents link {target} does not land on PDF page {expected}")
+            if entries and not errors:
+                print(f"PASS: all {len(entries)} contents links match their printed page numbers")
 
     if errors:
         for error in errors:

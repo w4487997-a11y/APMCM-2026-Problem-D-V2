@@ -41,11 +41,12 @@ The historical Pool 12 floating check recorded a maximum SDK-versus-direct Ising
 \subsection{Execution and cost}
 \subsubsection{Local SA and SPQC workflow}
 % Evidence: handoff/final/quantum/spqc_hardware_ledger.csv, task_order 1 through 4.
+% Evidence: handoff/final/paper/FINAL_PAPER_HANDOFF.md, device and version provenance.
 % Evidence: handoff/final/quantum/q2_summary.json, 07 and 11.
 % Evidence: handoff/final/quantum/q3_primary_spqc_summary.json, v2_followup_spqc_primary.
-Local simulated annealing (SA) runs on the archived matrices are recorded separately from SPQC submissions. The SDK checks precision, submits the hardware task and retrieves spin vectors. On return, we decode the relative spins, check each one-hot block and the pool mask, and recompute the Ising energy. A proxy hit is a legal decoded state matching the classically enumerated proxy optimum.
+Local simulated annealing (SA) runs on the archived matrices are recorded separately from SPQC submissions. The Kaiwu SDK checks precision, submits hardware tasks and retrieves spin vectors. On return, we decode the relative spins, check each one-hot block and the pool mask, and recompute the Ising energy. A proxy hit is a legal decoded state matching the classically enumerated proxy optimum.
 
-Figure~\ref{fig:hardware-workflow} summarizes the four archived SPQC tasks. The Q2 Pool 07 and Pool 11 tasks each yielded one legal sample and one proxy hit out of ten. The Q3 baseline on Pool 08 yielded zero legal samples out of ten. Device models and platform task IDs for these first three submissions were unreported by the SDK. The fourth task, gap16, is documented on SPQC-550. It returned one batch of ten vectors. Pool 08 admits seven of these and Pool 12 admits four. Both masks admit the same sample at index 0, which decodes to candidate 13153 at energy $-17796$.
+Figure~\ref{fig:hardware-workflow} summarizes the four archived SPQC tasks. The Q2 Pool 07 and Pool 11 tasks each yielded one legal sample and one proxy hit out of ten. The Q3 baseline on Pool 08 yielded zero legal samples out of ten. Kaiwu SDK 1.4.3 did not report device models or platform task IDs for those first three submissions. The fourth task, gap16, is documented on SPQC-550. It returned one batch of ten vectors. Pool 08 admits seven of these and Pool 12 admits four. Both masks admit the same sample at index 0, which decodes to candidate 13153 at energy $-17796$.
 
 \begin{figure}[htbp]
   \centering

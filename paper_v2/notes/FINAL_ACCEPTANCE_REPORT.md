@@ -14,16 +14,16 @@ P7 的 342 页版本在附录逐一打印了 60 个 Python 模块。最终工程
 | References | 24–25 | 2 |
 | 总计 | 1–25 | 25 |
 
-- 正文第 1 页对应物理第 4 页。References 页眉延续阿拉伯编号 21–22。Summary Sheet 单独一页，队号和题号与页眉及 PDF 元数据一致。目录条目及 PDF 锚点核对完成。
+- 正文第 1 页对应物理第 4 页。References 页眉延续阿拉伯编号 21–22。Summary Sheet 单独一页，队号和题号与页眉及 PDF 元数据一致。目录打印页码与 64 个 PDF 点击目标逐项核对一致。
 - 使用 XeLaTeX 和 BibTeX。A4 每页 595.28 × 841.89 PDF pt。正文和标题使用实际嵌入的 Times New Roman，正文 12 TeX pt，一级、二级、三级标题 16、14、12 TeX pt。数学使用嵌入的 TeX Gyre Termes Math，原图内嵌 Bitstream Vera 共保留原字形。页面与导入图形合计六个字体资源均嵌入。
 - 逐页渲染 25 页。8 个公式、7 幅图、3 个表的编号及交叉引用通过。编译日志无不可解析错误、未定义引用、缺字、Overfull 或 Underfull 报告。页面无空白页、内容越界或孤立标题。保留 22 条学术候选书目及 16 条实际学术引用，另列 Codex 和 ChatGPT 两条披露书目。
 - 页宽、字号及层级以实际提供的 Word 模板核对。团队标识使用当届授权队号。论文 PDF 的作者字段为空，外传文件排除已签署的 Control Sheet。
 
 ## 当届规范核对
 
-- 当届英文格式规范第 1 页规定论文正文最多 25 页，并规定 Summary Sheet 和目录的安排。原件没有进一步说明 References 是否计入正文上限。本稿正文 20 页，正文连书目 22 页，物理总数 25，三个口径均在 25 内。2026 格式包内英文规范 SHA-256 为 `fd4171d3d379893351f267c2b1f78a4d347a4fe92767af765b7897ea63ef6fc5`。[2026 格式通知](https://m.saikr.com/contest/notice_detail/50844)
+- 当届英文格式规范第 1 页规定论文正文最多 25 页，并规定 Summary Sheet 和目录的安排，并说明附录没有页数上限。原件未说明 References 是否计入正文上限。本稿正文 20 页，正文连书目 22 页，物理总数 25，三个口径均在 25 内。2026 格式包内英文规范 SHA-256 为 `fd4171d3d379893351f267c2b1f78a4d347a4fe92767af765b7897ea63ef6fc5`。[2026 格式通知](https://m.saikr.com/contest/notice_detail/50844)
 - 2026 当届英文格式规范第 2 页要求包含软件名称，并在采用源码时将全部源码列入附录。按本次明确指示，纸面正文保留软件、方法、参数及复现路径，完整源码只在独立 ZIP 中。单交 ZIP 能否替代附录需要组委会确认，因此版面和页数通过不等于满足该项格式条款。[2026 格式通知](https://m.saikr.com/contest/notice_detail/50844) [2026 提交通知](https://m.saikr.com/contest/notice_detail/50843)
-- 正式论文文件名为 `Dapmcm26312030.pdf`。支撑材料用 `Dapmcm26312030fj.zip`，依据公开提交通知的题号、队号及 `fj` 命名方式。是否存在独立预测文件槽位及额外字段，从实际平台核验。Control Sheet 据用户已签收，本轮未见签收原件。上传范围不包含签名或成员身份资料。[2026 提交通知](https://m.saikr.com/contest/notice_detail/50843)
+- 正式论文文件名为 `Dapmcm26312030.pdf`。支撑材料用 `Dapmcm26312030fj.zip`，依据公开提交通知的题号、队号及 `fj` 命名方式。D 题题面第 4 页将 04 列为提交的最终测试。专用槽位、字段和回执仍从实际平台核验。Control Sheet 据用户已签收，本轮未见签收原件。上传范围不包含签名或成员身份资料。[2026 提交通知](https://m.saikr.com/contest/notice_detail/50843)
 
 ## 科学与编辑复核
 
@@ -33,7 +33,15 @@ P7 的 342 页版本在附录逐一打印了 60 个 Python 模块。最终工程
 2. Q2 区分 104 个逻辑变量和 105 个自旋。独热、掩码、浮点和整数规则、偏置和能量证书可追溯。13153 为冻结代理在四个优化池中的最优候选，物性尚待验证。
 3. Q3 区分 208 个逻辑变量和 209 个自旋。Gap16 在已知代理最优下构造，整数能差为 16。08 和 12 的合法率来自同一批十条 SPQC 样本。严格嵌套 Top-K 主张仍为撤回状态。
 4. 历史 Pool 12 浮点误差 `1.091e-11` 与 gap16 整数回执差分开。局部 SA、真机运行及计时口径分列。测量范围不足以推出量子优势或单次硬件成本。
-5. 两份自查原件均逐项使用。英文改动优先落在摘要、引言、讨论、结论和七幅图注。16 维度合计 70 项，58 项得到证据支持，12 项待核或有条件。[英文学术自查](FINAL_EDITORIAL_REVIEW.md) [16 维度审核](FINAL_16_DIMENSION_REVIEW.md)
+5. 两份自查原件均逐项使用。英文改动优先落在摘要、引言、讨论、结论和七幅图注。16 维度合计 70 项，追加复核后 60 项得到证据支持，10 项待核或有条件。[英文学术自查](FINAL_EDITORIAL_REVIEW.md) [16 维度审核](FINAL_16_DIMENSION_REVIEW.md)
+
+## 追加论文复核
+
+- 第 3 章补上 02/03 物性值有限、有序键唯一、源行（包括零带隙和 A=B）完整保留、无标签插补或额外标签拼接，以及完整组成空间的特征有限性。第 10.1、10.4 项闭合。改动来自已归档审计。[输入审计](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/audit/phase1/REPORT.md) · [特征核验](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/audit/reviews/V2_Q1_model_feature_review_20261129.json)
+- 上一公开稿有 3 个目录链接跳到前页，新增文字后的试编译稿有 10 个。修复后 64 个链接均落到目标页，已在构建脚本加入这一校验。
+- 第 4 章合并 03 历史回放及覆盖率说明中的重复表述，消除跨页孤行。
+- 第 7 章明确 Kaiwu SDK 用于精度检查、真机提交和样本获取，并将 1.4.3 的任务标识、设备字段缺失限定在已记录的前三项任务。[正式科学交接](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/handoff/final/paper/FINAL_PAPER_HANDOFF.md)
+- 待办为源码 ZIP 替代条款的解释、04 实际提交配置和回执。历史超参数选择、SA 收敛轨迹、统一扰动和同口径成本比较目前缺少证据。支撑 ZIP 的完整复现仍依赖另行保存的授权输入与冻结权重。AI 详情核对留待另行处理。
 
 ## AI 详情和支撑材料
 
@@ -43,9 +51,9 @@ P7 的 342 页版本在附录逐一打印了 60 个 Python 模块。最终工程
 
 | 交付物 | SHA-256 |
 | --- | --- |
-| 论文 PDF | `a8aca25f14470ccb21279cefcccd2240ff6c95998e61307cd8d4862c49adace3` |
+| 论文 PDF | `9648c626ba1dbcad49620d7f8b8fa986677e139d6d02c89f69b7cd69a9d17d65` |
 | AI 详情 DOCX | `b55b1a5ebdc00e69580ef3741904cef093a7fe458c1f1defc79cdca38f71b47b` |
 | AI 详情 PDF | `fb1f93c7c4868a3e902c4c5a50b4394c1a40464f20efea51eecc7c853ef9715f` |
 | 支撑 ZIP | `7d54cd388e94b5919965da77c432e0b1a77cc651135ca202c76405d7520f1fcf` |
 
-[公开交付文件与完整 SHA-256 清单](../release/SHA256SUMS)。
+[公开交付文件与完整 SHA-256 清单](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/codex/v2-paper-final-remediation/paper_v2/release/SHA256SUMS)。

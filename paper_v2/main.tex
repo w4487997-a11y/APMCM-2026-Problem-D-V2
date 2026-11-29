@@ -2,7 +2,18 @@
 \documentclass{apmcmthesis}
 \usepackage{url}
 \usepackage[hidelinks,hypertexnames=false]{hyperref}
+\usepackage{etoolbox}
 \urlstyle{same}
+
+% Place the link target on the title line so it moves with a page break.
+\makeatletter
+\patchcmd{\ttl@select}{\ttl@Hy@saveanchor}{}{}{%
+  \PackageError{apmcm-manuscript}{Could not place the heading anchors inline}{}}
+\renewcommand*{\ttl@Hy@refstepcounter}[1]{%
+  \LinkTargetOff\refstepcounter{#1}\LinkTargetOn
+  \ttl@Hy@steplink{#1}}
+\newcommand{\manuscriptheadinganchor}{\leavevmode\ttl@Hy@saveanchor}
+\makeatother
 
 % A4 margins and heading sizes follow the supplied Word reference.
 \geometry{top=25.4mm,bottom=25.4mm,left=25mm,right=25mm,headheight=14pt}
@@ -11,11 +22,11 @@
 \linespread{1.19}
 \setlength{\parskip}{3pt plus 1pt minus 1pt}
 \titleformat{\section}
-  {\centering\normalfont\fontsize{16pt}{19pt}\selectfont\bfseries}{\Roman{section}.}{.5em}{}
+  {\centering\normalfont\fontsize{16pt}{19pt}\selectfont\bfseries}{\Roman{section}.}{.5em}{\manuscriptheadinganchor}
 \titleformat{\subsection}
-  {\normalfont\fontsize{14pt}{17pt}\selectfont\bfseries}{\thesubsection}{.5em}{}
+  {\normalfont\fontsize{14pt}{17pt}\selectfont\bfseries}{\thesubsection}{.5em}{\manuscriptheadinganchor}
 \titleformat{\subsubsection}
-  {\normalfont\normalsize\bfseries}{\thesubsubsection}{.5em}{}
+  {\normalfont\normalsize\bfseries}{\thesubsubsection}{.5em}{\manuscriptheadinganchor}
 \captionsetup{font=normalsize,labelfont=bf,justification=centering}
 \pdfstringdefDisableCommands{\def\thinspace{}\def\AIgenerated{}}
 \graphicspath{{figures/exports/}{../05_Figures/exports/}}

@@ -4,7 +4,7 @@
 
 按用户提供的 V1.3 自查 Word 原件，逐条检查 16 个维度、70 项。P7 历史基线为 52 项有充分证据、18 项有问题或待核，包括后来解决的稿件表现问题。最终稿另列核验结果。分类用于记录事实和缺口，原件没有数字评分或通过线，无法据此预测奖级。
 
-最终稿合计 **58 项有证据，12 项仍有条件或缺口**。其中第 12.1 项列为待确认，因官方英文规范第 2 页明确要求有源码时入论文附录，而此次按用户授权将完整源码独立装包。现有证据不能视为组委会接受该替代口径。其余待核包括统一扰动和收敛记录、硬件和成本可比性、人工复核、工具具体型号，以及 04 上传字段与回执。详见[最终验收报告](FINAL_ACCEPTANCE_REPORT.md)。
+最终稿复核后合计 **60 项有证据，10 项仍有条件或缺口**。§3 补充了归档中的有限性、唯一键和行保留审计，第 10.1 和 10.4 项闭合。其中第 12.1 项列为待确认，因官方英文规范第 2 页明确要求有源码时入论文附录，而此次按用户授权将完整源码独立装包。现有证据不能视为组委会接受该替代口径。其余待核包括统一扰动和收敛记录、硬件和成本可比性、人工复核、工具具体型号，以及 04 上传字段与回执。详见[最终验收报告](FINAL_ACCEPTANCE_REPORT.md)。
 
 ## 逐项核查
 
@@ -101,10 +101,10 @@
 
 | 一级维度 | 二级维度 | 核查结果 | 问题位置 | 问题简述 | 整改建议 | 最终核验 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 十 | 10.1 数据质量有可核基数 | 存在问题 | §3、P0 核验与 phase1 报告 | 行数、重合、列源和无公开真值边界详尽，缺失、非有限、重复及异常处理在正文未集中列出。 | 若篇幅允许，通过现有公开列与归档审计给一行汇总，注明适用范围。 | 待核。§3 已给公开零隙行数、来源和重合检查；正文没有统一列缺失及异常统计。 |
+| 十 | 10.1 数据质量有可核基数 | 存在问题 | §3、P0 核验与 phase1 报告 | 行数、重合、列源和无公开真值边界详尽，缺失、非有限、重复及异常处理在正文未集中列出。 | 若篇幅允许，通过现有公开列与归档审计给一行汇总，注明适用范围。 | 合格。§3 明确 02/03 的有限物性和唯一有序键，补充零隙及 A=B 保留，以及 18,928 条组成的特征有限性。 |
 | 十 | 10.2 区分真实零值和缺失 | 合格 | §2.1.2、§4.1.2 | 零带隙保留、真实带隙按符号求值、仅代理正带隙头截断。 | 保持零值的物理含义；避免推断 04 的缺失标签。 | 合格。回看最终源、正式证据和对应版面，适用前列证据。 |
 | 十 | 10.3 特征构建和探索分析 | 合格 | §3.2.2、§4.1–2 | 74 名义列/69 不同值列、分组描述及 D4 消融可追溯。P05/P07 原文访问限制有说明。 | 明确 58 维比较还变化了集成成员数。 | 合格。回看最终源、正式证据和对应版面，适用前列证据。 |
-| 十 | 10.4 行数与处理前后透明 | 存在问题 | §3.1–2 | 02/03/04、候选池、特征来源和分组清楚，未集中陈述是否删行、插补或用外部同源数据。 | 若补归档处理说明，明确 02、03 的适用范围以及推理白名单，勿把未知标签处理成可用值。 | 待核。已给公开划分和保留零隙口径；预处理变换的完整前后计数交由授权档案。 |
+| 十 | 10.4 行数与处理前后透明 | 存在问题 | §3.1–2 | 02/03/04、候选池、特征来源和分组清楚，未集中陈述是否删行、插补或用外部同源数据。 | 若补归档处理说明，明确 02、03 的适用范围以及推理白名单，勿把未知标签处理成可用值。 | 合格。§3 给出各拟合行数、保留全部对应源行、无标签插补或外来标签拼接，并说明推理用组成特征。 |
 
 ### 维度十一：参考文献与 AI 工具列示
 
@@ -164,6 +164,6 @@
 
 P7 旧稿的 342 页以及 FINAL 的计页、变更和未决项见 [最终验收报告](FINAL_ACCEPTANCE_REPORT.md)。团队和平台待确认事项见[提交清单](FINAL_SUBMISSION_CHECKLIST.md)。
 
-科学证据取自 [正式公式](../../handoff/final/paper/MATHEMATICAL_FORMULAS.md)、[真值与池角色](../../handoff/final/evaluation/pool_truth_boundary.csv)、[Q2/Q3 依赖审计](../../handoff/final/evaluation/q23_dependency_audit.json)、[逐切分误差](../../experiments/v2_1/02_feature_marginal_contribution/controlled_3split_metrics.csv)、[Q3 保序](../../handoff/final/quantum/q3_rank_fidelity_benchmark.csv)与[时间成本记录](../../handoff/final/quantum/timing_and_cost_breakdown.csv)。
+科学证据取自 [正式公式](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/handoff/final/paper/MATHEMATICAL_FORMULAS.md)、[真值与池角色](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/handoff/final/evaluation/pool_truth_boundary.csv)、[Q2/Q3 依赖审计](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/handoff/final/evaluation/q23_dependency_audit.json)、[逐切分误差](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/experiments/v2_1/02_feature_marginal_contribution/controlled_3split_metrics.csv)、[Q3 保序](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/handoff/final/quantum/q3_rank_fidelity_benchmark.csv)与[时间成本记录](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/handoff/final/quantum/timing_and_cost_breakdown.csv)。
 
-官方要求和适用范围依据 [英文提交规范原件](../../writing_assets/v1_transfer/latex_template/official_template/official_submission_specifications.pdf)、[当届提交说明](https://m.saikr.com/contest/notice_detail/50843)及[AI 使用规定](https://m.saikr.com/contest/notice_detail/50212)。
+官方要求和适用范围依据 [英文提交规范原件](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/55017b64119a330fd423ccdc83e7dfbf1ba63ef5/writing_assets/v1_transfer/latex_template/official_template/official_submission_specifications.pdf)、[当届提交说明](https://m.saikr.com/contest/notice_detail/50843)及[AI 使用规定](https://m.saikr.com/contest/notice_detail/50212)。

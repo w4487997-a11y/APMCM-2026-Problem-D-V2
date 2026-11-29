@@ -41,4 +41,4 @@ if grep -Ei '(^! |Fatal error|Emergency stop|Undefined control sequence|Warning:
   exit 1
 fi
 
-"$python_command" scripts/check_pdf.py "$build_dir/$job_name.pdf"
+"$python_command" scripts/check_pdf.py "$build_dir/$job_name.pdf" --toc "$build_dir/$job_name.toc"
