@@ -16,9 +16,9 @@
 | **数学公式、边界与局限** | [MATHEMATICAL_FORMULAS.md](handoff/final/paper/MATHEMATICAL_FORMULAS.md) · [SCIENTIFIC_CLAIMS_REGISTER.md](handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md) · [LIMITATIONS.md](handoff/final/paper/LIMITATIONS.md) · [PAPER_EVIDENCE_INDEX.md](handoff/final/paper/PAPER_EVIDENCE_INDEX.md) | 精确违约度公式 `H(d)=[max(0,d)/0.5]^2`、`7.84`、合规红线与局限性 |
 | **唯一正式主模型与权重** | [FINAL_MODEL_SPECIFICATION.md](handoff/final/FINAL_MODEL_SPECIFICATION.md) · [FINAL_MANIFEST.json](handoff/final/FINAL_MANIFEST.json) · [OUTPUT_HASHES.json](handoff/final/OUTPUT_HASHES.json) | `PlanC_C5__bag5` (74 维 5 种子 `mf=0.85`: [Q1](handoff/v2/models/q1_v2_final.joblib) / [Q2-Q3](handoff/v2/models/q23_v2_final.joblib)) + 零外数备选 [B2](handoff/v2/models/q1_v2_backup_b2.joblib) |
 | **官方 10 列候选预测** | [handoff/final/predictions/](handoff/final/predictions/) (`04`、`07`、`11`、`08`、`12` 与总表) | 与冻结 `handoff/v2/` 逐字节 SHA-256 一致（重放误差 `0.0`） |
-| **嵌套 Top-1 CV 与真值边界** | [nested_02_top1_cv_summary.csv](handoff/final/evaluation/nested_02_top1_cv_summary.csv) · [nested_top1_and_head_diagnostics.json](handoff/final/evaluation/nested_top1_and_head_diagnostics.json) · [shortlist_03_and_pools_check.json](handoff/final/evaluation/shortlist_03_and_pools_check.json) · [pool_truth_boundary.csv](handoff/final/evaluation/pool_truth_boundary.csv) | `02` 嵌套 15 折 `Shortlist` Top-1 后悔 `-23.4%` (`Top-50` 零退化)、头级诊断与 `07/08` 真值重合披露 |
+| **Top-1历史诊断与真值边界** | [nested_02_top1_cv_summary.csv](handoff/final/evaluation/nested_02_top1_cv_summary.csv) · [nested_top1_and_head_diagnostics.json](handoff/final/evaluation/nested_top1_and_head_diagnostics.json) · [shortlist_03_and_pools_check.json](handoff/final/evaluation/shortlist_03_and_pools_check.json) · [pool_truth_boundary.csv](handoff/final/evaluation/pool_truth_boundary.csv) | 原“严格嵌套Top-1改善”因外折信息泄漏已撤回；原数值仅作无效历史记录，正式主排序仍为`V_hat` |
 | **OOF 诊断与独立 Split Conformal** | [conformal_02_validation.json](handoff/final/uncertainty/conformal_02_validation.json) · [independent_conformal_audit.json](handoff/final/uncertainty/independent_conformal_audit.json) · [handoff/final/uncertainty/](handoff/final/uncertainty/) | 区分 `02` 经验 OOF 诊断（`89.99%`）与独立 `fit->cal->eval`（`90.13%` / `89.75%`），全 5 池共识 `13153 LaTiO2N` 第 1 |
-| **Q2/Q3 量子实证、保序与账本** | [spqc_hardware_ledger.csv](handoff/final/quantum/spqc_hardware_ledger.csv) · [timing_and_cost_breakdown.csv](handoff/final/quantum/timing_and_cost_breakdown.csv) · [q3_rank_fidelity_benchmark.csv](handoff/final/quantum/q3_rank_fidelity_benchmark.csv) · [q3_kaiwu_fair_budget_benchmark.csv](handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv) | 4 项 SPQC 真机全账本、`prelocked_L3_phys` (`top25=0.84, 18.30% SA`) 与 `blind12_independent_gap8` (`27.86% SA, 2 hits`) |
+| **Q2/Q3 量子实证、保序与账本** | [spqc_hardware_ledger.csv](handoff/final/quantum/spqc_hardware_ledger.csv) · [timing_and_cost_breakdown.csv](handoff/final/quantum/timing_and_cost_breakdown.csv) · [q3_rank_fidelity_benchmark.csv](handoff/final/quantum/q3_rank_fidelity_benchmark.csv) · [q3_kaiwu_fair_budget_benchmark.csv](handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv) | 4项SPQC真机任务；`prelocked_L3_phys`为Pool-08观察后的阈值敏感性，`blind12...`为掩码隔离但oracle-informed，二者仅本地SA |
 | **闭合元素表与溯源文档** | [handoff/final/provenance/](handoff/final/provenance/) | 仓内自包含 56 元素物性表、`element_provenance.json`、来源约定与 P08 核验 |
 | **复现指南与版本变更** | [REPRODUCIBILITY.md](handoff/final/reproducibility/REPRODUCIBILITY.md) · [PROJECT_STATUS.md](PROJECT_STATUS.md) · [CHANGELOG.md](CHANGELOG.md) | 端到端脚本与版本演进记录 |
 
@@ -43,7 +43,7 @@ $py = '..\apmcmdq1\.venv-q1\Scripts\python.exe'  # 或任意满足 requirements 
 & $py -B -m unittest discover -s experiments/q1_v2/tests -p "test_*.py"
 
 # 4. Kaiwu SDK 8-bit 精度与公平预算 SA 验证（仅本地，零真机消费）
-$kwPy = 'C:\Users\diana\Desktop\Kaiwu_Precheck\.venv\Scripts\python.exe'
+$kwPy = $env:KAIWU_PYTHON  # optional local SDK interpreter; no repository-pinned absolute path
 & $kwPy -B v2_2\kaiwu_precheck_v22.py
 & $kwPy -B v2_2\kaiwu_q3_fair_benchmark.py
 ```

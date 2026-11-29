@@ -25,13 +25,13 @@
     "uncertainty_signal": "v_std_5 (5-seed member V_hat standard deviation inside PlanC_C5__bag5)",
     "conformal_empirical_diagnostic": "02 5-fold OOF normalized split conformal diagnostic (89.99% marginal, 81.23% V_true<5)",
     "conformal_independent_audit": "uncertainty/independent_conformal_audit.json (strict disjoint fit->cal->eval 02 mean=90.13%, 02+03 holdout=89.75%)",
-    "dual_ranking_policy": "Official V_hat is PRIMARY; Shortlist Top-K rerank (nested 02 Top-1 regret -23.4%), UCB & q80 are AUXILIARY guards"
+    "dual_ranking_policy": "Official V_hat is PRIMARY; archived shortlist/UCB/q80 results are auxiliary diagnostics. The former strict-nested Top-1 improvement claim is INVALID_FOR_STRICT_NESTED_CLAIMS and withdrawn."
   },
   "quantum_primary_evidence": {
     "q2_07_spqc": "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510)",
     "q2_11_spqc": "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238)",
     "q3_08_12_spqc": "apmcm_q3_gap16_b6 (7/10 legal 08 & 4/10 legal 12, both hitting 13153 @ -17796, 9.464 ms)",
-    "q3_prelocked_and_blind12_sa": "prelocked_L3_phys (top25=0.84, 698/3814 legal, 1 hit) & blind12_independent_gap8 (1070/3840 legal, 2 hits)",
+    "q3_prelocked_and_blind12_sa": "LOCAL_SA_ONLY: post-hoc fixed-threshold prelocked_L3_phys (top25=0.84, 698/3814 legal, 1 hit); mask-isolated oracle-informed blind12_independent_gap8 (1070/3840 legal, 2 hits)",
     "spqc_tasks_submitted_in_v22": 0
   },
   "v2_manifest_sha256": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",

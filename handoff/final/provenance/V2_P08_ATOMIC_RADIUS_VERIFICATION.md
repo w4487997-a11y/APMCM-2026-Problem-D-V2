@@ -11,8 +11,8 @@
 | **原始论文（2016）** | Martin Rahm, Roald Hoffmann, N. W. Ashcroft, *"Atomic and Ionic Radii of Elements 1–96"*, *Chemistry – A European Journal*, **2016**, 22(41), 14625–14632（DOI: `10.1002/chem.201602949`） |
 | **官方勘误（2017）** | Martin Rahm, Roald Hoffmann, N. W. Ashcroft, *"Corrigendum: Atomic and Ionic Radii of Elements 1–96"*, *Chemistry – A European Journal*, **2017**, 23(16), 4017（DOI: `10.1002/chem.201700610`；已由 `AstraZeneca/kallisto` 与作者原表共同佐证） |
 | **第一手数据来源** | `https://rahmlab.com/wp-content/uploads/2026/07/rahm-hoffmann-ashcroft-atomic-and-ionic-radii.xlsx`（第一作者 Rahm Lab 官方发布完整电子表） |
-| **本地缓存副本（只读审计缓存）** | [rahm-hoffmann-ashcroft-atomic-and-ionic-radii.xlsx](file:///c:/Users/diana/Desktop/APMCM_D_Q1/independent_audit/scratch/rahm-hoffmann-ashcroft-atomic-and-ionic-radii.xlsx)（文件大小 `17,777` bytes；`SHA-256 = 7ed72b847c0e12d8140754b7dd9018265260c61020cef7d37512d7a502826bd7`） |
-| **合并输出与校验脚本** | [V2_ELEMENT_PROPERTIES_CANDIDATE.csv](file:///c:/Users/diana/Desktop/APMCM_D_Q1/independent_audit/V2_ELEMENT_PROPERTIES_CANDIDATE.csv) / [verify_element_table.py](file:///c:/Users/diana/Desktop/APMCM_D_Q1/independent_audit/verify_element_table.py) |
+| **历史只读审计缓存** | 原Excel缓存未纳入最终handoff；已记录大小`17,777` bytes及SHA-256 `7ed72b847c0e12d8140754b7dd9018265260c61020cef7d37512d7a502826bd7`，可由上列作者官网重新取得。 |
+| **仓内合并输出** | [V2_ELEMENT_PROPERTIES_CANDIDATE.csv](V2_ELEMENT_PROPERTIES_CANDIDATE.csv)；历史校验脚本未纳入最终handoff。 |
 | **覆盖率（56 元素）** | **56 / 56 (100%)**，零缺失、零插值、零混合拼接 |
 
 ---
@@ -39,7 +39,7 @@
 | `Th` | `2.89` | `2.88 Å` | 否 | 不在 56 元素集中 |
 | `Np` | `2.80` | `2.81 Å` | 否 | 不在 56 元素集中 |
 
-> **关键交叉验证**：将 Rahmlab 原始 Excel 表的全部 `56` 个中性原子数值（转换为 $\text{pm}$）与 `lmmentel/mendeleev-data` 仓库 [mendeleev_elements.csv](file:///c:/Users/diana/Desktop/APMCM_D_Q1/independent_audit/scratch/mendeleev_elements.csv) 中的 `atomic_radius_rahm` 列进行逐元素自动比对，结果为 **`0` 处差异（56/56 完全吻合，且同样已含 2017 年 5 项勘误更新）**；同时直接暴露了此前在部分二手科普网页摘要中出现的“Li ≈ 155 pm / 平均 ~310–315 pm”为错误或误引。
+> **关键交叉验证**：历史审计将Rahmlab原始Excel的56个中性原子数值与`lmmentel/mendeleev-data`的`atomic_radius_rahm`列逐元素比对，记录为`0`处差异（56/56，含2017年5项勘误）；外部缓存文件未随最终handoff复制。
 
 ---
 
@@ -91,7 +91,7 @@
 | **`Sr`** | A/B | `2.79` | **`279`** | 第一手已核实 | **`Bi`** | A/B | `2.50` | **`250`** | 第一手已核实 |
 
 ### 2. `X` 基团（7 种）按化学计量加权聚合后之 Rahm 半径统计特征
-经 [verify_element_table.py](file:///c:/Users/diana/Desktop/APMCM_D_Q1/independent_audit/verify_element_table.py) 计算，即使仅使用 `(mean, std)` 二阶计量统计量，结合 `P05–P08` 时 7 种阴离子组 `X` **零碰撞**；`P08` 单独对应的 7 类 `X` 化学计量均值与标准差如下：
+历史校验计算表明，即使仅使用`(mean, std)`二阶计量统计量，结合`P05–P08`时7种阴离子组`X`零碰撞；`P08`统计如下：
 
 | `X` 基团 | `mean (pm)` | `std (pm)` | 物理区分趋势 |
 | :---: | :---: | :---: | :--- |

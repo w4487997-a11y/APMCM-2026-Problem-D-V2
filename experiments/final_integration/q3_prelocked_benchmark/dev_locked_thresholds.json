@@ -20,5 +20,5 @@
     0.2518478085026178,
     1.4178113515935193
   ],
-  "note": "Thresholds locked purely from 02+03 or prior physical tolerances BEFORE inspecting Pool 08 or Pool 12."
+  "note": "rule_L3_devq uses in-sample 02+03 predictions, not OOF values. The 0.02 physical threshold was evaluated after Pool 08 tail behavior had been observed, so phys rules are post-hoc fixed-threshold sensitivity encodings, not independently pre-registered rules."
 }

@@ -1,0 +1,374 @@
+{
+  "audit_status": "COMPLETE_READ_ONLY",
+  "audit_date": "2026-11-29",
+  "repository": "/Users/ile/Desktop/APMCM2026/APMCM-2026-Problem-D-V2",
+  "audit_branch": "codex/v22-audit-and-fixes",
+  "audit_git_commit": "803a83274f87c0f8ec50cc45d97819ed68575978",
+  "scope": "V2.2 round-2 Q1 PlanC_C5__bag5 model, 74-feature construction, leakage boundaries, uncertainty evidence, and Q2/Q3 handoff",
+  "independent_script": "audit/reviews/scripts/verify_q1_model_features.py",
+  "actions_not_performed": [
+    "No source, data, matrix, model, prediction, or existing result was modified",
+    "No model was retrained",
+    "No full experiment or test suite was run",
+    "No candidate pool was rescored",
+    "No commit, push, fetch, or other remote Git operation was performed"
+  ],
+  "files_checked": [
+    "2026 APMCM Problem D/date/README_数据集说明.md",
+    "2026 APMCM Problem D/date/02_castelli_train.csv",
+    "2026 APMCM Problem D/date/03_castelli_val.csv",
+    "2026 APMCM Problem D/date/04_castelli_test_holdout.csv",
+    "q1/surrogates.py",
+    "q1/metrics.py",
+    "q1_v2/features.py",
+    "q1_v2/features_v2_06.py",
+    "q1_v2/opt_harness.py",
+    "q1_v2/run_v2_06_combo.py",
+    "q1_v2/run_v2_07_ensemble.py",
+    "q1_v2/v2_08_pipeline.py",
+    "q1_v2/delivery_v2.py",
+    "q1_v2/q23_staging.py",
+    "q1_v2/publish_v2.py",
+    "v2_2/run_model_and_uncertainty_audit.py",
+    "v2_2/run_nested_top1_and_conformal.py",
+    "experiments/q1_v2/v2_07_ensemble/experiment_config.json",
+    "experiments/q1_v2/v2_08_validation/freeze_manifest.json",
+    "experiments/q1_v2/v2_08_validation/model_comparison_03.csv",
+    "experiments/q1_v2/v2_08_validation/classifier_metrics_03.csv",
+    "experiments/q1_v2/v2_08_validation/submodel_metrics_03.csv",
+    "experiments/q1_v2/v2_09_q23_staging/candidate_pool_comparison.json",
+    "audit/data_audit.json",
+    "audit/q1_label_audit.json",
+    "audit/features_schema.json",
+    "handoff/v2/manifest.json",
+    "handoff/final/FINAL_MANIFEST.json",
+    "handoff/final/FINAL_MODEL_SPECIFICATION.md",
+    "handoff/final/evaluation/formal_model_selection_evidence.json",
+    "handoff/final/evaluation/nested_02_top1_cv_summary.csv",
+    "handoff/final/uncertainty/independent_conformal_audit.json",
+    "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+    "handoff/final/provenance/element_provenance.json",
+    "handoff/v2 and handoff/final prediction CSVs for pools 04/07/08/11/12"
+  ],
+  "feature_verification": {
+    "declared_and_constructed_feature_count": 74,
+    "composition": {
+      "categorical_A_B_X": 3,
+      "P01_to_P09_physical": 48,
+      "stoichiometry": 6,
+      "P09_valence_and_charge_proxies": 17
+    },
+    "feature_names_unique": true,
+    "feature_names_match_freeze_manifest_in_order": true,
+    "rows_independently_reconstructed": 18928,
+    "all_values_finite": true,
+    "value_range": [-9.0, 293.0],
+    "element_table_rows": 56,
+    "element_table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+    "all_symbols_for_04_07_08_11_12_covered": true,
+    "A_B_order_preserved": true,
+    "anion_stoichiometry_correct": true,
+    "A_equals_B_feature_correct": true,
+    "effective_unique_value_columns": 69,
+    "exact_duplicate_groups": [
+      [
+        "X_group_iupac_pop_std",
+        "X_outer_p_electrons_pop_std"
+      ],
+      [
+        "X_outer_s_electrons_pop_std",
+        "X_outer_d_electrons_mean",
+        "X_outer_d_electrons_pop_std",
+        "X_inner_4f_electrons_mean",
+        "X_inner_4f_electrons_pop_std"
+      ]
+    ],
+    "interpretation": "The 74-column contract is implemented correctly, but five columns are redundant in value over the complete 18,928-row composition space. The second group consists of five all-zero anion statistics. P09 charge-balance values are descriptors, not oxidation states or physical charge assignments."
+  },
+  "label_and_split_verification": {
+    "rows": {
+      "02": 11256,
+      "03": 3969,
+      "04": 3703
+    },
+    "ordered_AB_pairs": {
+      "02": 1608,
+      "03": 567,
+      "04": 529
+    },
+    "pairwise_ordered_AB_intersections": {
+      "02_03": 0,
+      "02_04": 0,
+      "03_04": 0
+    },
+    "official_V_formula_max_abs_error_from_rounded_inputs": 0.000010189444012098647,
+    "stored_penalty_sum_max_abs_error": 0.0000010000000116860974,
+    "Q1_training_splits": ["02"],
+    "Q23_training_splits": ["02", "03"],
+    "04_used_for_training_or_tuning": false,
+    "07_08_11_12_used_for_training_or_tuning": false
+  },
+  "leakage_verification": {
+    "final_C5_inputs": "A, B, X plus deterministic static element/stoichiometry descriptors",
+    "id_formula_pool_source_or_labels_used_as_features": false,
+    "preprocessor_fit_scope": "fit partition only; frozen Q1 encoder on 02 and Q23 encoder on 02+03",
+    "final_C5_uses_target_encoding": false,
+    "historical_grouped_OOF_pair_encoding": "The historical V2-06 function excludes each inner validation fold and encodes held rows from the fit partition only. It is not in final C5.",
+    "model_training_leakage_found": false,
+    "evaluation_nesting_error_found": true
+  },
+  "ensemble_and_zero_gap": {
+    "seeds": [42, 1729, 31415, 2026, 777],
+    "seeds_unique": true,
+    "heads_per_seed": ["positive", "gap_positive", "e_form", "vbm_zero", "cbm_zero", "vbm_pos", "cbm_pos"],
+    "head_averaging": "Each of seven heads is averaged across the five seeds before formal score assembly.",
+    "zero_gap_handling": "gap=0 is a real metallic class, not missing. Positive-gap regression is fitted only on gap>0 rows; zero/positive VBM and CBM heads are fitted separately.",
+    "mixing": "vbm=(1-p)*vbm_zero+p*vbm_pos and cbm=(1-p)*cbm_zero+p*cbm_pos; the gap penalty is (1-p)*7.84+p*gap_penalty(max(gap_positive,0)).",
+    "official_penalty_assembly_correct": true,
+    "03_classifier_metrics": {
+      "average_precision": 0.7931766209742135,
+      "hard_precision_at_0_5": 0.89,
+      "hard_recall_at_0_5": 0.6312056737588653,
+      "brier": 0.013771514956288132,
+      "positive_gap_regression_MAE_eV": 0.5809481967374989
+    }
+  },
+  "model_quality": {
+    "02_grouped_3split_CV_ALL": {
+      "mae": 2.1979920372334854,
+      "rmse": 4.349227106780565,
+      "spearman": 0.9525953405435064,
+      "low_V_mae": 3.7008727946435886,
+      "screening_score": 0.44,
+      "top1_true_V_mean": 1.1338062425186664,
+      "top1_true_V_max": 1.9599999999999984
+    },
+    "03_frozen_model_ALL": {
+      "mae": 2.0723828357869327,
+      "rmse": 4.23743267217772,
+      "spearman": 0.9525432169056681,
+      "low_V_mae": 3.279413178183443,
+      "top25_overlap": 0.64,
+      "top50_overlap": 0.68,
+      "screening_score": 0.66,
+      "top1_id": 1449,
+      "top1_formula": "BaAlFO2",
+      "top1_predicted_V": 0.014059153357690946,
+      "top1_true_V": 46.239999999999995
+    },
+    "interpretation": "Aggregate regression/ranking metrics are strong, but low-V Top-1 reliability is not uniformly trustworthy. The known 03 failure is removed from Q23 ranking after 03 is included in Q23 training, but analogous unseen 04 failures remain possible."
+  },
+  "conformal_verification": {
+    "fit_cal_eval_group_separated": true,
+    "normalized_residual_and_interval_formula_correct": true,
+    "02_independent_mean_overall_coverage": 0.90134994807892,
+    "02_independent_mean_V_true_lt_5_coverage": 0.8565630797773656,
+    "02_independent_mean_V_hat_lt_5_coverage": 0.8673881673881674,
+    "Q23_02plus03_overall_coverage": 0.8975369458128079,
+    "Q23_02plus03_V_true_lt_5_coverage": 0.8070175438596491,
+    "Q23_02plus03_V_hat_lt_5_coverage": 0.7560975609756098,
+    "conditional_90_percent_guarantee_supported": false,
+    "documentation_distinguishes_marginal_from_conditional": true,
+    "interpretation": "The overall marginal result is consistent with a 90% target. Low-V conditional coverage is materially lower and must not be advertised as 90%."
+  },
+  "handoff_verification": {
+    "models": {
+      "q1_v2_final.joblib": {
+        "sha256": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+        "matches_manifest": true,
+        "train_splits": ["02"]
+      },
+      "q1_v2_backup_b2.joblib": {
+        "sha256": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+        "matches_manifest": true,
+        "train_splits": ["02"]
+      },
+      "q23_v2_final.joblib": {
+        "sha256": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+        "matches_manifest": true,
+        "train_splits": ["02", "03"]
+      }
+    },
+    "prediction_pools_checked": ["04", "07", "08", "11", "12"],
+    "row_identity_alignment": true,
+    "model_version_columns_correct": true,
+    "handoff_final_and_handoff_v2_prediction_copies_byte_equal": true,
+    "mixed_model_version_found": false
+  },
+  "issues": [
+    {
+      "issue_id": "Q1-E001",
+      "priority": "P1",
+      "module": "Nested Top-1 evaluation",
+      "classification": "Confirmed Error",
+      "problem": "The artifact described as strict nested grouped CV reuses global OOF predictions. For an inner validation fold, those cached predictions were trained with the outer fold included. In addition, Shortlist Top-K membership is built once over all 02 rows, then evaluated only inside each outer/subspace subset.",
+      "evidence": [
+        "v2_2/run_nested_top1_and_conformal.py:205-206",
+        "v2_2/run_nested_top1_and_conformal.py:225-234",
+        "v2_2/run_nested_top1_and_conformal.py:255-280",
+        "v2_2/run_nested_top1_and_conformal.py:301-313",
+        "handoff/final/evaluation/nested_02_top1_cv_summary.csv",
+        "handoff/final/FINAL_MODEL_SPECIFICATION.md:31"
+      ],
+      "current_result": "The reported Shortlist_nested_selected ALL_02 mean Top-1 regret improvement 0.9896 to 0.7584 (-23.4%) is not valid strict nested-CV evidence.",
+      "impact": "Affects only auxiliary UCB/quantile/shortlist selection evidence and its documentation. It does not alter frozen model weights, formal V_hat, Q2/Q3 prediction CSVs, QUBO matrices, or hardware results.",
+      "minimum_recommendation": "In the later fix phase, regenerate the nested evaluation with each outer fold excluded from every inner model fit and compute shortlist membership inside the actual evaluation pool/subspace. Until then, withdraw the strict-nested and -23.4% claims.",
+      "retrain_or_rerun": "No final-model retraining; targeted nested-evaluation rerun required.",
+      "Q23_impact": "No direct change to current Q23 V_hat ordering; auxiliary reranking evidence only."
+    },
+    {
+      "issue_id": "Q1-R001",
+      "priority": "P1",
+      "module": "Low-V ranking reliability",
+      "classification": "Potential Risk",
+      "problem": "The frozen Q1 model's 03 all-space Top-1 is a severe false positive: BaAlFO2 is predicted at 0.01406 but has true V=46.24.",
+      "evidence": [
+        "experiments/q1_v2/v2_08_validation/model_comparison_03.csv",
+        "handoff/final/evaluation/formal_model_selection_evidence.json"
+      ],
+      "current_result": "Good aggregate metrics coexist with a catastrophic single-candidate ranking miss.",
+      "impact": "Q1 hidden-04 Top-1 and low-V candidates require independent physical validation. The known 03 case is learned by the 02+03 Q23 model and is no longer a leading Q23 candidate, but analogous unseen cases remain possible.",
+      "minimum_recommendation": "State that V_hat is a screening proxy and require property/physics verification for finalists; do not infer physical feasibility from a very small V_hat alone.",
+      "retrain_or_rerun": "No mandatory retraining established by this audit.",
+      "Q23_impact": "Reliability risk, not a version or arithmetic mismatch."
+    },
+    {
+      "issue_id": "Q1-R002",
+      "priority": "P1",
+      "module": "Conformal uncertainty",
+      "classification": "Potential Risk",
+      "problem": "Marginal coverage is near 90%, but low-V conditional coverage is materially below 90%, especially for Q23 V_hat<5 (75.61%).",
+      "evidence": [
+        "handoff/final/uncertainty/independent_conformal_audit.json",
+        "handoff/final/FINAL_MODEL_SPECIFICATION.md:27-31"
+      ],
+      "current_result": "02 overall 90.13%, V_true<5 85.66%, V_hat<5 86.74%; 02+03 overall 89.75%, V_true<5 80.70%, V_hat<5 75.61%.",
+      "impact": "Intervals cannot be used as a 90% conditional guarantee for the candidates that matter most to Q2/Q3.",
+      "minimum_recommendation": "Retain the documented marginal-only wording and publish low-V subgroup coverage beside every 90% claim.",
+      "retrain_or_rerun": "No retraining; no rerun needed for the current caveat.",
+      "Q23_impact": "Uncertainty interpretation only; ranking values unchanged."
+    },
+    {
+      "issue_id": "Q1-R003",
+      "priority": "P2",
+      "module": "Feature engineering",
+      "classification": "Potential Risk",
+      "problem": "The nominal 74-column matrix has only 69 distinct value columns across the complete composition space; five columns are exact redundancies, including five anion statistics that are all zero/equivalent.",
+      "evidence": [
+        "audit/reviews/scripts/verify_q1_model_features.py",
+        "q1_v2/features.py",
+        "experiments/q1_v2/v2_08_validation/freeze_manifest.json"
+      ],
+      "current_result": "74 names and ordering are correct; exact duplicate groups are recorded in feature_verification.",
+      "impact": "With max_features=0.85, redundant columns may mildly reweight feature-subspace sampling. Existing evidence does not show a material prediction error.",
+      "minimum_recommendation": "Document 74 nominal / 69 distinct-value columns. Consider a deduplicated ablation only in a future model-generation cycle, not during audit.",
+      "retrain_or_rerun": "No current retraining required.",
+      "Q23_impact": "Potential modeling inefficiency only."
+    },
+    {
+      "issue_id": "Q1-R004",
+      "priority": "P2",
+      "module": "Validation interpretation",
+      "classification": "Potential Risk",
+      "problem": "02 internal CV and 03 model-selection results are not an independent final generalization test.",
+      "evidence": [
+        "experiments/q1_v2/v2_08_validation/freeze_manifest.json",
+        "handoff/final/evaluation/formal_model_selection_evidence.json",
+        "v2_2/run_model_and_uncertainty_audit.py:260-278"
+      ],
+      "current_result": "The V2-08 freeze manifest says the model was locked before reading 03, while the later final evidence correctly labels 03 NON_INDEPENDENT_HISTORICAL_03_FROZEN_MODEL. No evidence of 04-label use was found.",
+      "impact": "Metrics may be optimistic if presented as independent test performance, but this is not target leakage.",
+      "minimum_recommendation": "Keep 03 labeled as model selection/historical validation and 04 as unlabeled; do not call either 02 CV or 03 an independent test.",
+      "retrain_or_rerun": "No.",
+      "Q23_impact": "Interpretation only."
+    },
+    {
+      "issue_id": "Q1-M001",
+      "priority": "P2",
+      "module": "Element property provenance",
+      "classification": "Evidence Missing",
+      "problem": "The local provenance record states that the original P05 Allred-1961 and P07 Cordero-2008 primary journal PDFs are behind paywalls; this audit could verify the locked table, checksum, coverage, and documented cross-checks, but not independently inspect those primary PDFs.",
+      "evidence": [
+        "handoff/final/provenance/element_provenance.json",
+        "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv"
+      ],
+      "current_result": "No missing or non-finite values and no symbol mapping failures were found.",
+      "impact": "Provenance assurance limitation, not evidence of a numerical mapping error.",
+      "minimum_recommendation": "Preserve the paywall disclosure and exact table hash.",
+      "retrain_or_rerun": "No.",
+      "Q23_impact": "None demonstrated."
+    },
+    {
+      "issue_id": "Q1-N001",
+      "priority": "P2",
+      "module": "Feature/data leakage",
+      "classification": "No Action Required",
+      "problem": "No target, ID, formula, pool, source, 04 label, or blind-pool leakage was found in the final C5 training path. Historical target encodings are grouped OOF and absent from final C5.",
+      "evidence": [
+        "q1_v2/v2_08_pipeline.py:206-330",
+        "q1_v2/features_v2_06.py:202-242",
+        "q1_v2/run_v2_06_combo.py:132-151"
+      ],
+      "current_result": "PASS",
+      "impact": "None",
+      "minimum_recommendation": "None",
+      "retrain_or_rerun": "No",
+      "Q23_impact": "None"
+    },
+    {
+      "issue_id": "Q1-N002",
+      "priority": "P2",
+      "module": "Ensemble and score assembly",
+      "classification": "No Action Required",
+      "problem": "The five unique seeds, seven-head averaging, zero-gap treatment, positive-gap clipping in the penalty, and official five-term score assembly are internally consistent.",
+      "evidence": [
+        "q1_v2/run_v2_07_ensemble.py:30",
+        "q1_v2/v2_08_pipeline.py:274-300",
+        "q1_v2/opt_harness.py:142-169",
+        "audit/reviews/scripts/verify_q1_model_features.py"
+      ],
+      "current_result": "PASS",
+      "impact": "None",
+      "minimum_recommendation": "None",
+      "retrain_or_rerun": "No",
+      "Q23_impact": "None"
+    },
+    {
+      "issue_id": "Q1-N003",
+      "priority": "P2",
+      "module": "Q1/Q23 model handoff",
+      "classification": "No Action Required",
+      "problem": "Q1 uses the 02-only artifact; Q2/Q3 use the 02+03 artifact. Model hashes, pool versions, row identities, and final/v2 prediction copies agree.",
+      "evidence": [
+        "handoff/v2/manifest.json",
+        "q1_v2/q23_staging.py:305-375",
+        "audit/reviews/scripts/verify_q1_model_features.py"
+      ],
+      "current_result": "PASS",
+      "impact": "None",
+      "minimum_recommendation": "None",
+      "retrain_or_rerun": "No",
+      "Q23_impact": "None"
+    }
+  ],
+  "counts": {
+    "Confirmed Error": 1,
+    "Potential Risk": 4,
+    "Evidence Missing": 1,
+    "No Action Required": 3
+  },
+  "answers": {
+    "feature_74_correct": "Yes in construction, order, finiteness, and mapping; it contains five redundant value columns, so 69 distinct-value columns.",
+    "feature_or_target_leakage": "No final-model leakage found.",
+    "OOF_target_encoding_correct": "Yes for the historical grouped-OOF implementation; it is not used by final C5.",
+    "02_03_04_usage_correct": "Yes for final model training and handoff.",
+    "five_seed_ensemble_correct": "Yes.",
+    "zero_gap_mixture_correct": "Yes, as the locked plug-in mixture definition.",
+    "validation_bias": "03 is model-selection/historical validation, not independent test; the current documentation discloses this. A separate nested auxiliary-ranking evaluation is incorrectly implemented.",
+    "conformal_interpretation": "Marginal interpretation is correct and disclosed; no 90% low-V conditional guarantee exists.",
+    "Q23_model_versions_consistent": "Yes.",
+    "substantive_retraining_required": "No final-model retraining is required by the evidence. Targeted recomputation of nested Top-1 auxiliary evidence is required."
+  },
+  "final_classification": "B",
+  "final_classification_text": "A local evaluation-computation error exists in the claimed strict nested Top-1/shortlist evidence and requires targeted recomputation. No severe training leakage, feature/label mapping error, model-version mismatch, or reason to retrain the frozen Q1/Q23 models was found."
+}

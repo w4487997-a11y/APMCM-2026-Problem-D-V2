@@ -1,7 +1,7 @@
 pool_code,role,total_rows,in_02_train,in_03_val,overlap_with_02_or_03,unlabeled_unknown_rows,contains_13153_LaTiO2N,used_for_q1_fit,used_for_q23_fit,scientific_claim_boundary
-02,Q1/Q23 Training Pool,11256,11256,0,11256,0,False,True,True,"Independent 5-fold (A,B)-grouped CV source for Q1 ablation, nested Top-1 CV, and calibration diagnostics."
+02,Q1/Q23 Training Pool,11256,11256,0,11256,0,False,True,True,"Grouped-CV source for Q1 ablation and calibration; archived Top-1 auxiliary result is invalid for strict nested claims."
 03,Historical Validation / Q23 Retrain Addition,3969,0,3969,3969,0,False,False,True,NON_INDEPENDENT_HISTORICAL_03: participated in V2 model selection; retrospective check only.
-04,Q1 Holdout Prediction Pool,3703,0,0,0,3703,True,False,False,100% unseen without public labels; surrogate predictions + empirical risk diagnostics.
+04,Q1 Holdout Prediction Pool,3703,0,0,0,3703,True,False,False,"0 exact rows overlap 02+03; 2,989/3,703 have reverse A/B related compositions, a correlation/generalization risk rather than exact label leakage; public labels unavailable."
 07,Q2 Primary Pool (NO2),2704,1608,567,2175,529,True,False,True,"2,175/2,704 rows overlap public 02+03 training labels (1,608 in 02 + 567 in 03); remaining 529 unseen = Pool 11; 13153 LaTiO2N unlabeled surrogate optimum."
 11,Q2 Blind Subset (NO2 outside 02+03),529,0,0,0,529,True,False,False,0/529 overlap with 02+03; 13153 LaTiO2N is surrogate-optimal candidate pending DFT/experimental verification.
 08,Q3 Primary Pool (O3/NO2/FO2),8112,4824,1701,6525,1587,True,False,True,"6,525/8,112 rows overlap public 02+03 training labels (4,824 in 02 + 1,701 in 03); remaining 1,587 unseen = Pool 12; 13153 LaTiO2N unlabeled surrogate optimum."

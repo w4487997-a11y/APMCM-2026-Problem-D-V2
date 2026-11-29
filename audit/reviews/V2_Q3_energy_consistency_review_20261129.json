@@ -1,0 +1,192 @@
+{
+  "audit_status": "PASS_WITH_ONE_CONFIRMED_SUMMARY_ERROR",
+  "audit_git_commit": "803a83274f87c0f8ec50cc45d97819ed68575978",
+  "audit_branch": "codex/v22-audit-and-fixes",
+  "audit_scope": "V2.2 Q3 energy consistency only",
+  "independent_script": "audit/reviews/scripts/verify_q3_energy_consistency.py",
+  "matrix_identity": {
+    "historical_baseline": {
+      "artifact": "experiments/q3/pool_08/ising_hardware_int8.csv",
+      "sha256": "3cfd67dc209b6b8273cf98d138287541d90f109c99aae393e4c8094b755bed8e",
+      "kind": "symmetric zero-diagonal integer Ising matrix",
+      "shape": [209, 209],
+      "logical_variables": 208,
+      "reference_spin_index": 208,
+      "coefficient_min": -94,
+      "coefficient_max": 3,
+      "coefficient_max_abs": 94
+    },
+    "gap16": {
+      "pool_08_artifact": "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/ising_hardware_int8.csv",
+      "pool_12_artifact": "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/ising_hardware_int8.csv",
+      "sha256": "5835ea660d4eaa6c0a109d92d3d62a5fba36a567281ae5a4e346b60155573099",
+      "pool_matrices_byte_identical": true,
+      "kind": "symmetric zero-diagonal integer Ising matrix",
+      "shape": [209, 209],
+      "logical_variables": 208,
+      "reference_spin_index": 208,
+      "coefficient_min": -110,
+      "coefficient_max": 14,
+      "coefficient_max_abs": 110
+    }
+  },
+  "qubo_verification": {
+    "artifact": "experiments/q3/pool_08/q3_qubo.npz",
+    "shape": [208, 208],
+    "dtype": "float64",
+    "storage": "upper triangular; lower triangle has zero nonzero entries",
+    "coefficient_min": -2.0,
+    "coefficient_max": 4.0,
+    "offset": 4.0,
+    "legal_candidates_checked": 8112,
+    "max_abs_legal_energy_residual": 2.220446049250313e-16,
+    "formula": "E_Q(x)=x^T Q x+offset=C(u,b)+2(sum(u)-1)^2+2(sum(b)-1)^2"
+  },
+  "ising_conversion_verification": {
+    "artifact": "experiments/q3/pool_08/ising_float.npz",
+    "shape": [209, 209],
+    "dtype": "float64",
+    "energy_formula": "E_I(s)=-s^T J s",
+    "decode_formula": "x_i=(s_i*s_ref+1)/2",
+    "recover_formula": "E_Q=E_I+bias+qubo_offset",
+    "bias": 13885.747977314644,
+    "qubo_offset": 4.0,
+    "derived_matrix_max_abs_difference": 7.105427357601002e-15,
+    "derived_bias_abs_difference": 2.1827872842550278e-11,
+    "max_abs_qubo_recovery_residual": 1.1823431123048067e-11,
+    "toy_states_checked_with_both_reference_gauges": 32,
+    "toy_max_qubo_residual": 4.440892098500626e-16,
+    "toy_max_ising_residual": 7.771561172376096e-16
+  },
+  "certified_int8_recovery": {
+    "scale": 8.0,
+    "bias": 1787.25,
+    "offset": 1.5,
+    "recover_formula": "E_matched_QUBO=E_hardware/8+bias+offset",
+    "max_abs_legal_recovery_residual": 0.0,
+    "max_abs_raw_sample_recovery_residual": 0.0
+  },
+  "historical_baseline_legal_enumeration": {
+    "legal_candidates": 8112,
+    "minimum_ising_energy": -14310,
+    "maximum_ising_energy": -14302,
+    "distinct_legal_energy_levels": 2,
+    "unique_optimum_id": 13153,
+    "unique_optimum_formula": "LaTiO2N",
+    "unique_optimum_A": "La",
+    "unique_optimum_B": "Ti",
+    "unique_optimum_X": "NO2",
+    "unique_optimum_v_hat": 0.009086168073952993,
+    "max_abs_reported_energy_residual": 0.0
+  },
+  "historical_baseline_raw_spqc": {
+    "raw_spins_path": "experiments/q3/pool_08/spqc_hardware/raw_spins.npy",
+    "raw_spins_sha256": "c20abd8e6ec0152a9cfa28e2a71b1857643fe8a2ac33a3f4beffd9947cf58c5c",
+    "shape": [10, 209],
+    "spin_values": [-1, 1],
+    "energies": [-14306, -14306, -14298, -14278, -13946, -13738, -11610, -10866, -10170, -9130],
+    "count_U": [0, 0, 0, 1, 0, 10, 24, 0, 0, 34],
+    "count_B": [1, 1, 0, 0, 4, 0, 0, 11, 12, 0],
+    "legal_samples": 0,
+    "minimum_energy": -14306,
+    "minimum_energy_sample_indices": [0, 1],
+    "minimum_sample_recovered_qubo_cost": 0.5,
+    "minimum_sample_judgment": "Correctly computed illegal missing-U state; it is 4 Ising units above, not below, the legal optimum -14310."
+  },
+  "energy_14302_trace": {
+    "root_cause_file": "v2_2/run_quantum_and_p0_audit.py",
+    "root_cause_line": 245,
+    "stored_expression": "int(-energy(b_mat, spins08).min())",
+    "stored_expression_result": -14302,
+    "correct_minimum_expression": "int((-energy(b_mat, spins08)).min())",
+    "correct_minimum_result": -14310,
+    "reason": "Unary minus was applied after taking min(s^T J s), so the expression returns the maximum Ising energy among legal states rather than the minimum.",
+    "affected_outputs": [
+      "handoff/final/quantum/q3_primary_spqc_summary.json",
+      "handoff/final/evaluation/q23_dependency_audit.json"
+    ],
+    "not_a_bias_offset_or_matrix_version_difference": true
+  },
+  "gap16_verification": {
+    "legal_enumeration_pool_08": {
+      "legal_candidates": 8112,
+      "minimum_ising_energy": -17796,
+      "maximum_ising_energy": -17780,
+      "distinct_legal_energy_levels": 2,
+      "unique_optimum_id": 13153
+    },
+    "legal_enumeration_pool_12": {
+      "legal_candidates": 1587,
+      "minimum_ising_energy": -17796,
+      "maximum_ising_energy": -17780,
+      "distinct_legal_energy_levels": 2,
+      "unique_optimum_id": 13153
+    },
+    "raw_spins_path": "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/raw_spins.npy",
+    "raw_spins_sha256": "87e400c38460d82f5df5129933855da356fab898b2c6141c5dded19fa67e41f1",
+    "raw_samples": 10,
+    "energies": [-17796, -17780, -17780, -17780, -17780, -17780, -17780, -17780, -17780, -17780],
+    "pool_08_legal_sample_indices": [0, 2, 5, 6, 7, 8, 9],
+    "pool_08_legal_samples": 7,
+    "pool_12_legal_sample_indices": [0, 5, 7, 8],
+    "pool_12_legal_samples": 4,
+    "pool_08_hit_indices": [0],
+    "pool_12_hit_indices": [0],
+    "same_hardware_batch": true,
+    "same_hit_sample": true,
+    "max_reported_energy_residual": 0.0,
+    "duplicate_task_judgment": "One SPQC task evaluated with two legal masks, not two independent hardware submissions."
+  },
+  "disputed_energy_judgments": {
+    "-14310": "Confirmed correct legal global minimum of the historical baseline int8 Ising matrix.",
+    "-14306": "Confirmed exact energy of two returned illegal samples; the first has count_U=0 and count_B=1.",
+    "-14302": "Confirmed incorrect when labeled opt_ising_energy; it is the non-optimal legal tier and was produced by a min/sign parenthesization bug."
+  },
+  "issues": [
+    {
+      "issue_id": "Q3-E001",
+      "priority": "P1",
+      "module": "Q3",
+      "classification": "Confirmed Error",
+      "problem": "Historical baseline opt_ising_energy is written as -14302 instead of -14310.",
+      "evidence": [
+        "v2_2/run_quantum_and_p0_audit.py:245",
+        "handoff/final/quantum/q3_primary_spqc_summary.json:18",
+        "handoff/final/evaluation/q23_dependency_audit.json:106",
+        "audit/reviews/scripts/verify_q3_energy_consistency.py"
+      ],
+      "current_value": -14302,
+      "expected_value": -14310,
+      "impact": "Incorrect historical summary and misleading comparison with the illegal -14306 sample; matrices, raw samples, optimum candidate and gap16 evidence are unaffected.",
+      "recommendation": "During the later unified fix phase, correct the expression and regenerate only the dependent summaries.",
+      "re_run_required": "No hardware or solver rerun; summary regeneration only.",
+      "dependency": "None",
+      "confidence": "Confirmed"
+    },
+    {
+      "issue_id": "Q3-R001",
+      "priority": "P2",
+      "module": "Q3",
+      "classification": "Potential Risk",
+      "problem": "The historical certified int8 baseline collapses 8,112 legal candidates to only two energy levels; 8,111 candidates occupy -14302.",
+      "evidence": [
+        "experiments/q3/pool_08/precision_selection.json",
+        "audit/reviews/scripts/verify_q3_energy_consistency.py"
+      ],
+      "current_value": "2 distinct legal energy levels",
+      "expected_value": "No alternative value required; this is an interpretation limitation.",
+      "impact": "The matrix certifies the unique optimum but cannot support fine-grained legal ranking claims.",
+      "recommendation": "Describe it only as optimum-preserving binary quantization; retain gap16 as the formal hardware result.",
+      "re_run_required": "No",
+      "dependency": "None",
+      "confidence": "Potential"
+    }
+  ],
+  "confirmed_error_count": 1,
+  "potential_risk_count": 1,
+  "evidence_missing_count": 0,
+  "substantive_conclusion_impact": "No change to the V2.2 selected candidate, legal optimum, raw SPQC legality, or gap16 formal result.",
+  "experiment_rerun_required": false,
+  "final_classification": "A",
+  "final_classification_text": "Mathematics and archived raw experiments are consistent; one historical/final summary field is wrong and should be corrected later without rerunning experiments."
+}

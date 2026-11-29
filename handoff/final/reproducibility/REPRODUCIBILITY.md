@@ -7,7 +7,7 @@
 ```powershell
 # 1. 重算模型、02 五折 Conformal、对偶排序与全部 5 池输出表
 $env:LOKY_MAX_CPU_COUNT='1'
-$py = 'C:\Users\diana\Desktop\APMCM_D_Q1\apmcmdq1\.venv-q1\Scripts\python.exe'
+$py = 'python'  # or the repository's compatible virtual-environment interpreter
 & $py -B v2_2\run_model_and_uncertainty_audit.py
 
 # 2. 运行嵌套 Top-1 CV、独立 fit->cal->eval Conformal、Q3 预锁定保序及账本生成
@@ -24,13 +24,14 @@ $py = 'C:\Users\diana\Desktop\APMCM_D_Q1\apmcmdq1\.venv-q1\Scripts\python.exe'
 # 5. 运行 V2.2 全量终检（重放、哈希、单元测试、V1/V2/V2.1 只读保护）与独立 unittest
 & $py -B -m v2_2.final_acceptance
 & $py -B -m audit.v2_acceptance
-& $py -B -m audit.v12_acceptance --out C:\Temp\v12_check.json
+& $py -B -m audit.v12_acceptance --out "$env:TEMP\v12_check.json"
 & $py -B -m unittest discover -s tests -p "test_*.py"
 & $py -B -m unittest v2_2.test_final_integration
 
 # 6. Kaiwu SDK 8-bit 精度、公平预算 SA 与盲池 12 验证（仅本地 precheck，零真机提交）
-C:\Users\diana\Desktop\Kaiwu_Precheck\.venv\Scripts\python.exe -B v2_2\kaiwu_precheck_v22.py
-C:\Users\diana\Desktop\Kaiwu_Precheck\.venv\Scripts\python.exe -B v2_2\kaiwu_q3_fair_benchmark.py
+$kwPy = $env:KAIWU_PYTHON  # optional; define only when a compatible local SDK environment exists
+& $kwPy -B v2_2\kaiwu_precheck_v22.py
+& $kwPy -B v2_2\kaiwu_q3_fair_benchmark.py
 ```
 
 ## 数据隔离边界声明

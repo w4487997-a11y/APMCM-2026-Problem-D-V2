@@ -1,4 +1,4 @@
-"""Stage 3: Dev-Locked (02+03) Multi-Level Q3 8-Bit Rank Fidelity & Independent Pool 12 Construction."""
+"""Stage 3: Q3 threshold sensitivity and Pool-12 mask-isolated matrix construction."""
 
 from __future__ import annotations
 
@@ -136,7 +136,7 @@ def main():
     cand_dir = out_dir / "matrices"
     cand_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Load dev 02+03 predictions of frozen q23_v2_final.joblib to derive STRICTLY PRE-LOCKED rules!
+    # 1. Load in-sample 02+03 predictions of frozen q23_v2_final.joblib.
     q23_art = joblib.load(HANDOFF_V2_DIR / "models" / "q23_v2_final.joblib")
     elem_table = HANDOFF_FINAL_DIR / "provenance" / "V2_ELEMENT_PROPERTIES_CANDIDATE.csv"
     if not elem_table.exists():
@@ -148,7 +148,7 @@ def main():
     comp_dev = np.array([[r["A"], r["B"], r["X"]] for r in r_q3_dev], dtype=object)
     v_dev_q3, _, _ = q23_art.predict_details(comp_dev, element_table_path=elem_table)
 
-    # Compute strictly dev-based thresholds (02+03 Q3-family distribution):
+    # Compute training-distribution quantiles (not OOF calibration):
     # q=0.0005 (~top 3 in 6,525 dev rows), q=0.002 (~top 13), q=0.01 (~top 65)
     q_th = [float(np.quantile(v_dev_q3, q)) for q in (0.0005, 0.002, 0.01)]
     dev_thresholds_record = {
@@ -158,7 +158,11 @@ def main():
         "rule_L2_phys": [0.02, 0.25],
         "rule_L3_phys": [0.02, 0.15, 0.80],
         "rule_L3_devq": q_th,
-        "note": "Thresholds locked purely from 02+03 or prior physical tolerances BEFORE inspecting Pool 08 or Pool 12.",
+        "note": (
+            "rule_L3_devq uses in-sample 02+03 predictions, not OOF values. The 0.02 physical threshold "
+            "was evaluated after Pool 08 tail behavior had been observed, so phys rules are post-hoc "
+            "fixed-threshold sensitivity encodings, not independently pre-registered rules."
+        ),
     }
     (out_dir / "dev_locked_thresholds.json").write_text(json.dumps(dev_thresholds_record, indent=2), encoding="utf-8")
 
@@ -177,7 +181,7 @@ def main():
     ids12 = np.array([int(pool12.cells[c]["id"]) for c in coords12], dtype=int)
     raw12 = pool12.raw[pool12.legal]
 
-    # Forbidden (08 \ 12) legal coordinates for testing independent Pool 12 isolation!
+    # Forbidden (08 \ 12) coordinates for testing Pool-12 mask isolation.
     p12_set = set(coords12)
     coords_out12 = [c for c in coords08 if c not in p12_set]
     spins_out12 = to_spins(one_hot(coords_out12, pool08.legal.shape)).astype(np.int64)
@@ -236,7 +240,7 @@ def main():
         fidelity_rows.append(eval_encoding_rank_fidelity(bname, origin, raw08, ids08, e08, float(e08.min()), tol_tie=0.0))
         configs_meta[bname] = {"type": "csv", "path": csv_p.relative_to(V22_ROOT).as_posix(), "scale": float(pen.scale), "pool": "08", "penalty": pen.key}
 
-    # Dev-Locked Monotonic Multi-Level Rules (built STRICTLY from fixed dev thresholds, no pool08 min!)
+    # Threshold sensitivity rules; phys thresholds are post-hoc and devq uses in-sample 02+03 predictions.
     def build_cost_from_thresholds(raw_mat, legal_mask, ths):
         L = len(ths)
         cost = np.full(raw_mat.shape, L, dtype=np.int64)
@@ -245,10 +249,10 @@ def main():
         cost[legal_mask] = c_legal
         return cost, L
 
-    for rname, ths in (
-        ("prelocked_L2_phys", dev_thresholds_record["rule_L2_phys"]),
-        ("prelocked_L3_phys", dev_thresholds_record["rule_L3_phys"]),
-        ("prelocked_L3_devq", dev_thresholds_record["rule_L3_devq"]),
+    for rname, ths, origin_label in (
+        ("prelocked_L2_phys", dev_thresholds_record["rule_L2_phys"], "POSTHOC_FIXED_THRESHOLD_L2"),
+        ("prelocked_L3_phys", dev_thresholds_record["rule_L3_phys"], "POSTHOC_FIXED_THRESHOLD_L3"),
+        ("prelocked_L3_devq", dev_thresholds_record["rule_L3_devq"], "TRAIN_IN_SAMPLE_02_03_QUANTILE_L3"),
     ):
         cost_m, L_val = build_cost_from_thresholds(pool08.raw, pool08.legal, ths)
         pen, g_lb = select_penalty_for_cost(cost_m, pool08.legal, L_val, min_gap_lb=16)
@@ -259,11 +263,12 @@ def main():
         csv_p = cand_dir / f"{rname}_08.csv"
         np.savetxt(csv_p, mat, fmt="%d", delimiter=",")
         counts_by_tier = {t: int((cost_m[pool08.legal] == t).sum()) for t in range(L_val + 1)}
-        row_rf = eval_encoding_rank_fidelity(rname, f"DEV_LOCKED_MONOTONIC_L{L_val} ({pen.key}, gap_lb={g_lb}, tiers={counts_by_tier})", raw08, ids08, e08, float(e08.min()), tol_tie=0.0)
+        row_rf = eval_encoding_rank_fidelity(rname, f"{origin_label} ({pen.key}, gap_lb={g_lb}, tiers={counts_by_tier})", raw08, ids08, e08, float(e08.min()), tol_tie=0.0)
         fidelity_rows.append(row_rf)
         configs_meta[rname] = {"type": "csv", "path": csv_p.relative_to(V22_ROOT).as_posix(), "scale": float(pen.scale), "pool": "08", "penalty": pen.key, "gap_lb": g_lb, "tiers": counts_by_tier}
 
-    # 4. Construct INDEPENDENT Blind Pool 12 Matrix (forbidden 6,525 out-of-pool cells get high cost so cannot win!)
+    # 4. Construct a Pool-12 mask-isolated matrix. This is oracle-informed because pool12.scaled
+    # identifies the zero-cost optimum; it is not an independent blind-discovery experiment.
     # Binary cost on Pool 12: opt in 12 gets cost=0, remaining 1,586 legal cells in 12 get cost=1, ALL out-of-pool cells get cost=2!
     # Use low-stiffness balanced int8 penalty (prefer_low_stiffness=True, gap>=8) so SA solves cleanly while strictly excluding out-of-pool states!
     cost_ind12 = np.full(pool12.legal.shape, 2, dtype=np.int64)
@@ -303,7 +308,7 @@ def main():
 
     (out_dir / "configs_meta.json").write_text(json.dumps(configs_meta, indent=2), encoding="utf-8")
 
-    print(f"Pre-locked Q3 Rank Fidelity + Blind 12 Independent build completed in {perf_counter()-t0:.2f}s")
+    print(f"Q3 threshold sensitivity + Pool-12 mask-isolated build completed in {perf_counter()-t0:.2f}s")
     for r in fidelity_rows:
         print(f"  {r['encoding_name']:22s} | ties={r['lowest_tier_ties']:4d} | opt_ok={r['opt_13153_in_min_tier']} | rho_all={r['spearman_all_8112']:+.3f} | top25_ov={r['top25_overlap_Vhat']:.2f} | worst_regret={r['worst_min_tier_regret_eV']:.4f}")
     print(f"Blind 12 standalone matrix: legal_opt={e12_legal.min()}, legal_max={e12_legal.max()}, min_out_of_pool={e12_forbidden.min()}, unique_id={ids12[np.argmin(e12_legal)]}")
