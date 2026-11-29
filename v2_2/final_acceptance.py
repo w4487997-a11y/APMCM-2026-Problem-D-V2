@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import csv
 import hashlib
 import json
@@ -45,18 +46,16 @@ def git_info(repo: Path) -> dict:
     }
 
 
-def verify_protection() -> dict:
+def verify_protection(baseline_path: Path | None = None) -> dict:
     """Verify V1 (apmcmdq1), V2 (apmcmdq1-v2), and V2.1 (apmcmdq1-v2.1) remained untouched vs pre-task baseline."""
-    baseline_path = Path(
-        r"C:\Users\diana\.gemini\antigravity\brain\ffcf4f37-4dc8-4a45-89cc-d0fe1357dc92\scratch\v22_pretask_baseline.json"
-    )
-    if not baseline_path.exists():
-        return {"status": "SKIPPED_NO_PRETASK_BASELINE"}
+    if baseline_path is None or not baseline_path.is_file():
+        return {"status": "SKIPPED_NO_PRETASK_BASELINE", "reason": "Historical baseline not supplied or unavailable."}
 
     base = json.loads(baseline_path.read_text(encoding="utf-8"))
     ws_root = V22_ROOT.parent
-    if not (ws_root / "apmcmdq1").exists() or not (ws_root / "apmcmdq1-v2").exists():
-        return {"status": "SKIPPED_STANDALONE_CLONE", "reason": "Sibling apmcmdq1/apmcmdq1-v2 directories not present in isolated clone."}
+    siblings = ("apmcmdq1", "apmcmdq1-v2", "apmcmdq1-v2.1")
+    if any(not (ws_root / name).is_dir() for name in siblings):
+        return {"status": "SKIPPED_STANDALONE_CLONE", "reason": "Historical sibling worktrees unavailable."}
     results = {}
     for key, dirname in (("v1", "apmcmdq1"), ("v2", "apmcmdq1-v2"), ("v2_1", "apmcmdq1-v2.1")):
         repo_dir = ws_root / dirname
@@ -133,34 +132,59 @@ def verify_final_handoff_replay() -> dict:
         csv_rows = list(csv.DictReader((HANDOFF_FINAL_DIR / "predictions" / fname).open(encoding="utf-8")))
         csv_v = np.array([float(r["V_hat"]) for r in csv_rows], dtype=np.float64)
         diff = float(np.max(np.abs(pred_v - csv_v)))
-        assert diff == 0.0, f"Replay diff != 0 on {fname}: {diff}"
         replay_diffs[fname] = diff
 
-    return {"hashed_files": len(out_hashes), "replay_diffs": replay_diffs, "status": "PASS"}
+    exact = all(diff == 0.0 for diff in replay_diffs.values())
+    return {
+        "hashed_files": len(out_hashes),
+        "hash_status": "PASS",
+        "replay_diffs": replay_diffs,
+        "status": "PASS" if exact else "FAIL",
+    }
 
 
 def main():
-    v2_res = audit_v2_handoff()
-    assert v2_res["status"] == "PASS"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--legacy-baseline", type=Path, help="Optional historical sibling-worktree baseline.")
+    parser.add_argument("--report", type=Path, help="Optional output JSON path. Default is stdout only.")
+    args = parser.parse_args()
+    try:
+        v2_res = audit_v2_handoff()
+    except (ValueError, AssertionError) as error:
+        v2_res = {"status": "FAIL", "reason": str(error)}
     final_res = verify_final_handoff_replay()
     sec_res = verify_security_and_sizes()
-    prot_res = verify_protection()
+    prot_res = verify_protection(args.legacy_baseline)
 
     # Check if Kaiwu local precheck artifact exists and passed
     kw_path = EXP_V22_DIR / "kaiwu_precheck_v22.json"
     kw_res = json.loads(kw_path.read_text(encoding="utf-8")) if kw_path.exists() else {"status": "PENDING_KAIWU_ENV"}
 
     summary = {
-        "status": "PASS",
+        "status": "PASS" if all(
+            result["status"] == "PASS" for result in (v2_res, final_res, sec_res)
+        ) else "FAIL",
         "v2_baseline_acceptance": v2_res,
         "handoff_final_verification": final_res,
         "security_and_file_size_audit": sec_res,
         "repository_protection_audit": prot_res,
         "kaiwu_precheck_audit": kw_res,
     }
-    (EXP_V22_DIR / "final_acceptance_report.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print(json.dumps({"status": summary["status"], "hashed_files": final_res["hashed_files"], "replay_diffs": final_res["replay_diffs"], "protection": prot_res["status"], "security": sec_res["status"]}, indent=2))
+    if args.report is not None:
+        args.report.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps({
+        "status": summary["status"],
+        "v2_baseline_status": v2_res["status"],
+        "v2_baseline_reason": v2_res.get("reason"),
+        "hashed_files": final_res["hashed_files"],
+        "hash_status": final_res["hash_status"],
+        "replay_status": final_res["status"],
+        "replay_diffs": final_res["replay_diffs"],
+        "protection": prot_res["status"],
+        "security": sec_res["status"],
+    }, indent=2))
+    return 0 if summary["status"] == "PASS" else 1
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

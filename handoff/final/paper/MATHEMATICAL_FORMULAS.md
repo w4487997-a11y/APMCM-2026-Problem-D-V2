@@ -6,11 +6,11 @@
 
 ## 一、Q1 物性违约度总目标函数（Exact Official Formula）
 
-设单边平方铰链罚函数（物理尺度参数 $s_0 = 0.5\text{ eV/atom}$，等价系数 `4`）为：
+按[官方数据字段说明](../../../2026%20APMCM%20Problem%20D/date/README_数据集说明.md)和题面第 2 页，`e_form` 是形成能，`gap`、`vbm`、`cbm` 分别是带隙、价带顶和导带底，四者原字段均标为 eV。每项偏差用同单位的尺度 $s_0=0.5\,\mathrm{eV}$ 归一化，所得罚值及总违约度 $V$ 均无量纲。以偏差的数值写单边平方铰链为：
 
 $$H(d) = \left[\frac{\max(0,\, d)}{0.5}\right]^2 = 4\big[\max(0,\, d)\big]^2$$
 
-对给定钙钛矿组分 $(A, B, X)$ 及其形成能 $e_{\text{form}}$（eV/atom）、带隙 $\text{gap}$（eV）、价带顶 $\text{VBM}$（eV）与导带底 $\text{CBM}$（eV），官方严格目标条件为 $e_{\text{form}} < 0.21$、$1.4 < \text{gap} < 3.1$、$\text{VBM} > 5.73$、$\text{CBM} < 4.50$，总违约度 $V(x)$（无量纲）定义为五项单边铰链罚之和：
+对给定钙钛矿组分 $(A, B, X)$，官方严格目标条件为 $e_{\text{form}} < 0.21$、$1.4 < \text{gap} < 3.1$、$\text{VBM} > 5.73$、$\text{CBM} < 4.50$，总违约度 $V(x)$ 定义为五项单边铰链罚之和：
 
 $$V(x) = H(e_{\text{form}} - 0.21) + H(5.73 - \text{VBM}) + H(\text{CBM} - 4.50) + \mathrm{GapPen}(\text{gap})$$
 
@@ -43,9 +43,9 @@ $$\mathrm{GapPen}(g) = \begin{cases} \left(\dfrac{1.4}{0.5}\right)^2 = 7.84, & g
 以冻结 `PlanC_C5__bag5` 内部 5 个种子各自独立组装得到的 $\hat{V}_s(x)$（$s=1..5$）：
 - **成员标准差**：$\hat{\sigma}_5(x) = \sqrt{\frac{1}{5}\sum_{s=1}^5 \big(\hat{V}_s(x) - \bar{V}_5(x)\big)^2}$；
 - **归一化 Split Conformal 经验风险诊断区间**：令尺度下界 $\sigma_{\text{safe}}(x) = \max(\hat{\sigma}_5(x), 0.05)$，从 `02` 五折 CV 折外残差比取均值分位 $q_{90}^{\text{norm}} = 12.556834$，构造裁剪诊断区间 $[\max(0,\, \hat{V}(x) - q_{90}^{\text{norm}}\sigma_{\text{safe}}(x)),\; \hat{V}(x) + q_{90}^{\text{norm}}\sigma_{\text{safe}}(x)]$。
-  - **统计保证边界**：由于基于 `02` 折外残差计算，该区间用于**经验风险诊断**（`02` 边际覆盖 `89.99%`、`V_true<5` 覆盖 `81.23%`）；正式有限样本独立校准组实验见 [uncertainty/independent_conformal_audit.json](../uncertainty/independent_conformal_audit.json)。
+  - **覆盖边界**：`02` OOF 区间用于经验风险诊断（总体 89.99%，低尾 81.23%）。组隔离 fit/cal/eval 的总体/低尾实测覆盖为 `02` 90.13%/85.66%，`02+03` 89.75%/80.70%。这些经验覆盖率不构成低违约子集的 90% 条件覆盖保证。[独立校准实验](../uncertainty/independent_conformal_audit.json)
 - **伴随风险排序（辅助层，不替代 `V_hat`）**：
-  - 上界风险分数 $S_{\text{UCB}}(x; \lambda) = \hat{V}(x) + \lambda \hat{\sigma}_5(x)$ 与经验分位 $S_{q80, 5}(x) = \mathrm{Quantile}_{0.80}(\{\hat{V}_s(x)\}_{s=1}^5)$，已在 `02` 嵌套按 `(A,B)` 分组外层交叉验证中完成验证。
+  - 上界风险分数 $S_{\text{UCB}}(x; \lambda) = \hat{V}(x) + \lambda \hat{\sigma}_5(x)$ 与经验分位 $S_{q80, 5}(x) = \mathrm{Quantile}_{0.80}(\{\hat{V}_s(x)\}_{s=1}^5)$ 保留为辅助历史诊断。旧嵌套评价因外折信息泄漏已撤回（`INVALID_FOR_STRICT_NESTED_CLAIMS`），`03` 风险重排为非独立历史回顾。正式候选按冻结 `V_hat` 排序。
 
 ---
 

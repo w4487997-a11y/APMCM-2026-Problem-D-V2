@@ -25,13 +25,13 @@
     "uncertainty_signal": "v_std_5 (5-seed member V_hat standard deviation inside PlanC_C5__bag5)",
     "conformal_empirical_diagnostic": "02 5-fold OOF normalized split conformal diagnostic (89.99% marginal, 81.23% V_true<5)",
     "conformal_independent_audit": "uncertainty/independent_conformal_audit.json (strict disjoint fit->cal->eval 02 mean=90.13%, 02+03 holdout=89.75%)",
-    "dual_ranking_policy": "Official V_hat is PRIMARY; archived shortlist/UCB/q80 results are auxiliary diagnostics. The former strict-nested Top-1 improvement claim is INVALID_FOR_STRICT_NESTED_CLAIMS and withdrawn."
+    "dual_ranking_policy": "Official V_hat is PRIMARY. 03 risk ranking is retrospective. The archived Top-1/Top-K claim is withdrawn: INVALID_FOR_STRICT_NESTED_CLAIMS."
   },
   "quantum_primary_evidence": {
-    "q2_07_spqc": "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510)",
-    "q2_11_spqc": "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238)",
-    "q3_08_12_spqc": "apmcm_q3_gap16_b6 (7/10 legal 08 & 4/10 legal 12, both hitting 13153 @ -17796, 9.464 ms)",
-    "q3_prelocked_and_blind12_sa": "LOCAL_SA_ONLY: post-hoc fixed-threshold prelocked_L3_phys (top25=0.84, 698/3814 legal, 1 hit); mask-isolated oracle-informed blind12_independent_gap8 (1070/3840 legal, 2 hits)",
+    "q2_07_spqc": "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510; device and platform task ID UNVERIFIED)",
+    "q2_11_spqc": "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238; device and platform task ID UNVERIFIED)",
+    "q3_08_12_spqc": "apmcm_q3_gap16_b6: one SPQC-550 batch (08 7/10, 12 4/10; same sample_index=0 hit 13153 @ -17796; 9.464 ms evolution)",
+    "q3_prelocked_and_blind12_sa": "LOCAL_SA_ONLY: prelocked_L3_phys uses post-hoc fixed thresholds; prelocked_L3_devq uses 02+03 in-sample quantiles; blind12_independent_gap8 is mask-isolated and oracle-informed.",
     "spqc_tasks_submitted_in_v22": 0
   },
   "v2_manifest_sha256": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
@@ -41,8 +41,9 @@
     "sha256": "da4cff8f1a69c2f326943da1bc28fcbe35e79b661b39996580a7afd8edd73265",
     "source_commit": "5e07a00b998cd9298fcbbe957b4b05ce30b8993e",
     "ref": "refs/heads/v2",
+    "source_tree": "f808ca6b6d5fcd2931c76ffab11c86971a761007",
     "scope": "HISTORICAL_SOURCE_ARCHIVE_NOT_CURRENT_REMOTE_HEAD",
-    "note": "The commit and ref belong to the self-contained V2 source archive. They are not the current GitHub main HEAD or the audit-fix branch HEAD."
+    "note": "Historical V2 source snapshot. Release and PR commits are identified by their Git refs and review records."
   },
   "inputs": {
     "02": {

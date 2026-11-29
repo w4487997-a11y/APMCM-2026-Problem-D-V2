@@ -5,7 +5,6 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
-import shutil
 import sys
 from pathlib import Path
 
@@ -13,8 +12,10 @@ V22_ROOT = Path(__file__).resolve().parents[1]
 if str(V22_ROOT) not in sys.path:
     sys.path.insert(0, str(V22_ROOT))
 
-from q1.experiments import official
-from v2_2 import EXP_V22_DIR, HANDOFF_FINAL_DIR, HANDOFF_V2_DIR
+from audit.init_check import DATA, read_csv
+from v2_2 import EXP_V22_DIR, HANDOFF_FINAL_DIR
+
+GAP16_CHECKPOINT = "apmcm_q3_gap16_b6_a27dc0e5e57d4182b7eb388d147a85cd_results.pkl"
 
 
 def sha256_file(path: Path) -> str:
@@ -26,8 +27,17 @@ def sha256_file(path: Path) -> str:
 
 
 def build_pool_truth_boundary():
-    l02, _ = official("02", labeled=True)
-    l03, _ = official("03", labeled=True)
+    input_hashes = json.loads((DATA / "sha256_public.json").read_text(encoding="utf-8"))
+
+    def pool_rows(code):
+        filename, = (name for name in input_hashes if name.startswith(f"{code}_"))
+        path = DATA / filename
+        if sha256_file(path) != input_hashes[filename]:
+            raise ValueError(f"Invalid checksum for {filename}")
+        return read_csv(path)[1]
+
+    l02 = pool_rows("02")
+    l03 = pool_rows("03")
     ids02 = {int(r["id"]) for r in l02}
     ids03 = {int(r["id"]) for r in l03}
     rows = [
@@ -42,7 +52,7 @@ def build_pool_truth_boundary():
             "contains_13153_LaTiO2N": False,
             "used_for_q1_fit": True,
             "used_for_q23_fit": True,
-            "scientific_claim_boundary": "Independent 5-fold (A,B)-grouped CV source for Q1 ablation, nested Top-1 CV, and calibration diagnostics.",
+            "scientific_claim_boundary": "Grouped-CV source for Q1 ablation and calibration; archived Top-1 auxiliary result is INVALID_FOR_STRICT_NESTED_CLAIMS.",
         },
         {
             "pool_code": "03",
@@ -59,14 +69,14 @@ def build_pool_truth_boundary():
         },
     ]
     specs = [
-        ("04", "Q1 Holdout Prediction Pool", True, False, False, "100% unseen without public labels; surrogate predictions + empirical risk diagnostics."),
+        ("04", "Q1 Holdout Prediction Pool", True, False, False, "Zero exact composition overlap; 2,989/3,703 reverse A/B overlaps with 02+03. Labels unavailable; surrogate predictions and empirical diagnostics only."),
         ("07", "Q2 Primary Pool (NO2)", False, True, True, "2,175/2,704 rows overlap public 02+03 training labels (1,608 in 02 + 567 in 03); remaining 529 unseen = Pool 11; 13153 LaTiO2N unlabeled surrogate optimum."),
         ("11", "Q2 Blind Subset (NO2 outside 02+03)", False, False, False, "0/529 overlap with 02+03; 13153 LaTiO2N is surrogate-optimal candidate pending DFT/experimental verification."),
         ("08", "Q3 Primary Pool (O3/NO2/FO2)", False, True, True, "6,525/8,112 rows overlap public 02+03 training labels (4,824 in 02 + 1,701 in 03); remaining 1,587 unseen = Pool 12; 13153 LaTiO2N unlabeled surrogate optimum."),
         ("12", "Q3 Blind Subset (O3/NO2/FO2 outside 02+03)", False, False, False, "0/1,587 overlap with 02+03; 13153 LaTiO2N is surrogate-optimal candidate pending DFT/experimental verification."),
     ]
     for pcode, role, _, _, partial_tr, note in specs:
-        prows, _ = official(pcode, labeled=False)
+        prows = pool_rows(pcode)
         pids = {int(r["id"]) for r in prows}
         in02 = len(pids & ids02)
         in03 = len(pids & ids03)
@@ -107,6 +117,8 @@ def build_spqc_ledger() -> list[dict]:
             "spins": spins,
             "matrix_sha256": d["matrix_sha256"],
             "checkpoint_pkl": res["checkpoint_pkl"],
+            "checkpoint_path": (sub_path.parent / "spqc_hardware/checkpoints" / res["checkpoint_pkl"]).relative_to(V22_ROOT).as_posix(),
+            "checkpoint_sha256": sha256_file(sub_path.parent / "spqc_hardware/checkpoints" / res["checkpoint_pkl"]),
             "oss_result_base_url": res["oss_result_base_url"],
             "submitted_at": d["submitted_at"],
             "completed_at": d["completed_at"],
@@ -123,6 +135,7 @@ def build_spqc_ledger() -> list[dict]:
     # 4: apmcm_q3_gap16_b6 (single submission decoded on both 08 and 12)
     f_dir = V22_ROOT / "experiments" / "q3" / "hardware_followup" / "a1_b6_g-3_u-1_b0_x2" / "apmcm_q3_gap16_b6"
     ct = json.loads((f_dir / "cloud_task.json").read_text(encoding="utf-8"))
+    checkpoint = f_dir / "pool_08/spqc_hardware/checkpoints" / GAP16_CHECKPOINT
     f_ind = json.loads((V22_ROOT / "experiments" / "q3" / "hardware_followup" / "independent_verification.json").read_text(encoding="utf-8"))
     rows.append({
         "task_order": 4,
@@ -133,7 +146,9 @@ def build_spqc_ledger() -> list[dict]:
         "device": ct["device"],
         "spins": 209,
         "matrix_sha256": f_ind["hardware"]["08"]["matrix_sha256"],
-        "checkpoint_pkl": "apmcm_q3_gap16_b6_a27dc0e5e46eb780428b69103f14ba25_results.pkl",
+        "checkpoint_pkl": checkpoint.name,
+        "checkpoint_path": checkpoint.relative_to(V22_ROOT).as_posix(),
+        "checkpoint_sha256": sha256_file(checkpoint),
         "oss_result_base_url": ct["task_url"],
         "submitted_at": ct["platform_created_at"],
         "completed_at": ct["platform_finished_at"],
@@ -200,30 +215,6 @@ def build_timing_breakdown() -> list[dict]:
     return rows
 
 
-def sync_provenance_closure():
-    prov_dir = HANDOFF_FINAL_DIR / "provenance"
-    prov_dir.mkdir(parents=True, exist_ok=True)
-    # Copy csv & json from handoff/v2/provenance
-    for fn in ("V2_ELEMENT_PROPERTIES_CANDIDATE.csv", "element_provenance.json"):
-        shutil.copy2(HANDOFF_V2_DIR / "provenance" / fn, prov_dir / fn)
-    # Copy supporting markdown docs into repo if present locally
-    sib = V22_ROOT.parent / "independent_audit"
-    copied_docs = []
-    for doc in ("V2_ELEMENT_SOURCE_AND_CONVENTION.md", "V2_P08_ATOMIC_RADIUS_VERIFICATION.md"):
-        src = sib / doc
-        if src.exists():
-            shutil.copy2(src, prov_dir / doc)
-            copied_docs.append(doc)
-    # Write self-contained repo-relative provenance index
-    ep = json.loads((prov_dir / "element_provenance.json").read_text(encoding="utf-8"))
-    ep["table_path"] = "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv"
-    ep["convention_doc"] = "handoff/final/provenance/V2_ELEMENT_SOURCE_AND_CONVENTION.md" if (prov_dir / "V2_ELEMENT_SOURCE_AND_CONVENTION.md").exists() else "MISSING"
-    ep["p08_doc"] = "handoff/final/provenance/V2_P08_ATOMIC_RADIUS_VERIFICATION.md" if (prov_dir / "V2_P08_ATOMIC_RADIUS_VERIFICATION.md").exists() else "MISSING"
-    ep["table_sha256_verified"] = sha256_file(prov_dir / "V2_ELEMENT_PROPERTIES_CANDIDATE.csv")
-    (prov_dir / "element_provenance.json").write_text(json.dumps(ep, indent=2, ensure_ascii=False), encoding="utf-8")
-    return copied_docs
-
-
 def main():
     EXP_V22_DIR.mkdir(parents=True, exist_ok=True)
     eval_dir = HANDOFF_FINAL_DIR / "evaluation"
@@ -234,7 +225,6 @@ def main():
     pool_rows = build_pool_truth_boundary()
     spqc_rows = build_spqc_ledger()
     timing_rows = build_timing_breakdown()
-    copied_docs = sync_provenance_closure()
 
     def write_csv(path: Path, data: list[dict]):
         with path.open("w", encoding="utf-8", newline="") as f:
@@ -249,7 +239,7 @@ def main():
     write_csv(EXP_V22_DIR / "TIMING_AND_COST_BREAKDOWN.csv", timing_rows)
     write_csv(q_dir / "timing_and_cost_breakdown.csv", timing_rows)
 
-    print(f"Ledgers generated: {len(pool_rows)} pools, {len(spqc_rows)} SPQC tasks, {len(timing_rows)} timing rows, provenance docs copied={copied_docs}")
+    print(f"Ledgers generated: {len(pool_rows)} pools, {len(spqc_rows)} SPQC tasks, {len(timing_rows)} timing rows.")
 
 
 if __name__ == "__main__":
