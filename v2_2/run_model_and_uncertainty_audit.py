@@ -97,7 +97,7 @@ def extract_frozen_artifact_members(artifact, rows: list[dict]):
 
 
 def compute_conformal_metrics_02(truth: np.ndarray, pv: np.ndarray, sig_raw: np.ndarray, folds: np.ndarray):
-    """5-fold out-of-fold conformal evaluation on 02 including low-V conditional subgroups."""
+    """Empirical 02 OOF interval diagnostics, including low-V subgroups."""
     sig = np.maximum(sig_raw, MIN_STD_FLOOR)
     norm_res = np.abs(truth - pv) / sig
     raw_res = np.abs(truth - pv)
@@ -113,7 +113,8 @@ def compute_conformal_metrics_02(truth: np.ndarray, pv: np.ndarray, sig_raw: np.
     for f_id in range(1, 6):
         va = folds == f_id
         tr = ~va
-        # Exact finite-sample split conformal quantile ceil((n+1)*(1-alpha))/n -> standard numpy higher/0.90 comparison
+        # Linear empirical quantiles of pooled residuals from the other OOF folds.
+        # These predictions come from different fits, not one independent calibration split.
         q90_norm = float(np.quantile(norm_res[tr], 0.90))
         q90_raw = float(np.quantile(raw_res[tr], 0.90))
         fold_q90_norm.append(q90_norm)
@@ -373,10 +374,11 @@ def main():
         "by_split": conf_02_by_split,
         "risk_signal_02_by_split": risk_diag_02,
         "statistical_note": (
-            "Split conformal coverage is a finite-sample marginal guarantee (~90% across the 02 training "
-            "population assuming exchangeability). Conditional coverage inside V_hat < 5 and V_true < 5 "
-            "differs from 90% and is explicitly reported above; normalized conformal still shrinks interval "
-            "width by ~15% overall and keeps tight intervals for low-uncertainty candidates."
+            "These are empirical OOF coverage and width measurements on 02. Each held fold uses linear "
+            "90th percentiles of pooled residuals from the other OOF folds, whose predictions come from "
+            "different fitted models. The 90% target gives no independent split-conformal coverage guarantee "
+            "or subgroup guarantee. The unlabeled pool intervals are auxiliary diagnostics. "
+            "The separate group-disjoint fit/cal/eval experiment is in independent_conformal_audit.json."
         ),
     }
     (unc_dir / "conformal_02_validation.json").write_text(json.dumps(conformal_summary, indent=2), encoding="utf-8")
@@ -399,6 +401,7 @@ def main():
     }
 
     # 4. Generate dual-ranking & uncertainty CSVs on ALL 5 official unlabeled pools from FROZEN artifacts
+    # Preserve the frozen 04 CSV scope label as a legacy identifier for the OOF diagnostic.
     pool_specs = [
         ("04", "q1_holdout_predictions.csv", q1_art, "CALIBRATED_02_OOF_NORM_SPLIT_CONFORMAL", "q1_04_uncertainty_and_risk.csv"),
         ("07", "q2_pool_predictions.csv", q23_art, "INHERITED_02_OOF_DIAGNOSTIC_ON_02_03_RETRAIN", "q2_07_uncertainty_and_risk.csv"),
@@ -545,7 +548,7 @@ def main():
     print("=== MODEL & UNCERTAINTY AUDIT COMPLETE ===")
     print(f"02 3-split C5__bag5 ALL_02: MAE={cv_02_models['PlanC_C5__bag5_V2_formal']['ALL_02']['mae']:.4f}, Scr={cv_02_models['PlanC_C5__bag5_V2_formal']['ALL_02']['screening_score']:.4f}")
     print(f"02 3-split A1_58d_bag7 ALL_02: MAE={cv_02_models['V21_A1_58d_bag7']['ALL_02']['mae']:.4f}, Scr={cv_02_models['V21_A1_58d_bag7']['ALL_02']['screening_score']:.4f}")
-    print(f"02 5-fold conformal (5-seed C5): norm_cov={conformal_summary['marginal_3split_mean']['normalized_cov']:.4f} (w={conformal_summary['marginal_3split_mean']['normalized_unclipped_width']:.2f}), V_true<5 norm_cov={conformal_summary['subgroup_3split_mean']['V_true_lt_5']['normalized_cov']:.4f}, V_hat<5 norm_cov={conformal_summary['subgroup_3split_mean']['V_hat_lt_5']['normalized_cov']:.4f}")
+    print(f"02 empirical OOF diagnostic (5-seed C5): norm_cov={conformal_summary['marginal_3split_mean']['normalized_cov']:.4f} (dimensionless w={conformal_summary['marginal_3split_mean']['normalized_unclipped_width']:.2f}), V_true<5 norm_cov={conformal_summary['subgroup_3split_mean']['V_true_lt_5']['normalized_cov']:.4f}, V_hat<5 norm_cov={conformal_summary['subgroup_3split_mean']['V_hat_lt_5']['normalized_cov']:.4f}")
     print(f"03 Frozen q1_v2_final: official V_hat Top1V={hist_03_eval['PlanC_C5__bag5_official_V_hat']['subspaces']['ALL_02']['top_1_true_V']:.4f} (1449_rank={hist_03_eval['PlanC_C5__bag5_official_V_hat']['id1449_BaAlFO2_rank']}) | aux_UCB_a1 Top1V={hist_03_eval['PlanC_C5__bag5_aux_UCB_Vstd5_a1.00']['subspaces']['ALL_02']['top_1_true_V']:.4f} (1449_rank={hist_03_eval['PlanC_C5__bag5_aux_UCB_Vstd5_a1.00']['id1449_BaAlFO2_rank']}) | aux_5seed_q80 Top1V={hist_03_eval['PlanC_C5__bag5_aux_5seed_q80']['subspaces']['ALL_02']['top_1_true_V']:.4f} (1449_rank={hist_03_eval['PlanC_C5__bag5_aux_5seed_q80']['id1449_BaAlFO2_rank']})")
     for p, info in unlabeled_summary.items():
         print(f"Pool {p}: diff={info['replay_max_abs_diff']:.1e} | Vhat#1={info['v_hat_top1_id']} | UCB#1={info['aux_ucb_top1_id']} (rank13153={info['id13153_rank_aux_ucb']}) | q80_5#1={info['aux_q80_5_top1_id']} (rank13153={info['id13153_rank_aux_q80_5']}) | conf90(13153)=[{info['id13153_conformal_90'][0]:.3f},{info['id13153_conformal_90'][1]:.3f}]")

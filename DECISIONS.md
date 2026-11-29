@@ -31,6 +31,10 @@
 
 PR #1 采用固定 `a08a295b9b969f60039b3869b0cf8fd7bd913180` 的独立 Windows 复验证据，关闭参考环境的六表重放阻塞。判定标准仍为逐项严格零误差。macOS 对照按原环境记录，官方 04 平台确认和 PR 审批仍由队员完成。[整改报告](audit/reviews/V2_2_PR1_FINAL_REMEDIATION_REPORT_20261129.md#windows-独立零误差复验)
 
+## 2026-11-29 论文前科学口径
+
+真实带隙使用原值，已冻结代理的零带隙分支继续用 7.84。OOF 与组隔离独立校准分开报告实测覆盖。历史 Pool 12 浮点对账与 gap16 整数对账分别引用自己的记录。独立校准保留归档的略保守分位规则和原实测值。[专项科学勘误](audit/reviews/PRE_PAPER_SCIENTIFIC_CORRECTION_REPORT.md)
+
 ## 待登记
 
 - 另一位队员的独立复核及 QUBO 负责人签收。

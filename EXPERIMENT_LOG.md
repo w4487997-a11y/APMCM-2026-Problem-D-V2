@@ -128,3 +128,7 @@
 
 - 队友在固定 `a08a295b9b969f60039b3869b0cf8fd7bd913180`、Windows 10 / Python 3.10.11 和归档锁定依赖下，对冻结权重和官方输入执行只读重放。两套验证器交叉通过，六表共 20,338 个预测值零差异，26 项资产运行前后 SHA-256 一致。[运行报告](audit/reviews/windows_prediction_replay/windows_replay_report.md) · [交叉对照](audit/reviews/windows_prediction_replay/CROSS_CHECK_VS_FIRST_REPLAY.md) · [资产哈希](audit/reviews/windows_prediction_replay/FROZEN_ASSET_SHA256_AUDIT.json)
 - Codex 对账 ZIP 原件、冻结资产和工具版本，整理验收证据。本次仅核验记录与文件，没有执行新的预测或实验。
+
+## 论文前科学口径复核（2026-11-29，北京时间）
+
+Codex 核对题面、`02/03` 标签、OOF 和独立校准生成路径及历史 Pool 12、gap16 能量日志。仅勘误公式、叙述和派生证据说明，保留原覆盖率、预测以及原始映射与回执。[专项报告及测试](audit/reviews/PRE_PAPER_SCIENTIFIC_CORRECTION_REPORT.md)

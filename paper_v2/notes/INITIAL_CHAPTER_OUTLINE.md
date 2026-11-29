@@ -70,7 +70,7 @@ P5 按章、节、小节起草。每个叶子小节列计划采用的材料，Co
 #### 2.1.2 Physical thresholds and violation score（0.7 页）
 
 - **目的与问题**　统一四物性和五项罚，回答零违约与严格达标怎样区分。
-- **公式与实证**　H(d)=[max(0,d)/0.5]²；V 是五项之和；GapPen(0)=7.84。取证内容为 19 条 V=0，15 条严格达标；V 无量纲。
+- **公式与实证**　H(d)=[max(0,d)/0.5]²。真值带隙罚为 H(1.4−g)+H(g−3.1)，按有符号真值直接计算。GapPen(0)=7.84，假设 g=−0.5 eV 时为 14.44。V 无量纲。19 条 V=0，15 条严格达标。
 - **参考与图表**　官方题面与附件字段说明。图表安排 T01。
 - **正式来源**　`handoff/final/paper/MATHEMATICAL_FORMULAS.md`。§一 H、V、GapPen、零违约口径。
 - **主张边界**　可写范围为「阈值等号可使罚为零」。禁用表述为「V̂≈0 即达到严格条件或把 V 写成 eV」。
@@ -166,8 +166,8 @@ P5 按章、节、小节起草。每个叶子小节列计划采用的材料，Co
 - **目的与问题**　比较组隔离校准与历史诊断，回答覆盖与低尾误筛限制。
 - **公式与实证**　σ_safe=max(σ₅,0.05)；诊断区间下界截零；coverage=覆盖数/n。取证内容为 总体/低尾 OOF 89.99/81.23%，独立02 90.13/85.66%，02+03 89.75/80.70%；BaAlFO2约0.01406对46.24。
 - **参考与图表**　L05、L06、L11。图表安排 F05/T02。
-- **正式来源**　`handoff/final/uncertainty/independent_conformal_audit.json`。q1_02_mean_overall_cov/q1_02_mean_V_true_lt_5_cov；q23_02plus03_independent_split_conformal。
-- **主张边界**　可写范围为「经验覆盖及特定历史假阳性；V̂仍为主排序」。禁用表述为「低尾或单样本90%保证；用 UCB/q80 替代主分数」。
+- **正式来源**　OOF 数字来源为 `handoff/final/uncertainty/conformal_02_validation.json`。独立组隔离实验用 `handoff/final/uncertainty/independent_conformal_audit.json`。03 假阳性另引用 `handoff/final/evaluation/shortlist_03_and_pools_check.json`。
+- **主张边界**　90% 是目标。OOF 和独立实验各报自身总体与低尾经验覆盖，低尾、单材料和无标签池缺少 90% 保证。V̂ 仍为主排序。
 
 ## 5 Q2 Fixed-X Optimization
 
@@ -260,9 +260,9 @@ P5 按章、节、小节起草。每个叶子小节列计划采用的材料，Co
 #### 7.1.2 Integer precision and acceptance（0.7 页）
 
 - **目的与问题**　拆开算术、量化和预检，回答各残差是否同义。
-- **公式与实证**　r_int、r_float；int8区间[−128,127]；gap16 J 范围[−110,14]。取证内容为 整数回算0.0；浮点残差约1.091e−11量级，验收1e−8；SDK dtype差异。
+- **公式与实证**　gap16 系数范围 [−110,14]，十条整数样本与回执最大差 0.0。历史 Pool 12 浮点 SDK 与直接 Ising 最大差 1.0913936421275139e−11，另有 QUBO 回算差 5.3583804060508555e−12。历史浮点容差为 1e−8，SDK dtype 影响按具体配置披露。
 - **参考与图表**　L08、L10、Kaiwu文档。图表安排 F08/T03。
-- **正式来源**　`handoff/final/evaluation/p0_conflict_reconciliation.csv`。P0-04；J 取值与数学倍数另查公式及目录。
+- **正式来源**　P0-04 分别索引历史 `experiments/q3/pool_12/ising_mapping.json` 和 gap16 证书、回执对账。[正式证据索引](../../handoff/final/paper/PAPER_EVIDENCE_INDEX.md)
 - **主张边界**　可写范围为「分别报告整数残差、浮点残差、容差和 dtype」。禁用表述为「零残差意味着无代理误差或全排序保真」。
 
 ### 7.2 Execution and cost

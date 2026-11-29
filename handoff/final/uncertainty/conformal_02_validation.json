@@ -217,5 +217,5 @@
       "low_pred_Vgt5_n": 25
     }
   },
-  "statistical_note": "Split conformal coverage is a finite-sample marginal guarantee (~90% across the 02 training population assuming exchangeability). Conditional coverage inside V_hat < 5 and V_true < 5 differs from 90% and is explicitly reported above; normalized conformal still shrinks interval width by ~15% overall and keeps tight intervals for low-uncertainty candidates."
+  "statistical_note": "These are empirical OOF coverage and width measurements on 02. Each held fold uses linear 90th percentiles of pooled residuals from the other OOF folds, whose predictions come from different fitted models. The 90% target gives no independent split-conformal coverage guarantee or subgroup guarantee. The unlabeled pool intervals are auxiliary diagnostics. The separate group-disjoint fit/cal/eval experiment is in independent_conformal_audit.json."
 }
