@@ -65,4 +65,4 @@ C5、B2 在 02 拟合；Q23 在 02+03 源标签上拟合。正带隙分类走 `g
 
 ## Git 溯源
 
-工作分支为 `codex/v2-prepaper-scientific-fixes`，独立 PR 以 `main` 为目标。实现提交及 PR 地址在远程创建后补录。
+工作分支为 `codex/v2-prepaper-scientific-fixes`，实现提交为 `bfc9b80497094aa0cbfdcd1ade2f743ef6b3d378`。独立 PR 以 `main` 为目标。[PR #3](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/pull/3)
