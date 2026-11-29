@@ -1,10 +1,12 @@
 # APMCM D 题 apmcm26312030 支撑材料
 
-当前配对 PDF 的 SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`，支撑 ZIP 提交版的 SHA-256 为 `cbc97457775b46471cdf7d89e65772384a7917f0a03e739589fc32c4c12f8859`。打包时引用的 30 页「首页排版优化」是历史参照。当前配对及源码、04 和冻结资产对账见[交叉验收报告](SUPPORTING_MATERIALS_AUDIT_REPORT.md)。论文正式数据与模型来自 GitHub `main` 提交 `55017b64119a330fd423ccdc83e7dfbf1ba63ef5`。附录 A 的 71 个程序按已核验的论文清单保存。[固定源提交](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/55017b64119a330fd423ccdc83e7dfbf1ba63ef5)
+当前配对 PDF 的 SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`，支撑 ZIP 提交版的 SHA-256 为 `4f25693bd2af30b5f4032aba892fa845e89304697aaf9a24cdf8fc78bc06a2a3`。打包时引用的 30 页「首页排版优化」是历史参照。当前配对及源码、04 和冻结资产对账见[交叉验收报告](SUPPORTING_MATERIALS_AUDIT_REPORT.md)。论文正式数据与模型来自 GitHub `main` 提交 `55017b64119a330fd423ccdc83e7dfbf1ba63ef5`。附录 A 的 71 个程序按已核验的论文清单保存。[固定源提交](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/55017b64119a330fd423ccdc83e7dfbf1ba63ef5)
 
 ## GitHub 发布
 
-提交版 ZIP 位于 `codex/v2-supporting-materials-30p` 的 `submission/supporting_materials_30p/Dapmcm26312030fj.zip`。制品提交为 `722bb05f28a3d13b8d58910830da0561bd693dc4`。从 GitHub 固定地址重新下载后，实测 **52,043,521 字节（49.63 MiB）**，CRC 通过，与本地制品逐字节一致。SHA-256 为 `cbc97457775b46471cdf7d89e65772384a7917f0a03e739589fc32c4c12f8859`。[下载提交版 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/722bb05f28a3d13b8d58910830da0561bd693dc4/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
+提交版 ZIP 位于 `codex/v2-supporting-materials-30p` 的 `submission/supporting_materials_30p/Dapmcm26312030fj.zip`。制品提交为 `a3b12e0bd0eb31f2c4f6c166bb7baac363d21dd5`。从 GitHub 固定地址重新下载后，实测 **52,043,766 字节（49.63 MiB）**，CRC 通过，与本地制品逐字节一致。SHA-256 为 `4f25693bd2af30b5f4032aba892fa845e89304697aaf9a24cdf8fc78bc06a2a3`。[下载提交版 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/a3b12e0bd0eb31f2c4f6c166bb7baac363d21dd5/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
+
+本次包内只将 `MANIFEST_SHA256.json` 的项目来源网址改为离线说明 `V2.2 frozen release, revision 55017b6`。完整科学基线 SHA、第三方许可证、DOI、官方引用和历史记录保持原字节。此前同为 308 项的 ZIP SHA-256 为 `cbc97457775b46471cdf7d89e65772384a7917f0a03e739589fc32c4c12f8859`。[上一版归档](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/8d2184eeeac9ddfcd790763ffc6648f2369544d6/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
 
 当前 30 页论文以 `codex/v2-paper-final-candidate` 的 `2054c9cb8be175e6fd627417109f647cc3c0fd9c` 为准，PDF SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`。04 预测为 3,703 条记录、10 列，SHA-256 为 `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b`。[固定 PDF](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/2054c9cb8be175e6fd627417109f647cc3c0fd9c/paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf)
 

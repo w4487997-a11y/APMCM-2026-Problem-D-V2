@@ -1,6 +1,7 @@
 # 支撑材料封版待确认
 
-- [x] GitHub 已发布 ZIP 本体，路径 `submission/supporting_materials_30p/Dapmcm26312030fj.zip`。下载为 52,058,183 字节，CRC 与本地 SHA-256 `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d` 一致。[直接下载 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/e149b8455d3ca3718a272cb91661a981cccd9ec8/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
+- [x] GitHub 已发布最终 ZIP 本体，路径 `submission/supporting_materials_30p/Dapmcm26312030fj.zip`。308 项，52,043,766 字节，公开下载件通过 CRC 与 SHA-256 `4f25693bd2af30b5f4032aba892fa845e89304697aaf9a24cdf8fc78bc06a2a3` 复验。[直接下载 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/a3b12e0bd0eb31f2c4f6c166bb7baac363d21dd5/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
+- [x] 项目来源网址已改为离线溯源说明。第三方许可及正式科学资产保持原样。
 - [x] 对应论文提交为 `2054c9cb8be175e6fd627417109f647cc3c0fd9c`，PDF SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`。71 个程序、8 段 130 行和冻结 04 SHA-256 `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b` 均已对账。[固定 PDF](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/2054c9cb8be175e6fd627417109f647cc3c0fd9c/paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf)
 - [ ] 论文候选版仍将论文内完整源码条款标为待处理。队长确认最终提交口径。附录清单另列约定 71 项之外的可选 B2 隔离检查依赖，保留原范围。[固定附录清单](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/2054c9cb8be175e6fd627417109f647cc3c0fd9c/paper_v2/release/final-candidate/APPENDIX_SOURCE_MANIFEST.json)
 - [x] 已核对论文聊天更新的 307 页完整源码附录清单。按 S 编号，71 个名称、路径、角色及 SHA-256 全部相同，仅清单排列及附录版式发生变化。
