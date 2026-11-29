@@ -24,6 +24,31 @@ EXPERIMENTS = ROOT / "experiments/final_integration"
 INVALID = "INVALID_FOR_STRICT_NESTED_CLAIMS"
 GAP16_TASK = "apmcm_q3_gap16_b6"
 GAP16_CHECKPOINT_SHA = "706b2f9ba5c4d1af375ffbedff087cfbc0111e8d910ee1f103f616b06dd10a85"
+LOCAL_SA_EXPERIMENTS = {
+    "blind12_independent_gap8": "Pool 12 mask-isolated, oracle-informed local SA only",
+    "prelocked_l3_phys": "post-hoc fixed-threshold local SA only",
+    "prelocked_l3_devq": "02+03 in-sample quantile local SA only",
+}
+EN_HARDWARE = re.compile(r"\b(?:SPQC(?:-\d+)?|quantum[- ]hardware|physical QPU)\b", re.I)
+EN_EXECUTION = re.compile(
+    r"\b(?:execut\w*|ran|run(?:s|ning)?|submit\w*|perform\w*|conduct\w*|demonstrat\w*|validat\w*|confirm\w*)\b",
+    re.I,
+)
+EN_TASK = re.compile(r"^\s+(?:hardware\s+)?(?:jobs?|runs?|tasks?|submissions?|experiments?)\b", re.I)
+EN_TASK_QUALIFIER = re.compile(r"\b(?:paid|independen\w*|two|multiple|separate|distinct|[2-9])\b", re.I)
+EN_CLASSIFIES_AS = re.compile(r"\b(?:is|was|were|are)\s+(?:(?:an?|two|paid|independent|real|actual)\s+)*$", re.I)
+EN_EXECUTED_ON = re.compile(
+    r"\b(?:ran|run|executed|performed|conducted|submitted|tested|validated)\s+"
+    r"(?:on|using|via|in|to|with)\s+(?:(?:an?|the|actual|real)\s+)*$", re.I,
+)
+EN_MULTIPLE_TASKS = re.compile(
+    r"\b(?:two|multiple|separate|distinct|independent|[2-9])\s+"
+    r"(?:(?:paid|independent|separate|distinct|real|actual)\s+)*$", re.I,
+)
+EN_DENIED_HARDWARE = re.compile(
+    r"\b(?:no|without|never|not)\s+(?:(?:any|an?|two|paid|independent|actual|real|executed|performed|"
+    r"conducted|run|ran|submitted|on|in|by|using)\s+)*$", re.I,
+)
 
 FORMAL_DOCS = [
     ROOT / "README.md",
@@ -62,6 +87,20 @@ def csv_rows(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(stream))
 
 
+def claims_english_hardware_execution(statement: str) -> bool:
+    """Attribute execution verbs and task counts to non-negated hardware mentions."""
+    for clause in re.split(r"\b(?:but|whereas|while)\b", statement, flags=re.I):
+        for match in EN_HARDWARE.finditer(clause):
+            before, after = clause[:match.start()], clause[match.end():]
+            if EN_DENIED_HARDWARE.search(before):
+                continue
+            if EN_CLASSIFIES_AS.search(before) or EN_EXECUTED_ON.search(before) or (
+                EN_TASK.match(after) and (EN_EXECUTION.search(clause) or EN_TASK_QUALIFIER.search(clause))
+            ):
+                return True
+    return False
+
+
 def assert_scientific_prose(path: Path) -> None:
     """Inspect individual statements and table cells, not document-wide labels."""
     for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
@@ -80,18 +119,33 @@ def assert_scientific_prose(path: Path) -> None:
                 raise AssertionError(f"Withdrawn nested validation asserted: {where}")
             if re.search(r"完整预注册|完全独立预锁定|strictly dev.locked|(?:独立盲池|独立盲发现).{0,12}(?:验证成功|取得|实验)", statement, re.I):
                 raise AssertionError(f"Overstated Q3 supplement: {where}")
-            if re.search(r"blind12_independent_gap8|prelocked_L3_(?:phys|devq)", statement, re.I):
+            for experiment, scope in LOCAL_SA_EXPERIMENTS.items():
+                if not re.search(rf"\b{experiment}\b", statement, re.I):
+                    continue
+                assert not claims_english_hardware_execution(statement), (
+                    f"{where}: {experiment}: unsupported hardware execution claim. "
+                    f"Recorded scope is {scope}; no SPQC task receipts or independent hardware runs "
+                    "for this experiment in the verified ledger."
+                )
                 assert not re.search(
-                    r"(?<!不)(?:是|属于|为|进行了|执行了|完成了|已上|\bis\b|\bwas\b|\bruns?\b)\s*"
-                    r"(?:[一两二12][项次]|an?\s+|two\s+)?"
-                    r"(?:\s*(?:独立|新的|付费|真实|independent|new|paid|real))*\s*SPQC",
-                    statement, re.I,
+                    r"(?<!不)(?:是|属于|为|进行了|执行了|完成了|已上)\s*"
+                    r"(?:[一两二12][项次])?(?:\s*(?:独立|新的|付费|真实))*\s*SPQC",
+                    statement,
                 ), f"Q3 local SA misclassified as SPQC: {where}"
-                assert not re.search(r"独立.{0,8}SPQC.{0,8}(?:真机|实验|任务)|independent\s+SPQC", statement, re.I), (
+                assert not re.search(r"独立.{0,8}SPQC.{0,8}(?:真机|实验|任务)", statement, re.I), (
                     f"Q3 local SA misclassified as SPQC: {where}"
                 )
-            if re.search(r"(?:两次|两项|两个|two|分别)\s*(?:相互)?\s*(?:独立|independent)\s*(?:SPQC\s*)?(?:硬件|真机|hardware)", statement, re.I):
-                assert re.search(r"禁止|不得|不能|并非|不是|not ", statement), f"gap16 shared samples reported as independent hardware tasks: {where}"
+            shared_scope = re.search(r"gap16|共享样本|同一批|shared (?:batch|samples)|\b08\s*/\s*12\b", statement, re.I)
+            if shared_scope:
+                for hardware in EN_HARDWARE.finditer(statement):
+                    before = statement[:hardware.start()]
+                    if EN_TASK.match(statement[hardware.end():]) and EN_MULTIPLE_TASKS.search(before):
+                        assert EN_DENIED_HARDWARE.search(before), f"gap16 shared samples reported as independent hardware tasks: {where}"
+                if re.search(
+                    r"(?:两次|两项|两个|two|分别)\s*(?:相互)?\s*(?:独立|independent)\s*(?:SPQC\s*)?(?:硬件|真机|hardware)",
+                    statement, re.I,
+                ):
+                    assert re.search(r"禁止|不得|不能|并非|不是|not ", statement), f"gap16 shared samples reported as independent hardware tasks: {where}"
 
 
 def assert_portable_paths(path: Path, text: str) -> None:
@@ -146,14 +200,41 @@ def verify_hardware_ledger() -> None:
     assert [r["task_name"] for r in rows] == [
         "apmcm_d_v2_q2_07", "apmcm_d_v2_q2_11", "apmcm_d_v2_q3_08", GAP16_TASK,
     ], "hardware task set"
+    assert set(LOCAL_SA_EXPERIMENTS).isdisjoint(r["task_name"].lower() for r in rows)
+    checkpoints = {}
     for row in rows:
         path = (ROOT / row["checkpoint_path"]).resolve()
         assert path.is_relative_to(ROOT / "experiments"), f"checkpoint outside archive: {row['task_name']}"
         assert path.is_file() and path.name == row["checkpoint_pkl"], f"checkpoint missing or invalid name: {row['task_name']}"
         assert sha256(path) == row["checkpoint_sha256"], f"checkpoint SHA-256 mismatch: {row['task_name']}"
+        checkpoints[row["task_name"]] = path
     for row in rows[:3]:
+        receipt = json.loads((checkpoints[row["task_name"]].parents[2] / "hardware_jobs.json").read_text(encoding="utf-8"))
+        assert receipt["task_name"] == row["task_name"] and receipt["device"] is None and receipt["task_id"] is None
+        result = receipt.get("official_result") or receipt["result"]
+        for field in ("raw_samples", "legal_samples", "oracle_hits", "checkpoint_pkl"):
+            assert str(result[field]) == row[field], f"archived receipt mismatch: {row['task_name']} {field}"
         assert row["device"] == row["platform_task_id"] == "NULL_UNEXPOSED_BY_SDK_1_4_3", "early device/task ID evidence"
     gap16 = rows[-1]
+    task_dir = checkpoints[GAP16_TASK].parents[3]
+    cloud = json.loads((task_dir / "cloud_task.json").read_text(encoding="utf-8"))
+    assert (cloud["task_name"], cloud["task_id"], cloud["device"]) == (
+        gap16["task_name"], gap16["platform_task_id"], gap16["device"],
+    ), "gap16 platform receipt mismatch"
+    assert cloud["new_tasks_submitted_during_followup"] == 1 and cloud["single_task_debit_verified"] is None
+    decoded = [
+        json.loads((task_dir / f"pool_{pool}/spqc_hardware/spqc_summary.json").read_text(encoding="utf-8"))
+        for pool in ("08", "12")
+    ]
+    # The SDK decode summaries omit ID/device; the console receipt supplies those.
+    assert all(
+        row["task_name"] == cloud["task_name"] and row["task_id"] in (None, cloud["task_id"])
+        and row["raw_samples"] == 10 and row["oracle_hits"] == 1
+        and row["best_legal_candidate"]["sample_index"] == 0
+        for row in decoded
+    ), "gap16 decode summaries disagree with the task receipt or recorded hit"
+    assert [row["legal_samples"] for row in decoded] == [7, 4] and decoded[1]["shared_task_with_pool"] == "08"
+    assert decoded[0]["raw_spins_sha256"] == decoded[1]["raw_spins_sha256"], "gap16 summaries must use the same sample batch"
     assert gap16["checkpoint_sha256"] == GAP16_CHECKPOINT_SHA, "gap16 frozen checkpoint SHA-256"
     assert gap16["device"] == "SPQC-550" and gap16["platform_task_id"] == "84480e66fc1a4e279ee0c4127e45d9a6"
     assert gap16["raw_samples"] == "10 (shared)" and gap16["legal_samples"] == "08: 7/10; 12: 4/10"
@@ -216,6 +297,8 @@ assert statuses["Q3-E002"] == statuses["Q3-E003"] == "Resolved - reclassified"
 assert statuses["DATA-E001"] == "Fixed"
 assert statuses["DATA-M001"] == "UNVERIFIED - team leader action"
 
+# Validate the underlying ledger before judging hardware statements in formal prose.
+verify_hardware_ledger()
 # Formal entrances must qualify withdrawn figures; historical archives may retain them.
 for path in FORMAL_DOCS:
     assert_portable_paths(path, path.read_text(encoding="utf-8"))
@@ -226,7 +309,6 @@ assert INVALID in sc04, "SC-04 archived Top-K status"
 sc06 = next(line for line in claims if "**SC-06 " in line)
 for token in ("同一`sample_index=0`", "本地Kaiwu SA", "事后固定阈值", "训练内预测", "oracle-informed"):
     assert token in sc06, f"SC-06 missing evidence qualification: {token}"
-verify_hardware_ledger()
 verify_evidence_tables()
 
 # Historical V2.1 documents are retained but must be explicitly archived.
