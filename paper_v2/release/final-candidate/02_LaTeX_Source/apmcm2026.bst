@@ -138,18 +138,15 @@ FUNCTION {book}
 }
 
 FUNCTION {is.ai.tool}
-{ cite$ "OpenAICodex" =
-    { #1 }
-    { cite$ "OpenAIChatGPT" = }
-  if$
+{ cite$ "OpenAITools" =
 }
 
 FUNCTION {misc}
 { is.ai.tool
-    { format.title
-      note append.field
-      format.authors append.field
-      howpublished append.field }
+    { format.authors
+      format.title append.field
+      howpublished append.field
+      note append.field }
     { format.authors
       format.title append.field
       format.url append.field
@@ -164,7 +161,7 @@ READ
 
 FUNCTION {set.sort.key}
 { is.ai.tool
-    { cite$ "OpenAICodex" = { "1 0" } { "1 1" } if$ }
+    { "1 0" }
     { cite$ "APMCM2026ProblemD" =
         { "2 0" }
         { author empty$

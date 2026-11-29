@@ -39,7 +39,7 @@
 \titleformat{\subsubsection}
   {\normalfont\normalsize\bfseries}{\thesubsubsection}{.5em}{\manuscriptheadinganchor}
 \captionsetup{font=normalsize,labelfont=bf,justification=centering}
-\pdfstringdefDisableCommands{\def\thinspace{}\def\AIgenerated{}}
+\pdfstringdefDisableCommands{\def\thinspace{}}
 \graphicspath{{figures/exports/}{../05_Figures/exports/}}
 
 % The written competition rules call for a number on every page.
@@ -73,7 +73,6 @@
   pdfcreator={XeLaTeX},
   bookmarksnumbered=true
 }
-\DeclareRobustCommand{\AIgenerated}{\hspace{0.15em}\raisebox{0.55ex}{\normalfont\scriptsize AI}}
 
 \begin{document}
 \pagenumbering{roman}
@@ -89,7 +88,7 @@
 \linespread{1.24}\selectfont
 \setlength{\parskip}{8pt}
 
-We rank-order perovskite compositions by their predicted deviation from simultaneous constraints on formation energy, band gap, and band edges. The objective is a dimensionless sum of squared hinge penalties. Classical enumeration provides a reference for testing the finite-precision Ising encodings.\AIgenerated
+We rank-order perovskite compositions by their predicted deviation from simultaneous constraints on formation energy, band gap, and band edges. The objective is a dimensionless sum of squared hinge penalties. Classical enumeration provides a reference for testing the finite-precision Ising encodings.
 % Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, Section I.
 
 For Q1, we averaged each of seven gradient-boosted prediction heads across five ensemble members. Across three grouped five-fold partitions of set 02, the mean absolute error was 2.1980 overall and 3.7009 among rows with true violation below 5. At a nominal target of 90\%, empirical out-of-fold coverage was 89.99\% overall and 81.23\% in the low tail. The frozen Q1 fit scored all 3,703 unlabeled compositions in set 04.
@@ -104,8 +103,6 @@ The hardware reached the known proxy minimum on the tested certified Q2 and gap1
 % Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-01, SC-05 and SC-06.
 \par
 \endgroup
-\vspace{4pt}
-{\footnotesize\textit{The AI mark identifies AI-assisted drafting. The disclosure in Section~\ref{sec:introduction} describes its scope.}\par}
 \vspace{9pt}
 {\raggedright
 \keywords{%
@@ -143,6 +140,7 @@ The hardware reached the known proxy minimum on the tested certified Q2 and gap1
 
 \clearpage
 \AddToHook{env/thebibliography/begin}{\raggedright\linespread{1.13}\selectfont\interlinepenalty=10000}
+\nocite{OpenAITools}
 \bibliographystyle{apmcm2026}
 \bibliography{references,ai_disclosure/tool_reference,contest_sources}
 \label{last-manuscript-page}
