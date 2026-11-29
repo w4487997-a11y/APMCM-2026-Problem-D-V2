@@ -7,23 +7,27 @@
 | 制品 | 位置与版本 | SHA-256 |
 | --- | --- | --- |
 | 当前最终候选 PDF | `codex/v2-paper-final-candidate`。30 页，正文和参考文献 22 页，附录 5 页。[固定 PDF 制品提交](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/2054c9cb8be175e6fd627417109f647cc3c0fd9c/paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf) | `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3` |
-| 独立支撑 ZIP | `submission/supporting_materials_30p/Dapmcm26312030fj.zip`，308 个成员，52,058,183 字节。[已核验的 GitHub 下载](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/e149b8455d3ca3718a272cb91661a981cccd9ec8/submission/supporting_materials_30p/Dapmcm26312030fj.zip) | `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d` |
+| 独立支撑 ZIP（提交版） | `submission/supporting_materials_30p/Dapmcm26312030fj.zip`，308 个成员，52,043,521 字节（49.63 MiB）。[已核验的 GitHub 下载](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/722bb05f28a3d13b8d58910830da0561bd693dc4/submission/supporting_materials_30p/Dapmcm26312030fj.zip) | `cbc97457775b46471cdf7d89e65772384a7917f0a03e739589fc32c4c12f8859` |
 | 正式 04 预测 | ZIP 成员 `09_04_Predictions/q1_holdout_predictions.csv`，3,703 条记录、10 列。 | `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b` |
 
 - **论文。** 既有定向封版记录保留了洁净重编译和逐页验收。本次重新下载固定提交的 30 页 PDF，与 Git 制品及指定 SHA-256 核对一致。摘要已写为 “We rank-order perovskite compositions”。第 26 页说明 `01_Source_Code/` 与 ZIP 根目录的对应路径。第 28–30 页当前 8 段、130 行的行号、续行、运算符和首行缩进均逐行对照原文件核验。[当前附录清单](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/2054c9cb8be175e6fd627417109f647cc3c0fd9c/paper_v2/release/final-candidate/APPENDIX_SOURCE_MANIFEST.json)
 - **源码与 ZIP。** 71 个程序的编号、路径、分类、字节数及 SHA-256 在两边清单一致。ZIP 的 71 组两路径副本逐字节相等，当前 8 段摘录可从 ZIP 的完整程序按原始行号取得。ZIP CRC 和内部清单的 307 个成员 SHA-256 均通过。
 - **04 与冻结资产。** 04 的完整 CSV 与 `main` 冻结版逐字节相同，前六列与原公开输入顺序一致。两分支的冻结资产均与 `main` 一致。核验 `main` 的 47 项正式交付、ZIP 收录的 46 项、3 份冻结权重及 30 个有归档映射的矩阵或回执路径。1 项混合元素表按原记录暂缓入包。
-- **历史版本。** 打包时所用《首页排版优化》PDF SHA-256 为 `21fdd7bab069eca9425a0cf00daf071c491a08aeab143f59345610af8d111640`。ZIP 内的 README、5 段共 94 行摘录和打包清单记录这一历史版本。当前 PDF 以表中哈希为唯一版本标识。这一差异限于历史文档和展示摘录，完整程序、预测和科学资产对账通过。ZIP 本体及包内清单沿用打包字节。
+- **历史版本。** 打包时所用《首页排版优化》PDF SHA-256 为 `21fdd7bab069eca9425a0cf00daf071c491a08aeab143f59345610af8d111640`。ZIP 内的 README、5 段共 94 行摘录和打包清单记录这一历史版本。当前 PDF 以表中哈希为唯一版本标识。这一差异限于历史文档和展示摘录，完整程序、预测和科学资产对账通过。提交版对包内历史说明所作的两处链接调整见下节。
 
 ## ZIP 发布和下载复验
 
-ZIP 本体已作为普通 Git 二进制文件上传至 `codex/v2-supporting-materials-30p`，路径为 `submission/supporting_materials_30p/Dapmcm26312030fj.zip`。制品提交为 `e149b8455d3ca3718a272cb91661a981cccd9ec8`。从 GitHub 完整下载后实测 **52,058,183 字节（49.65 MiB）**，CRC 通过，与本地逐字节一致。SHA-256 为 `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d`。[直接下载 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/e149b8455d3ca3718a272cb91661a981cccd9ec8/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
+提交版 ZIP 位于 `codex/v2-supporting-materials-30p` 的 `submission/supporting_materials_30p/Dapmcm26312030fj.zip`。制品提交为 `722bb05f28a3d13b8d58910830da0561bd693dc4`。从 GitHub 固定地址重新下载后，实测 **52,043,521 字节（49.63 MiB）**，CRC 通过，与本地制品逐字节一致。SHA-256 为 `cbc97457775b46471cdf7d89e65772384a7917f0a03e739589fc32c4c12f8859`。[下载提交版 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/722bb05f28a3d13b8d58910830da0561bd693dc4/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
+
+- 下载并校验用户指定原版后，备份原件，在副本中删除根目录 `README.md` 的项目浏览链接，并将 `05_Validation_and_Audit/audit/reviews/PRE_PAPER_SCIENTIFIC_CORRECTION_REPORT.md` 中的项目 PR 浏览链接改为保留编号的纯文本。原科学基线 SHA、PR 编号和来源信息保留。
+- 包内 `MANIFEST_SHA256.json` 只重算以上两个成员的大小和 SHA-256，其余 305 项与原包逐字节一致。308 个成员的 CRC、完整解压和包内 307 条大小及 SHA-256 记录均通过。71 个程序的两组路径、源程序清单、冻结模型、矩阵、实验结果、正式 04 预测、第三方来源和历史 AI 记录字节相同。
+- 本次验证只读取既有制品，未运行训练、预测或实验。
 
 当前 30 页论文以 `codex/v2-paper-final-candidate` 的 `2054c9cb8be175e6fd627417109f647cc3c0fd9c` 为准，PDF SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`。04 预测为 3,703 条记录、10 列，SHA-256 为 `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b`。[固定 PDF](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/2054c9cb8be175e6fd627417109f647cc3c0fd9c/paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf)
 
 本次逐条核对 PDF 第 26–27 页的 71 个程序索引及 ZIP 内 71 组同字节程序路径。第 28–30 页八段 130 行按原始行号与固定提交 LaTeX 摘录及 ZIP 完整程序核验。308 个 ZIP 成员通过 CRC，307 项包内文件的 SHA-256 与清单一致。04 CSV 与冻结版逐字节一致，11 件官方原始材料均无同字节副本，04 表无隐藏真值列。已逐项复核 46 项收录的正式交付、3 份冻结模型、22 条矩阵逻辑路径与 35 条回执及样本逻辑路径，均与科学基线一致。
 
-论文分支的 `RELEASE_MANIFEST.json` 保留发布时的本地存储记录。本支撑分支记录 GitHub 实际下载位置，论文分支和归档字节保持原样。
+论文分支的 `RELEASE_MANIFEST.json` 保留当时配对的历史 ZIP 哈希。当前提交版 ZIP 以本报告所列固定地址和哈希为准，配对论文 PDF 未变。原始 ZIP 保留于提交 `e149b8455d3ca3718a272cb91661a981cccd9ec8`，SHA-256 为 `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d`。[下载原始归档 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/e149b8455d3ca3718a272cb91661a981cccd9ec8/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
 
 待人工核对事项包括实际 04 栏位与提交回执、原始组分公开列及混合元素属性的许可边界。论文附录清单继续将论文内完整源码条款标为待处理。竞赛平台状态仍为未提交。见[待确认清单](SUPPORTING_MATERIALS_UNRESOLVED.md)与[发布文件 SHA-256](SUPPORTING_MATERIALS_SHA256.txt)。
 
@@ -35,7 +39,7 @@ ZIP 本体已作为普通 Git 二进制文件上传至 `codex/v2-supporting-mate
 
 | 项目 | 独立结果 |
 | --- | --- |
-| 最终 ZIP | `Dapmcm26312030fj.zip`，308 项，52,058,183 字节（49.65 MiB），通过 200 MB 上限 |
+| 原始 ZIP | `Dapmcm26312030fj.zip`，308 项，52,058,183 字节（49.65 MiB），通过 200 MB 上限 |
 | ZIP SHA-256 | `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d` |
 | 04 预测 | `09_04_Predictions/q1_holdout_predictions.csv`，3,703 条记录、10 列，ID、顺序与数值逐字节匹配 GitHub 冻结版本 |
 | 04 SHA-256 | `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b` |
