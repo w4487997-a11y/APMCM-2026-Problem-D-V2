@@ -1,0 +1,69 @@
+\section[Ising Mapping, Hardware Precision and Cost]{Ising Mapping, Hardware Precision and Cost\AIgenerated}
+\label{sec:ising-hardware-cost}
+
+\subsection{Energy mapping and precision}
+\subsubsection{QUBO-to-Ising mapping}
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, section 3.
+% Evidence: handoff/final/paper/PAPER_EVIDENCE_INDEX.md, historical float and gap16 entries.
+% Evidence: handoff/final/evaluation/p0_conflict_reconciliation.csv, P0-04.
+An affine change of variables relates a binary quadratic objective to an Ising energy~\cite{Ceselli2023Encodings}. Write the binary energy as $E_Q(x)=x^\top Qx+o$, where $Q$ is upper triangular and $o$ is its constant offset. Set the augmented spin vector to $(2x-1,+1)$ when constructing the mapping. In a returned sample, use the reference spin $s_{\rm ref}$ to decode
+\begin{equation}
+  x_i=\frac{s_i s_{\rm ref}+1}{2},
+  \qquad
+  E_I(s)=-s^\top Js=-2\sum_{i<j}J_{ij}s_i s_j .
+  \label{eq:ising-reference-decode}
+\end{equation}
+The final equality uses the symmetry and zero diagonal of $J$. Each off-diagonal pair contributes twice. The relative spin product preserves decoded bits under a global sign flip. The last reference spin has zero-based index 104 for the 105-spin Q2 encoding and 208 for the 209-spin Q3 encoding.
+
+Let $d_i=Q_{ii}$ and $q_{ij}=Q_{ij}$ for $i<j$, with $q_{ji}=q_{ij}$ in coefficient sums. Substituting Eq.~\eqref{eq:ising-reference-decode} gives the constant bias $b$ and the coefficient $h_i$ of $s_i s_{\rm ref}$:
+\begin{equation}
+ b=\tfrac12\sum_i d_i+\tfrac14\sum_{i<j}q_{ij},
+ \qquad h_i=\tfrac12 d_i+\tfrac14\sum_{j\ne i}q_{ij}.
+ \label{eq:ising-expansion}
+\end{equation}
+The unscaled symmetric couplings are $J_{ij}=-q_{ij}/8$ for $i<j$ and $J_{i,\rm ref}=-h_i/2$. The minus signs and factors account for the energy convention and the two contributions per pair. If $J$ is multiplied by a positive scale $a$, the recovery is $E_Q=E_I/a+b+o$. The archived floating conversions use $a=1$, the certified Q2 matrices use $a=8$, and gap16 uses $a=16$. Each encoding has its own bias and offset. Figure~\ref{fig:ising-mapping} illustrates the historical floating and gap16 cases.
+
+\subsubsection{Integer precision and acceptance}
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, section 3.
+% Evidence: handoff/final/paper/PAPER_EVIDENCE_INDEX.md, historical float and gap16 entries.
+% Evidence: handoff/final/evaluation/p0_conflict_reconciliation.csv, P0-04.
+The signed \texttt{int8} range is $[-128,127]$. The gap16 matrix lies in $[-110,14]$ and uses the integer coefficients of the rescaled QUBO expansion. That exact expansion represents the already quantized objective. Changes to coefficients can alter energy differences and hence the ranking of states~\cite{Muecke2025QuboCompression}. The local SDK precision check is a separate step and depends on how the matrix is passed. In the archived \texttt{L2\_x4} check at SDK multiplier $0.25$, the \texttt{int8} input failed while the \texttt{int64} input passed. The archived \texttt{L3\_x1} and \texttt{L4\_x1} checks at multiplier 1 passed with both input types.
+
+The historical Pool 12 floating check recorded a maximum SDK-versus-direct Ising difference of $1.0913936421275139\times10^{-11}$. After adding back bias and offset, the maximum QUBO round-trip difference was $5.3583804060508555\times10^{-12}$. Both were below the historical tolerance of $10^{-8}$. The separate gap16 receipt check matched recomputed integer energies against all ten reported energies in its shared batch, with maximum difference $0.0$. These checks establish arithmetic consistency at two different stages. Candidate rank fidelity requires a separate comparison of legal integer energies with the frozen scores.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{F08_qubo_ising_mapping.pdf}
+  \caption{QUBO-to-Ising conversion and energy recovery. The historical Pool 12 check uses floating-point energies. The gap16 comparison uses integer energies from the shared SPQC receipt.\AIgenerated}
+  \label{fig:ising-mapping}
+\end{figure}
+
+\subsection{Execution and cost}
+\subsubsection{Local SA and SPQC workflow}
+% Evidence: handoff/final/quantum/spqc_hardware_ledger.csv, task_order 1 through 4.
+% Evidence: handoff/final/quantum/q2_summary.json, 07 and 11.
+% Evidence: handoff/final/quantum/q3_primary_spqc_summary.json, v2_followup_spqc_primary.
+Local simulated annealing (SA) runs on the archived matrices are recorded separately from SPQC submissions. The SDK checks precision, submits the hardware task and retrieves spin vectors. On return, we decode the relative spins, check each one-hot block and the pool mask, and recompute the Ising energy. A proxy hit is a legal decoded state matching the classically enumerated proxy optimum.
+
+Figure~\ref{fig:hardware-workflow} summarizes the four archived SPQC tasks. The Q2 Pool 07 and Pool 11 tasks each yielded one legal sample and one proxy hit out of ten. The Q3 baseline on Pool 08 yielded zero legal samples out of ten. Device models and platform task IDs for these first three submissions were unreported by the SDK. The fourth task, gap16, is documented on SPQC-550. It returned one batch of ten vectors. Pool 08 admits seven of these and Pool 12 admits four. Both masks admit the same sample at index 0, which decodes to candidate 13153 at energy $-17796$.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{F09_hardware_workflow.pdf}
+  \caption{Local simulated annealing and the four SPQC tasks. Both Q3 masks accepted the same proxy-optimal vector at index 0. Of the ten vectors, seven satisfied the Pool 08 mask and four satisfied the Pool 12 mask.\AIgenerated}
+  \label{fig:hardware-workflow}
+\end{figure}
+
+\subsubsection{Time accounting and cost evidence}
+% Evidence: handoff/final/quantum/timing_and_cost_breakdown.csv, Q3_08_12_SPQC_gap16.
+% Evidence: handoff/final/quantum/spqc_hardware_ledger.csv, task_order 4 and account_quota_note.
+For gap16, the platform reports 9.464 ms per evolution. From task creation, 28 s elapsed to the platform's recorded finish and 36 s to observation by the SDK. These wall-time windows overlap and describe different endpoints. For the local runs, the archive tracks solver time separately from candidate loading, conversion and decoding. Solver benchmarks similarly depend on which preparation and observation stages are included~\cite{Ceselli2023Encodings}.
+
+For example, the archived certified-int8 local run for Q2 Pool 07 recorded
+0.027 s to load candidates, 0.028 s to enumerate, build, and audit,
+0.052 s for SDK conversion, 0.080 s for precision trials, 3.058 s for SA,
+and 0.071 s to verify and decode. These are local execution stages for one
+configuration.
+% Evidence: handoff/final/quantum/timing_and_cost_breakdown.csv, Q2_07 / certified_int8 row.
+
+The console displayed an optimization balance of 159 before and 155 after the observed sequence. These two readings leave individual debits and monetary charges undetermined. The recorded sample budgets and timing windows describe the executions above. Comparing solver performance would require matched workloads and consistent end-to-end timing.

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="389" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 389" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="389"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-389)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="480" height="389" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="364" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,728) scale(1,-1)">Overall research framework</text>
+			<text x="18" y="347" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,694) scale(1,-1)">Frozen V2.2 workflow for composition screening and optimization</text>
+			<rect x="18" y="296" width="444" height="40" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="30" y="320" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,640) scale(1,-1)">Ordered composition (A, B, X)</text>
+			<text x="30" y="305" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,610) scale(1,-1)">Shared architecture   PlanC_C5__bag5</text>
+			<path d="M 240,296 L 240,287 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 125,287 L 355,287 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 125,287 L 125,281 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="125 276, 122 281.1962, 128 281.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<path d="M 355,287 L 355,281 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="355 276, 352 281.1962, 358 281.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<rect x="18" y="225" width="214" height="50" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="30" y="259" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,518) scale(1,-1)">Q1  Surrogate fit</text>
+			<text x="30" y="244" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,488) scale(1,-1)">Fit weights on pool 02 only</text>
+			<text x="30" y="230" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,460) scale(1,-1)">03 participated in model selection</text>
+			<rect x="248" y="225" width="214" height="50" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="260" y="259" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,518) scale(1,-1)">Q2/Q3  Surrogate refit</text>
+			<text x="260" y="244" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,488) scale(1,-1)">Refit weights on pools 02 + 03</text>
+			<text x="260" y="230" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,460) scale(1,-1)">Freeze a separate weight set</text>
+			<path d="M 125,225 L 125,218 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="125 213, 122 218.1962, 128 218.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<path d="M 355,225 L 355,218 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="355 213, 352 218.1962, 358 218.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<rect x="18" y="162" width="214" height="50" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="30" y="196" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,392) scale(1,-1)">Frozen point scores</text>
+			<text x="30" y="181" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,362) scale(1,-1)">Rank pool 04 by V-hat</text>
+			<text x="30" y="167" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,334) scale(1,-1)">Pool 04 has no public labels</text>
+			<rect x="248" y="176" width="214" height="36" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="260" y="196" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,392) scale(1,-1)">Frozen point scores</text>
+			<text x="260" y="181" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,362) scale(1,-1)">V-hat for 07 / 11 and 08 / 12</text>
+			<path d="M 125,162 L 125,152 Z" style="stroke: rgb(53%,31%,11%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 2;"/>
+			<polygon points="125 147, 122 152.1962, 128 152.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,31%,11%); fill-rule: evenodd;"/>
+			<rect x="18" y="95" width="214" height="50" rx="5" ry="5" style="stroke: rgb(53%,31%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(98%,94%,90%); fill-rule: evenodd;"/>
+			<text x="30" y="129" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(53%,31%,11%); stroke:none;" transform="translate(0,258) scale(1,-1)">Auxiliary risk diagnostics</text>
+			<text x="30" y="114" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,228) scale(1,-1)">Report empirical uncertainty</text>
+			<text x="30" y="100" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,200) scale(1,-1)">Keep the point-score ranking fixed</text>
+			<path d="M 355,176 L 355,169 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="355 164, 352 169.1962, 358 169.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<rect x="248" y="127" width="214" height="36" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="260" y="147" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,294) scale(1,-1)">Exhaustive legal enumeration</text>
+			<text x="260" y="132" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,264) scale(1,-1)">Record the surrogate optimum</text>
+			<path d="M 355,127 L 355,120 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="355 115, 352 120.1962, 358 120.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<rect x="248" y="78" width="214" height="36" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="260" y="98" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,196) scale(1,-1)">QUBO and Ising encoding</text>
+			<text x="260" y="83" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,166) scale(1,-1)">Map frozen scores to solver inputs</text>
+			<path d="M 355,78 L 355,71 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="355 66, 352 71.19615, 358 71.19615" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<rect x="248" y="15" width="214" height="50" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="260" y="49" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,98) scale(1,-1)">Audit returned samples</text>
+			<text x="260" y="34" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,68) scale(1,-1)">Decode and check masks and energy</text>
+			<text x="260" y="20" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,40) scale(1,-1)">Track local SA and SPQC separately</text>
+			<path d="M 18,70 L 232,70 Z" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="18" y="52" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,104) scale(1,-1)">Evidence scope</text>
+			<text x="18" y="35" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,70) scale(1,-1)">Surrogate ranking and solver reachability</text>
+			<text x="18" y="19" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,38) scale(1,-1)">Physical properties await validation</text>
+		</g>
+	</g>
+</svg>

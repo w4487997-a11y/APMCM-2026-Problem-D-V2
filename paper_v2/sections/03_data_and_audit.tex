@@ -1,0 +1,43 @@
+\section[Data and Audit]{Data and Audit\AIgenerated}
+\label{sec:data-audit}
+
+\subsection{Splits and candidate pools}
+
+\subsubsection{Development and prediction splits}
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, pools 02--04 and fit flags.
+% Evidence: handoff/final/FINAL_MODEL_SPECIFICATION.md, sections I--II.
+The development data use the ordered key $(A,B,X)$. The public label audit
+recorded 10,824 zero-gap rows in 02 and 3,828 in 03. These observations
+remain in the data as zero-gap cases for the two-regime model.
+% Evidence: audit/q1_label_audit.json, observed_labeled_splits.zero_gap.
+For Q1, pool~\texttt{02} supplies 11,256 labeled rows for fitting.
+The internal evaluation is grouped by the ordered pair $(A,B)$, so rows with the same pair and different $X$ stay in the same fold. The archive contains three five-fold partitions of \texttt{02}. Grouping tests transfer to held-out ordered pairs within the development data and makes the evaluation target more specific than a row-wise random split \cite{Roberts2017BlockedValidation}.
+
+Pool~\texttt{03} contains 3,969 labeled rows and informed model selection. Reusing a selection set to estimate generalization error can bias the estimate~\cite{Varma2006SelectionBias}. We therefore use its archived results as a historical comparison. The final Q1 weights were fitted on \texttt{02} alone. The model used for Q2 and Q3 shares the selected specification and was fitted separately on \texttt{02}+\texttt{03}, totaling 15,225 rows. Pool~\texttt{04} is the prediction-only holdout for Q1. Its 3,703 rows have no public physical-property labels, so prediction rankings are available and predictive accuracy on that pool is unmeasured.
+
+\subsubsection{Full and blind candidate pools}
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, counts and overlap for 07/11 and 08/12.
+% Evidence: handoff/final/paper/FINAL_PAPER_HANDOFF.md, section I.3, truth overlap.
+The optimization pools define the legal search domains shown in Figure~\ref{fig:dataset-splits}. For Q2, pool~\texttt{07} has 2,704 compositions at fixed $X=\mathrm{NO}_2$. Of these, 2,175 have exact composition matches in \texttt{02}+\texttt{03}, including 1,608 in \texttt{02} and 567 in \texttt{03}. The other 529 compositions form the blind subset \texttt{11}. For Q3, pool~\texttt{08} has 8,112 compositions across $\mathrm{O}_3$, $\mathrm{NO}_2$, and $\mathrm{FO}_2$. Its 6,525 exact matches comprise 4,824 rows from \texttt{02} and 1,701 from \texttt{03}. The remaining 1,587 form \texttt{12}. On ordered composition keys, \texttt{11} and \texttt{12} are the intersections of \texttt{04} with \texttt{07} and \texttt{08}, respectively. Both subsets lack public labels. On either subset, the reported optimum and any recovery by a solver are defined against the frozen surrogate scores.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{F02_dataset_splits.pdf}
+  \caption{Exact ordered-key matches to 02+03 and the blind portions of the optimization pools. The reverse-orientation audit applies to holdout 04.\AIgenerated}
+  \label{fig:dataset-splits}
+\end{figure}
+
+\subsection{Dependence and data provenance}
+
+\subsubsection{Exact and reverse-orientation overlap}
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, 04 scientific_claim_boundary and 04/11/12 exact overlap.
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-04.
+An exact overlap requires the same $(A,B,X)$ in both pools. The reverse-orientation check instead looks for $(B,A,X)$ at the same $X$. The audit found no exact matches to \texttt{02}+\texttt{03} among the 3,703, 529, and 1,587 rows of \texttt{04}, \texttt{11}, and \texttt{12}, respectively. A reversed composition appears in the labeled pools for 2,989 of the 3,703 rows of \texttt{04}. The reversed pairs show that most holdout compositions have a related orientation in the labeled data. The site swap changes the key and can change the properties. The exact- and reverse-match checks therefore answer different questions about overlap. Chemical coverage can affect how well material-property models transfer to a new domain~\cite{Li2023MaterialsGeneralizability}. The archive gives no reverse-overlap counts for \texttt{11} or \texttt{12}.
+
+\subsubsection{Feature provenance and leakage checks}
+% Evidence: handoff/final/provenance/element_provenance.json, table_sha256, property_definitions, columns_used_by_model.
+% Evidence: handoff/final/provenance/V2_ELEMENT_SOURCE_AND_CONVENTION.md, locked P01--P09 conventions and runtime boundary.
+% Evidence: handoff/final/paper/LIMITATIONS.md, item 6.
+The feature pipeline uses the composition and deterministic elemental properties. It looks up $A$ and $B$ separately in a versioned table covering 56 elements and uses the anion stoichiometry for its derived descriptors. Composition-based representations and elemental descriptors provide methodological precedents \cite{Ward2016Magpie,Goodall2020Roost}. The V2.2 manifest identifies the specific feature table by its SHA-256 digest. Its provenance record lists the retained conventions and units, including representative CIAAW atomic weights, NIST ionization energies and electron-shell counts, and neutral-atom radii from the Rahm dataset. For P05 electronegativity and P07 covalent radii, the audit cross-checked the locked values against secondary tabulations and records the limits of access to the original journal PDFs.
+
+The prediction inputs are available from composition at inference time. The physical-property labels supply supervised targets on the labeled data. The final feature matrix contains 74 nominal columns and 69 distinct value columns; the archived model retains the redundant columns. This provenance and the split audit delimit the data and features used in the frozen evaluation.

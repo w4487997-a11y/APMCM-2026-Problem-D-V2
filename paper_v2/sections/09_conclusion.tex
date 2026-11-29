@@ -1,0 +1,26 @@
+\section[Conclusion]{Conclusion\AIgenerated}
+\label{sec:conclusion}
+
+\subsection{Answers and limits}
+\subsubsection{Answers to Q1, Q2 and Q3}
+% Evidence: handoff/final/paper/FINAL_RESULTS_TABLE.csv, Q1 02 and unlabeled pools rows.
+% Evidence: handoff/final/quantum/q2_summary.json, 07 and 11.
+% Evidence: handoff/final/quantum/q3_primary_spqc_summary.json, v2_followup_spqc_primary.
+\textbf{Q1.} The frozen composition surrogate achieved a dimensionless MAE of 2.1980 on three grouped cross-validation splits of set 02 and supplied predictions for all 3,703 rows of unlabeled set 04.
+
+\textbf{Q2.} Enumeration of the frozen scores identified $\mathrm{LaTiO_2N}$ (13153) as the proxy optimum in both fixed-anion pools. With certified encodings, both Q2 hardware tasks returned it once in ten samples.
+
+\textbf{Q3.} Enumeration again selected 13153 in both joint-search pools. One gap16 task returned ten vectors. The Pool 08 and 12 masks admitted seven and four vectors, respectively, with a shared proxy-optimal hit at sample index 0.
+
+\subsubsection{Scope of practical interpretation}
+% Evidence: handoff/final/paper/LIMITATIONS.md, items 1--5.
+The scores prioritize candidate 13153 for independent physical characterization. Its feasibility remains unverified. SPQC reached the known proxy optimum in the two Q2 runs and the gap16 follow-up, at their recorded sample counts. A comparison of end-to-end speed and cost would require matched budgets and task-level debit records.
+
+\subsection{Evidence and future verification}
+\subsubsection{Evidence available for review}
+% Evidence: handoff/final/paper/PAPER_EVIDENCE_INDEX.md, FINAL_MANIFEST.json and OUTPUT_HASHES.json.
+The evidence index links the formulas, frozen scores, matrix certificates and task receipts. The manifest and file hashes identify the versions used.
+
+\subsubsection{Remaining validation questions}
+% Evidence: handoff/final/paper/LIMITATIONS.md, items 1--6.
+Independent electronic-structure calculations and experiments would test the candidate's predicted properties. Validation on held-out chemical families would assess transfer and low-tail errors beyond the present grouped splits. Independent hardware batches under matched sampling budgets and timing scopes would assess repeatability. Verified task-level debits are needed to compare costs.

@@ -1,0 +1,71 @@
+\section[Q1: Surrogate Modeling and Screening]{Q1: Surrogate Modeling and Screening\AIgenerated}
+\label{sec:q1-surrogate}
+
+\subsection{Frozen surrogate architecture}
+\subsubsection{Composition features and model selection}
+% Evidence: handoff/final/FINAL_MODEL_SPECIFICATION.md, section 1.
+% Evidence: handoff/final/paper/FINAL_PAPER_HANDOFF.md, section 1.
+% Evidence: handoff/final/paper/LIMITATIONS.md, item 6.
+% Evidence: handoff/final/provenance/element_provenance.json, columns_used_by_model.
+The primary surrogate, \texttt{PlanC\_C5\_\_bag5}, uses ordered composition $(A,B,X)$ as its input. Its 74 nominal features comprise three site codes, 48 elemental-property descriptors, six stoichiometric descriptors, and 17 valence and charge descriptors. The frozen feature audit records 69 distinct columns of values. Elemental descriptors derived from composition have precedent in materials informatics~\cite{Ward2016Magpie}. The descriptors used here follow the project's locked elemental-property table and feature conventions.
+
+Each head uses histogram-based gradient boosting with \texttt{max\_features=0.85} and five ensemble seeds, 42, 1729, 31415, 2026, and 777. Gradient boosting forms an additive model by fitting successive stages to improve the chosen loss~\cite{Friedman2001GradientBoosting}. Here the five members vary the feature sampling and are averaged at the head level. The three-site ordinal model \texttt{PlanB\_B2\_\_single} remains a backup that requires no external elemental-property table. We retain the frozen C5 configuration to preserve the link between its scores and the archived Q2/Q3 matrices and hardware runs. The 58-feature model remains a supplementary comparison.
+
+\subsubsection{Seven heads and penalty assembly}
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, section 1, PlanC_C5__bag5 assembly.
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-07.
+The seven heads estimate formation energy, the probability and conditional size of a positive gap, and VBM and CBM in each gap regime. Isayev et al.\ used crystal-structure descriptors to classify metals and insulators before predicting the band gap for materials classified as insulators~\cite{Isayev2017FragmentDescriptors}. The V2 composition-based heads supply probabilities and conditional estimates for the score in Figure~\ref{fig:q1-surrogate}. With ensemble member index $s$, set $p=\frac{1}{5}\sum_{s=1}^{5}p_s(g>0\mid x)$ and let $\hat g_+=\max(0,\hat g_{\mathrm{pos}})$, where $\hat g_{\mathrm{pos}}$ is the mean conditional gap prediction. The mixed band edges and the final score are
+\begin{align}
+\hat v &= (1-p)\hat v_0+p\hat v_1, &
+\hat c &= (1-p)\hat c_0+p\hat c_1, \label{eq:q1-edge-mixture} \\
+\widehat V &= H(\hat f-0.21)+H(5.73-\hat v)
+          +H(\hat c-4.50) \notag \\
+       &\quad +(1-p)\,7.84+p\,\mathrm{GapPen}(\hat g_+).
+\label{eq:q1-score-mixture}
+\end{align}
+The estimated band edges and formation energy are head means. The gap penalty is $\mathrm{GapPen}(g)=H(1.4-g)+H(g-3.1)$, as in Eq.~\eqref{eq:official-violation}. Averaging the heads before applying the nonlinear penalties determines the point score. The zero-gap branch contributes 7.84 before weighting. The nonnegative projection applies to the surrogate's positive-gap head, while the true penalty takes the original signed gap. The public 02 and 03 labels contained no negative gaps.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{F03_surrogate_architecture.pdf}
+  \caption{The Q1 score combines head means across five fitted members. Separately assembled member scores measure ensemble spread. The lower panels show the signed true-gap penalty and the surrogate mixture.\AIgenerated}
+  \label{fig:q1-surrogate}
+\end{figure}
+
+\subsection{Validation and uncertainty}
+\subsubsection{Grouped validation and screening metrics}
+% Evidence: handoff/final/evaluation/formal_model_selection_evidence.json,
+% cv_02_3split_comparison and historical_03_frozen_evaluation.
+% Evidence: handoff/final/paper/FINAL_RESULTS_TABLE.csv, Q1 Surrogate rows.
+% Evidence: experiments/v2_1/02_feature_marginal_contribution/controlled_3split_metrics.csv, D_74d_bag5_mf0.85 / ALL_02 rows.
+The 02 evaluation uses three five-fold splits with split seeds 42, 1729, and 31415, keeping each ordered $(A,B)$ group within a fold. Split seeds control fold assignment. Ensemble seeds control the fitted members. Grouping follows the dependence structure relevant to the evaluation~\cite{Roberts2017BlockedValidation}. We report dimensionless MAE on all 02 rows, MAE on the true low tail $V<5$, and the screening score $\mathrm{Scr}=(O_{25}+O_{50})/2$, where $O_k$ is top-$k$ overlap as a fraction of $k$.
+
+The primary model reaches MAE 2.1980, low-tail MAE 3.7009, and Scr 0.4400, with $O_{25}=0.36$ and $O_{50}=0.52$. Across the three archived partitions, overall MAE ranged from 2.1959 to 2.2021 and low-tail MAE from 3.5018 to 3.8181. The splits reuse the same 02 rows. The 58-feature, seven-member comparison lowered overall MAE by 0.0016 while changing both the feature set and ensemble size. In the five-member D4 ablation, low-tail MAE rose to 8.3207. Figure~\ref{fig:q1-performance} separates the historical 03 replay, where MAE was 2.0724. Set 03 informed model selection, so its replay is a historical comparison.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{F04_q1_performance.pdf}
+  \caption{Mean Q1 performance across three grouped splits of 02. The 03 row is a historical replay on a split that informed model selection.\AIgenerated}
+  \label{fig:q1-performance}
+\end{figure}
+
+\subsubsection{Risk diagnostics and split conformal}
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, section 2.
+% Evidence: handoff/final/uncertainty/conformal_02_validation.json, marginal and subgroup means.
+% Evidence: handoff/final/uncertainty/independent_conformal_audit.json, means and statistical_note.
+The population standard deviation $\sigma_5$ of the five separately assembled member scores measures ensemble spread. With $\sigma_{\mathrm{safe}}=\max(\sigma_5,0.05)$, the normalized residual is $|V-\widehat V|/\sigma_{\mathrm{safe}}$. The empirical interval is
+$[\max(0,\widehat V-q\sigma_{\mathrm{safe}}),\widehat V+q\sigma_{\mathrm{safe}}]$.
+In the out-of-fold (OOF) diagnostic, each held fold uses the linear 90th percentile from the other OOF folds, whose predictions use different fitted models. Mean overall and true-low-tail coverages are 89.99\% and 81.23\%, from 11,256 and 222 rows per run, respectively.
+
+Split conformal separates model fitting from calibration~\cite{Lei2018PredictiveInference}. The archived group-isolated evaluation uses one fitted model per split and disjoint ordered-pair groups for fit, calibration, and evaluation. The 02 mean is 90.13\% overall and 85.66\% at $V<5$, from 2,247 evaluation rows per split with 48, 44, and 49 low-tail rows. The 02+03 split gives 89.75\% and 80.70\% on 3,045 and 57 rows. The nominal order statistic at target $1-\alpha$ has rank $\lceil(n_{\rm cal}+1)(1-\alpha)\rceil$. At $\alpha=0.10$, this gives ranks 2024 and 2742 for calibration sizes 2,247 and 3,045. The archived \texttt{higher} rule used ranks 2025 and 2743, respectively. Ties can leave the selected value unchanged. The effect of using the nominal ranks remains unverified. Group isolation alone does not establish row exchangeability. The 90\% line in Figure~\ref{fig:observed-coverage} marks the target, and all plotted results are empirical. A marginal coverage statement cannot establish coverage within every subgroup~\cite{Barber2021ConditionalLimits}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{F05_observed_coverage.pdf}
+  \caption{Empirical interval coverage overall and for true $V<5$. The dashed line marks the 90\% target. The 02 group-disjoint result averages three evaluation rates.\AIgenerated}
+  \label{fig:observed-coverage}
+\end{figure}
+
+% Evidence: handoff/final/evaluation/shortlist_03_and_pools_check.json, historical 03 row 1449.
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-04 and SC-05.
+On 03, candidate 1449 ($\mathrm{BaAlFO_2}$) illustrates the risk of screening by point score alone. Its $\widehat V$ was about 0.01406, with true $V=46.24$. UCB-style and member-quantile rankings remain diagnostic. The strict nested Top-$k$ improvement claim was withdrawn because held-out-fold information entered the global OOF predictions and shortlist construction. Formal candidate rankings use the frozen $\widehat V$.

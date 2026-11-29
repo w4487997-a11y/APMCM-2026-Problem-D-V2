@@ -1,0 +1,139 @@
+\section[Problem Formulation]{Problem Formulation\AIgenerated}
+\label{sec:problem-formulation}
+
+\subsection{Decision space and target}
+
+\subsubsection{Decision variables and legal domains}
+
+Represent each candidate by the ordered composition \(x=(A,B,X)\), where
+\(A\) and \(B\) are the elements occupying the two distinct cation sites and
+\(X\) identifies the anion group. Each cation site draws from the same set
+of 52 elements. Exchanging the sites changes the composition key when
+\(A\ne B\), and compositions with \(A=B\) are retained when present in the
+candidate pool.
+% Evidence: handoff/final/paper/FINAL_PAPER_HANDOFF.md, Section I.
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, pool roles and sizes.
+
+For each candidate pool \(p\), let \(M^{(p)}_{ij}=1\) when coordinate
+\((i,j)\) belongs to the pool and \(0\) otherwise. In Q2, \(X=\mathrm{NO}_2\),
+so \(i\) indexes \(A\) and \(j\) indexes \(B\) on a \(52\times52\) grid.
+Pool~07 contains all 2,704 coordinates and Pool~11 retains 529. In Q3,
+\(i\) indexes the 156 pairs \((A,X)\) with
+\(X\in\{\mathrm{O}_3,\mathrm{NO}_2,\mathrm{FO}_2\}\), and \(j\) again
+indexes \(B\). Pool~08 contains all 8,112 coordinates on the
+\(156\times52\) grid, and Pool~12 retains 1,587. Write \(\mathcal D_p\)
+for the set of compositions with \(M^{(p)}_{ij}=1\). The blind subsets
+share the index axes of their full pools, with membership determined by
+their own masks.
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, rows 07, 11, 08, 12.
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, Section III.
+
+\subsubsection{Physical thresholds and violation score}
+
+Let \(f\), \(g\), \(v\), and \(c\) denote the numerical values in eV of
+formation energy, band gap, valence-band maximum, and conduction-band
+minimum, respectively. The strict physical target requires \(f<0.21\),
+\(1.4<g<3.1\), \(v>5.73\), and \(c<4.50\) simultaneously. To measure
+deviation from these thresholds, define \(H(d)=(\max\{0,d\}/0.5)^2\) for
+an offset \(d\) expressed as a numerical value in eV. The scale
+\(0.5\,\mathrm{eV}\) makes each penalty and their sum dimensionless:
+\begin{equation}
+\begin{aligned}
+ V(x) ={}& H(f-0.21) + H(1.4-g) + H(g-3.1)\\
+         & {}+ H(5.73-v) + H(c-4.50).
+\end{aligned}
+\label{eq:official-violation}
+\end{equation}
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, Section I.
+
+Both band-gap terms use the recorded, signed value of \(g\). At \(g=0\),
+the lower term contributes \(7.84\) and the upper term vanishes.
+For \(g<0\) the lower term exceeds \(7.84\). The public labeled splits
+02 and 03 have a minimum recorded gap of zero. A threshold equality yields
+zero penalty for that term. The problem statement reports 19 compositions
+with \(V=0\) and 15 satisfying all five strict inequalities across the full
+library. These are full-library totals. The audit found no zero-violation
+or strictly feasible rows in the public labeled splits.
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, Section I; official Problem D statement, Table 1 and pp. 2--3.
+% Evidence: audit/q1_label_audit.json, per-split zero_v_calc and strict feasibility; EXPERIMENT_LOG.md, I008.
+
+Table~\ref{tab:notation} separates measured property units from the
+surrogate, optimization, and hardware quantities. Throughout, the legal
+masks are fixed by the candidate pools, the reported optimum is conditional
+on the frozen surrogate, and physical-property labels are used only in
+labeled splits.
+
+\begin{table}[htbp]
+\centering
+\caption{Notation for physical properties, legal domains, and the three scoring scales.\AIgenerated}
+\label{tab:notation}
+\begin{tabular}{@{}lp{.67\linewidth}@{}}
+\toprule
+Symbol & Interpretation and units \\
+\midrule
+$A,B,X$ & Ordered cation sites and anion group \\
+$f,g,v,c$ & Formation energy, signed band gap, VBM, and CBM (eV) \\
+$V,\widehat V$ & Reference and surrogate violation (dimensionless) \\
+$M_{ij}^{(p)},\mathcal D_p$ & Binary membership mask and its legal compositions \\
+$C_{ij}^{(p)},E_Q$ & Encoded cell cost and dimensionless QUBO energy \\
+$E_I$ & Ising energy in the corresponding encoding's units \\
+\bottomrule
+\end{tabular}
+\end{table}
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, Sections I and III.
+
+\subsection{Prediction and evaluation conventions}
+
+\subsubsection{Surrogate-to-optimization interface}
+
+The composition model learns physical-property predictions from labeled
+records and uses them to assemble the dimensionless score \(\widehat V(x)\).
+The two frozen fits share a model specification. The Q1 fit uses split~02
+and scores split~04. The Q2/Q3 fit uses splits~02 and~03 and scores the four
+candidate pools. For each optimization pool, the reference is the minimum
+of the frozen proxy score over the legal domain,
+\begin{equation}
+ x_p^\star \in \operatorname*{arg\,min}_{x\in\mathcal D_p}\widehat V(x).
+ \label{eq:pool-proxy-optimum}
+\end{equation}
+% Evidence: handoff/final/FINAL_MANIFEST.json, formal_primary_model, inputs and official_predictions.
+% Evidence: handoff/final/FINAL_MODEL_SPECIFICATION.md, Section I.
+
+The solver receives a matrix of encoded costs \(C_{ij}^{(p)}\), derived
+from the proxy scores and the pool mask. Scaling and integer quantization
+can change the spacing of costs or introduce ties. A match to the
+enumerated reference therefore establishes reachability of a proxy
+optimum under the tested encoding and sample budget. Physical feasibility
+for an unlabeled composition requires independent evidence for the four
+properties in Eq.~\eqref{eq:official-violation}.
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-01 and SC-05.
+% Evidence: handoff/final/paper/LIMITATIONS.md, items 1 and 4.
+
+\subsubsection{Evaluation criteria and assumptions}
+
+For a labeled evaluation set of \(n\) rows, let
+\(e_i=\widehat V_i-V_i\). The mean absolute error (MAE) is
+\(\sum_i |e_i|/n\), and the root mean squared error (RMSE) is
+\((\sum_i e_i^2/n)^{1/2}\). Both are dimensionless. Spearman's rank
+correlation measures agreement between the score ranks. Low-\(V\) MAE
+restricts the same absolute-error average to rows whose reference
+violation satisfies \(V<5\), using the number of such rows as its
+denominator.
+% Evidence: handoff/final/evaluation/formal_model_selection_evidence.json, cv_02_3split_comparison.
+
+Let \(T_K\) and \(\widehat T_K\) contain the \(K\) lowest-scoring records
+under \(V\) and \(\widehat V\), for the same labeled evaluation set. The overlap \(O_K=|T_K\cap\widehat T_K|/K\) yields the screening
+score \((O_{25}+O_{50})/2\). Recall of a true target requires its own
+denominator, the number of labeled records meeting the target. Related observations can be assigned to common validation blocks
+\cite{Roberts2017BlockedValidation}. Within split~02 we keep each
+ordered \((A,B)\) group in a single fold.
+% Evidence: handoff/final/evaluation/formal_model_selection_evidence.json, cv_02_3split_comparison overlap rates.
+% Evidence: handoff/final/paper/FINAL_PAPER_HANDOFF.md, Section I, grouped CV.
+
+Solver legality and hit rates both use the number of returned samples for
+the stated configuration and mask. The legality numerator counts decoded
+states that meet the selection and pool constraints. The hit numerator
+counts legal states that attain the enumerated proxy optimum. Rates from
+the same returned batch retain a common sample denominator when decoded
+with different masks.
+% Evidence: handoff/final/quantum/q2_summary.json and handoff/final/quantum/spqc_hardware_ledger.csv, sample counts and shared decode.

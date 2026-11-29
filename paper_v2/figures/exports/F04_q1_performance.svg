@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="326" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 326" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="326"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-326)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="480" height="326" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="301" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,602) scale(1,-1)">Surrogate performance on set 02</text>
+			<text x="18" y="281" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,562) scale(1,-1)">Three grouped five-fold splits on 02: 42, 1729, and 31415</text>
+			<rect x="18" y="208" width="444" height="29" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="22" y="225" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,450) scale(1,-1)">PlanC_C5__bag5</text>
+			<text x="22" y="212" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,424) scale(1,-1)">Primary, 5 ensemble seeds</text>
+			<rect x="177" y="215" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="177" y="215" width="60.81111303012642" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,57%); fill-rule: evenodd;"/>
+			<text x="225.009765625" y="224" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,448) scale(1,-1)">2.1980</text>
+			<rect x="273" y="215" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="273" y="215" width="34.13027132837976" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,57%); fill-rule: evenodd;"/>
+			<text x="321.009765625" y="224" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,448) scale(1,-1)">3.7009</text>
+			<rect x="369" y="215" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="369" y="215" width="36.51999999999998" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,57%); fill-rule: evenodd;"/>
+			<text x="417.009765625" y="224" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,448) scale(1,-1)">0.4400</text>
+			<text x="22" y="194" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,388) scale(1,-1)">V21_C5_bag7</text>
+			<text x="22" y="181" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,362) scale(1,-1)">Supplement, 7 ensemble seeds</text>
+			<rect x="177" y="184" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="177" y="184" width="60.77787826833176" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<text x="225.009765625" y="193" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,386) scale(1,-1)">2.1968</text>
+			<rect x="273" y="184" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="273" y="184" width="34.04285500210045" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<text x="321.009765625" y="193" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,386) scale(1,-1)">3.6914</text>
+			<rect x="369" y="184" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="369" y="184" width="36.79666666666668" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<text x="417.009765625" y="193" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,386) scale(1,-1)">0.4433</text>
+			<text x="22" y="163" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,326) scale(1,-1)">V21_A1_58d_bag7</text>
+			<text x="22" y="150" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,300) scale(1,-1)">Supplement, 58 features</text>
+			<rect x="177" y="153" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="177" y="153" width="60.76743383373338" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<text x="225.009765625" y="162" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,324) scale(1,-1)">2.1964</text>
+			<rect x="273" y="153" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="273" y="153" width="33.86316556886061" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<text x="321.009765625" y="162" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,324) scale(1,-1)">3.6719</text>
+			<rect x="369" y="153" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="369" y="153" width="37.626666666666665" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<text x="417.009765625" y="162" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,324) scale(1,-1)">0.4533</text>
+			<text x="22" y="132" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,264) scale(1,-1)">C_noD4_57d_bag5</text>
+			<text x="22" y="119" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,238) scale(1,-1)">D4 ablation, 57 features</text>
+			<rect x="177" y="122" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="177" y="122" width="64.86737803382275" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,31%,11%); fill-rule: evenodd;"/>
+			<text x="225.009765625" y="131" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,262) scale(1,-1)">2.3446</text>
+			<rect x="273" y="122" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="273" y="122" width="76.73547330347031" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,31%,11%); fill-rule: evenodd;"/>
+			<text x="321.009765625" y="131" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,262) scale(1,-1)">8.3207</text>
+			<rect x="369" y="122" width="83" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,87%,90%); fill-rule: evenodd;"/>
+			<rect x="369" y="122" width="27.389999999999986" height="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(53%,31%,11%); fill-rule: evenodd;"/>
+			<text x="417.009765625" y="131" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,262) scale(1,-1)">0.3300</text>
+			<text x="177" y="256" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,512) scale(1,-1)">Global MAE</text>
+			<text x="177" y="243" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,486) scale(1,-1)">Lower is better</text>
+			<path d="M 177,111 L 260,111 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<path d="M 177,111 L 177,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="173.9779052734375" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">0</text>
+			<path d="M 204.666667,111 L 204.666667,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="201.64457194010416" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">1</text>
+			<path d="M 232.333333,111 L 232.333333,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="229.31123860677084" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">2</text>
+			<path d="M 260,111 L 260,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="256.9779052734375" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">3</text>
+			<text x="273" y="256" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,512) scale(1,-1)">Low-V MAE</text>
+			<text x="273" y="243" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,486) scale(1,-1)">Lower is better</text>
+			<path d="M 273,111 L 356,111 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<path d="M 273,111 L 273,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="269.9779052734375" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">0</text>
+			<path d="M 300.666667,111 L 300.666667,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="297.6445719401042" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">3</text>
+			<path d="M 328.333333,111 L 328.333333,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="325.3112386067708" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">6</text>
+			<path d="M 356,111 L 356,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="352.9779052734375" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">9</text>
+			<text x="369" y="256" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,512) scale(1,-1)">Scr</text>
+			<text x="369" y="243" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,486) scale(1,-1)">Higher is better</text>
+			<path d="M 369,111 L 452,111 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<path d="M 369,111 L 369,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="365.9779052734375" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">0</text>
+			<path d="M 452,111 L 452,107 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="448.9779052734375" y="96" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,192) scale(1,-1)">1</text>
+			<text x="18" y="77" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,154) scale(1,-1)">MAE is dimensionless. Low-V selects true V &lt; 5.</text>
+			<text x="18" y="64" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,128) scale(1,-1)">Scr is the mean of top-25 and top-50 overlap fractions.</text>
+			<rect x="18" y="15" width="444" height="37" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(98%,94%,90%); fill-rule: evenodd;"/>
+			<text x="23" y="37" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(53%,31%,11%); stroke:none;" transform="translate(0,74) scale(1,-1)">03 historical replay</text>
+			<text x="23" y="23" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,46) scale(1,-1)">Primary C5 on the selection set</text>
+			<text x="225.009765625" y="29" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,58) scale(1,-1)">2.0724</text>
+			<text x="321.009765625" y="29" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,58) scale(1,-1)">3.2794</text>
+			<text x="417.009765625" y="29" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,58) scale(1,-1)">0.6600</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,77 @@
+\section[Introduction and Problem Restatement]{Introduction and Problem Restatement\AIgenerated}
+\label{sec:introduction}
+
+\noindent{\footnotesize\textit{AI use.} The AI marks identify the Summary Sheet and sections drafted or revised with Codex~\cite{OpenAICodex} as well as figures and tables prepared with its assistance. ChatGPT~\cite{OpenAIChatGPT} assisted review and planning. The separate AI-use disclosure presents representative technical cases and the status of human review.\par}
+
+\subsection{Problem context}
+
+\subsubsection{Screening objective and tasks}
+
+The task is to screen perovskite compositions against simultaneous
+requirements on formation energy, band gap, and band edges. The problem
+statement reports just 15 strictly feasible compositions in the full
+library. The candidates retain the order of the \(A\) and \(B\) sites, so
+interchanging the two elements can change the candidate being scored.
+Q1 predicts the dimensionless violation score \(\widehat V\) for
+holdout~04. Q2 minimizes that score at fixed \(X=\mathrm{NO}_2\),
+and Q3 extends the search to joint choices of \(A\), \(B\), and \(X\).
+A prediction error near the minimum can redirect screening to a poor
+candidate. In the historical set 03 replay, the top-ranked composition
+had a predicted violation of approximately \(0.014\) and a reference
+violation of \(46.24\).
+% Evidence: handoff/final/paper/FINAL_PAPER_HANDOFF.md, Section I, Q1 and Q2/Q3.
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, Section I, strict thresholds.
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-05; handoff/final/evaluation/pool_truth_boundary.csv.
+
+\subsubsection{Scientific context}
+
+High-throughput density-functional studies of inorganic halides have
+combined formation energy, structure, and band gaps in a single
+screening workflow~\cite{Alqahtani2023InorganicHalides}.
+Goodall and Lee showed that stoichiometry can serve as input for
+property prediction~\cite{Goodall2020Roost}.
+Touati et al.\ classified metallic zero-gap \(\mathrm{ABX}_3\) compounds
+and fitted a band-gap regressor on the nonmetallic cases~\cite{Touati2024ABX3Prediction}.
+Inagaki et al.\ demonstrated programmable couplings on an optical
+coherent Ising machine~\cite{Inagaki2016CoherentIsing}.
+
+\subsection{Workflow and contribution}
+
+\subsubsection{Research workflow and contributions}
+
+Figure~\ref{fig:research-framework} shows the two frozen fits of the same
+surrogate architecture. The Q1 fit uses split~02. The Q2/Q3 fit uses
+splits~02 and~03, and supplies point scores for four optimization pools.
+Exhaustive enumeration establishes a reference optimum for each pool.
+The encoding maps frozen proxy scores to a binary quadratic objective
+and then to Ising couplings within the coefficient limit. We check each
+returned state against the pool mask and the platform's reported energy.
+The grouped folds test predictions on held-out ordered pairs. Enumeration
+checks which encodings preserve the proxy optimum, and the returned
+samples show whether the hardware reached it.
+% Evidence: handoff/final/FINAL_MANIFEST.json, formal_primary_model and official_predictions.
+% Evidence: handoff/final/evaluation/q23_dependency_audit.json, Q2/Q3 matrix linkage and enumerated optima.
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-01 and SC-06.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{F01_research_framework.pdf}
+\caption{The 02 fit ranks unlabeled holdout 04. The 02+03 fit supplies
+scores for legal enumeration, energy encoding, and audits of the returned
+spin vectors.\AIgenerated}
+\label{fig:research-framework}
+\end{figure}
+% Evidence: handoff/final/FINAL_MANIFEST.json, formal_primary_model and auxiliary_uncertainty_protocol.
+% Evidence: handoff/final/evaluation/q23_dependency_audit.json, Q2/Q3 matrix and sample audits.
+
+\subsubsection{Paper roadmap and boundaries}
+
+Sections~\ref{sec:problem-formulation}--\ref{sec:q1-surrogate} define
+the objective, document the data boundaries, and assess the surrogate.
+Sections~\ref{sec:q2-fixed-x}--\ref{sec:ising-hardware-cost} develop the
+two encodings and compare local solver evidence with the four archived
+hardware tasks. Section~\ref{sec:results-limitations} interprets the
+results within their evidence limits. A legal hit establishes that the
+tested solver reached the proxy optimum on a particular encoded
+instance. The candidate's physical properties remain to be verified.
+% Evidence: handoff/final/paper/PAPER_EVIDENCE_INDEX.md and handoff/final/paper/LIMITATIONS.md, items 1, 4, and 5.
