@@ -137,7 +137,7 @@ def build_final_comparison_table(ev: dict) -> list[dict]:
                 f"OOF diagnostic {conf['marginal_3split_mean']['normalized_cov']:.4f} (V<5={conf['subgroup_3split_mean']['V_true_lt_5']['normalized_cov']:.4f}); "
                 "Independent fit->cal->eval 02 mean=0.9013 (V<5=0.8566); 02+03 holdout=0.8975 (V<5=0.8070)"
             ),
-            "source_and_disclosure": "Empirical coverage for these group-disjoint fit/cal/eval splits; no 90% conditional coverage guarantee.",
+            "source_and_disclosure": "OOF is an empirical diagnostic without an independent calibration guarantee. Group-disjoint fit/cal/eval gives empirical coverage for those splits. No 90% conditional coverage guarantee.",
         },
         {
             "domain": "Top-1 Auxiliary Evaluation (Invalidated)",
@@ -254,8 +254,9 @@ def main():
         },
         "auxiliary_uncertainty_protocol": {
             "uncertainty_signal": "v_std_5 (5-seed member V_hat standard deviation inside PlanC_C5__bag5)",
-            "conformal_empirical_diagnostic": "02 5-fold OOF normalized split conformal diagnostic (89.99% marginal, 81.23% V_true<5)",
-            "conformal_independent_audit": "uncertainty/independent_conformal_audit.json (strict disjoint fit->cal->eval 02 mean=90.13%, 02+03 holdout=89.75%)",
+            "conformal_empirical_diagnostic": "02 normalized OOF empirical coverage (89.99% overall, 81.23% V_true<5), without an independent split-conformal guarantee",
+            "conformal_independent_audit": "uncertainty/independent_conformal_audit.json (group-disjoint fit->cal->eval empirical coverage: 02 mean=90.13%, 02+03 eval=89.75%)",
+            "legacy_04_scope_label": "CALIBRATED_02_OOF_NORM_SPLIT_CONFORMAL denotes only an OOF diagnostic in the frozen 04 uncertainty CSV",
             "dual_ranking_policy": "Official V_hat is PRIMARY. 03 risk ranking is retrospective. The archived Top-1/Top-K claim is withdrawn: INVALID_FOR_STRICT_NESTED_CLAIMS.",
         },
         "quantum_primary_evidence": {

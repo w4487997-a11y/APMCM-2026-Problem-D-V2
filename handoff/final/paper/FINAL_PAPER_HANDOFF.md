@@ -18,6 +18,7 @@
    - 在完全不修改 `PlanC_C5__bag5` 主分数 `V_hat` 与 QUBO 目标函数的前提下，直接读取冻结权重内 5 个成员头的单模型组装方差 $\hat{\sigma}_5$（`v_std_5`）与正带隙概率离散度 $\hat{\sigma}_p$；首先在 `02` (`seed=42`) 上完成头级归因诊断：正带隙分类 `AP=0.8024, AUC=0.9591, Brier=0.0152, ECE=0.0125`，但在 `16` 个严重低违约误筛（`V_hat<5` 且 `V_true>10`）中，`8` 个来自金属误判、`5` 个来自 `VBM/CBM`、`3` 个来自宽/窄带隙阈值误判。
    - **Top-1辅助评价勘误**：归档中的`0.9896 -> 0.7584 (-23.4%)`结果不能作为严格嵌套证据，因为外层折信息参与了全局OOF预测与shortlist构造；该改善主张已撤回，原CSV/JSON标记为 `INVALID_FOR_STRICT_NESTED_CLAIMS`，仅作历史记录且不伪造替代成绩。`03`上的BaAlFO2（`V_hat≈0.01406`、`V_true=46.24`）仍是有效的严重假阳性诊断，但风险重排只可作为非独立历史示例。正式排序始终以冻结`V_hat`为主。
    - **OOF 经验风险诊断 vs 严格独立 Split Conformal（`90%` 目标）**：`02` 5 折 OOF 折外残差校准属于**经验风险诊断**（边际覆盖 `89.99%`、无量纲宽度 `9.31`，`V_true<5` 为 `81.23%`、`V_hat<5` 为 `81.93%`）；在按组隔离的 `fit -> cal -> eval` 三分割 Split Conformal 经验覆盖实验（[independent_conformal_audit.json](../uncertainty/independent_conformal_audit.json)）下，`02` 3 划分均值总体覆盖率为 **`90.13%`**（`V_true<5=85.66%`、`V_hat<5=86.74%`），`02+03` 独立验证总体 **`89.75%`**（无量纲均值宽 `9.65`，`V_true<5=80.70%`、`V_hat<5=75.61%`，含全部 7 类阴离子分面覆盖）。
+   - 90% 是两类诊断的目标线。OOF 汇集不同模型的折外残差，覆盖只按经验报告。组隔离对照的覆盖限于其指定划分。带隙的真值罚按有符号输入计算，7.84 适用于零带隙。[公式与覆盖口径](MATHEMATICAL_FORMULAS.md)
 
 3. **Q2 / Q3组合优化、硬件验证与补充编码边界**：
    - **真值重合边界（[pool_truth_boundary.csv](../evaluation/pool_truth_boundary.csv)）**：`07`与`02+03`重合`2,175/2,704`，`08`重合`6,525/8,112`；`04/11/12`精确重合为0。04另有`2,989/3,703`反向A/B相关组成，属于相关性泛化风险而非逐行标签泄漏。无标签池及`13153 LaTiO2N`没有公开真值，不能宣称已验证物理最优。
@@ -25,6 +26,7 @@
    - **Q3（208 变量 / 209 自旋与 SPQC 账本）**：完整 4 项真机任务登记于 [spqc_hardware_ledger.csv](../quantum/spqc_hardware_ledger.csv)（前 3 项由 SDK 1.4.3 提交，`platform_task_id` 与 `device` 字段未回传标注 `NULL_UNEXPOSED_BY_SDK_1_4_3`；第 4 项 `apmcm_q3_gap16_b6` 任务 ID `84480e66fc1a4e279ee0c4127e45d9a6` 运行于 `SPQC-550`，单次演化 `9.464 ms` / 平台耗时 `28 s` / SDK 轮询 `36 s`，同批 `10` 样本在 `08` 掩码下 `7/10` 合法且命中 `13153 @ -17,796`、在 `12` 盲池掩码下 `4/10` 合法且由同一条 `sample_index=0` 命中 `13153 @ -17,796`）。
    - **V2.2补充编码（[q3_rank_fidelity_benchmark.csv](../quantum/q3_rank_fidelity_benchmark.csv) · [q3_kaiwu_fair_budget_benchmark.csv](../quantum/q3_kaiwu_fair_budget_benchmark.csv)）**：`prelocked_L3_phys`的0.02阈值受Pool-08观察影响，只能称事后固定阈值敏感性；其数值`Top-25=0.84`、`rho_top100=0.931`、`698/3814`合法和1命中保留。`prelocked_L3_devq`阈值来自02+03训练内预测而非OOF。`blind12_independent_gap8`虽封锁池外坐标并获得`1070/3840`合法、2命中，但使用`pool12.scaled`定位零成本态，只能称矩阵/掩码隔离、oracle-informed，不能称独立盲发现。以上全部是本地Kaiwu SA/8-bit预检，`spqc_submission_executed=false`。
      - 明确界定 **$L \ge 5$（6 档）不可行定理作用域**：仅针对对称零偏置有符号 `int8` `[-128,127]` 下稀疏 Top-50 分段整数 `Penalty` 参数化（需 `174 > 127`），不排斥按比特分解或更高精度硬件编码。
+   - **残差归属**。历史 Pool 12 浮点 SDK 对账的最大差为 `1.0913936421275139e-11`。gap16 的 `0.0` 是 10 条共享样本的整数能量与回执对账差。[映射证据索引](PAPER_EVIDENCE_INDEX.md)
 
 ---
 

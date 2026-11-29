@@ -340,7 +340,7 @@ def run_nested_top1_cv(ids_02, comp_02, targets_02, truth_02, splits_02, cache_d
 
 
 def run_independent_split_conformal(comp_02, targets_02, truth_02, comp_03, targets_03, truth_03):
-    """True independent calibration-set Split Conformal: fit -> cal (same frozen model) -> disjoint eval."""
+    """Measure empirical coverage on group-disjoint fit, calibration and evaluation splits."""
     # GroupKFold 5 folds across 3 group seeds -> 3 folds fit (60%), 1 fold cal (20%), 1 fold eval (20%)
     groups_02 = ab_pair_keys(comp_02)
     anion_02 = comp_02[:, 2]
@@ -361,7 +361,8 @@ def run_independent_split_conformal(comp_02, targets_02, truth_02, comp_03, targ
         cal_res = out["cal"]
         eval_res = out["eval"]
 
-        # Exact finite-sample split conformal quantile on calibration set: ceil((n_cal+1)*0.90)/n_cal
+        # Archived rule: NumPy 'higher' maps k/n to ceil((n-1)*k/n) (zero-based).
+        # For k = ceil((n+1)*0.90) < n, this is one rank above the nominal k-th order statistic.
         n_cal = int(cal_m.sum())
         lvl = min(float(np.ceil((n_cal + 1) * 0.90) / n_cal), 1.0)
         sig_cal = np.maximum(cal_res["mem_v"].std(axis=0), MIN_STD_FLOOR)
@@ -444,6 +445,14 @@ def run_independent_split_conformal(comp_02, targets_02, truth_02, comp_03, targ
         "anions": {an: cov23(an23 == an) for an in ("O3", "NO2", "FO2", "N2O", "N3", "O2S", "FNO")},
     }
     return {
+        "statistical_note": (
+            "Empirical row-level coverage on (A,B)-group-disjoint fit/cal/eval splits with the same "
+            "fitted model for calibration and evaluation. For the archived calibration sizes, "
+            "np.quantile(scores, ceil((n+1)*0.90)/n, method='higher') selects one rank above the "
+            "nominal order statistic (ties may yield the same value). Group isolation alone does "
+            "not establish row exchangeability. These measurements give no low-tail, per-material, "
+            "or unlabeled-pool coverage guarantee."
+        ),
         "q1_02_independent_split_conformal_3seeds": res_q1,
         "q1_02_mean_overall_cov": float(np.mean([r["overall"]["cov"] for r in res_q1])),
         "q1_02_mean_V_true_lt_5_cov": float(np.mean([r["V_true_lt_5"]["cov"] for r in res_q1])),

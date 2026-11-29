@@ -24,11 +24,12 @@
    - 点预测主分数：`V_hat`（各子头跨 5 种子均值后再经 `assemble_violation(..., mode='standard')` 组装）；
    - 成员标准差：`v_std_5 = std_{s=1..5}(V_hat_s)`；
    - 伴随保守风控排名（**仅作辅助筛选/复核参照，不替代 `V_hat`**）：`aux_ucb_vstd5_a1 = V_hat + 1.0 * v_std_5` 与 5 种子经验 80 分位 `v_q80_5 = quantile_{0.80}(V_hat_1..5)`。
-2. **归一化 Split Conformal 90% 区间（严格基于 `02` 五折 OOF 校准）**：
+2. **归一化 `02` OOF 经验诊断区间（90% 目标）**
    - 标准化残差尺度 $\sigma(x) = \max(v_{\text{std},5}(x), 0.05)$；
-   - `02` 三划分五折均值校准分位 `q90_norm = 12.556834`（非对称裁剪下界 $\ge 0$）：
+   - 无标签池使用 `02` 三划分五折诊断分位的均值 `q90_norm = 12.556834`，下界截到零。
      $$\text{PI}_{90\%}(x) = \left[\max\!\big(0,\; \hat{V}(x) - q_{90}^{\text{norm}} \sigma(x)\big),\;\; \hat{V}(x) + q_{90}^{\text{norm}} \sigma(x)\right]$$
-   - **统计保证与独立校准区隔**：`02`五折OOF区间边际覆盖`89.99%`（低尾`81.23%`）属于经验风险诊断；严格`fit -> cal -> eval`实验得到`02`总体/低尾`90.13%/85.66%`、`02+03`总体/低尾`89.75%/80.70%`。低尾不享有90%条件覆盖保证。原归档文件中的`0.9896 -> 0.7584 (-23.4%)`Top-1改善不是有效严格嵌套证据：外折信息参与了全局OOF预测与shortlist构造，故该主张已撤回并标记为 `INVALID_FOR_STRICT_NESTED_CLAIMS`。03 风险排序仅作历史回顾。
+   - `02` OOF 总体/真低尾经验覆盖为 `89.99%/81.23%`，没有独立校准保证。组隔离 `fit -> cal -> eval` 的独立 Split Conformal 实验分别测得 `02` 的 `90.13%/85.66%` 和 `02+03` 的 `89.75%/80.70%`。两类覆盖率的适用范围均限于各自评估数据。`04` 的旧 CSV 范围标记 `CALIBRATED_02_OOF_NORM_SPLIT_CONFORMAL` 仍指 OOF 诊断。[方法和分位边界](paper/MATHEMATICAL_FORMULAS.md)
+   - 外折信息参与了全局 OOF 预测与 shortlist 构造，原归档 `0.9896 -> 0.7584 (-23.4%)` 的 Top-1 改善主张已撤回并标记为 `INVALID_FOR_STRICT_NESTED_CLAIMS`。`03` 风险排序仅作历史回顾。
 
 ---
 

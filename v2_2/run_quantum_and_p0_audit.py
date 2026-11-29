@@ -325,29 +325,30 @@ def build_p0_reconciliation_rows(q2_audit: dict, q3_audit: dict) -> list[dict]:
         },
         {
             "id": "P0-03",
-            "topic": "Dual-Ranking Separation, Marginal Conformal Guarantee & Proxy-True Physical Caveat",
-            "conflicting_or_ambiguous_basis": "Conflating auxiliary risk score (UCB/q80) with V_hat objective, or claiming 90% coverage per individual molecule/sub-interval.",
+            "topic": "Empirical OOF Coverage, Group-Disjoint Calibration & Proxy-True Physical Caveat",
+            "conflicting_or_ambiguous_basis": "Conflating the OOF diagnostic with an independent calibration guarantee, or replacing V_hat with an auxiliary risk score.",
             "verified_ground_truth_and_root_cause": (
-                "Conformal interval achieves ~90.0% marginal coverage on 02 5-fold CV (mean width ~9.3 eV unclipped) with lower conditional coverage inside V_true < 5 / V_hat < 5; "
-                "UCB_Vstd5 / 5-seed q80 use V_std_5 purely as companion risk tie-breaker/filter while leaving V_hat & QUBO cost matrices unchanged; "
+                "02 OOF empirical overall/V_true<5 coverage is 89.99%/81.23% (unclipped mean width 9.31, dimensionless). "
+                "Group-disjoint fit/cal/eval empirical overall/V_true<5 coverage is 90.13%/85.66% for 02 and 89.75%/80.70% for 02+03. "
+                "UCB and five-member q80 are auxiliary diagnostics. "
                 "13153 LaTiO2N (V_hat=0.009086) is surrogate optimal pending DFT/experimental check."
             ),
             "canonical_v22_rule": (
-                "Publish V_hat as PRIMARY ranking and v_std_5/v_q80_5/conformal_90 strictly as auxiliary risk layer; explicitly state marginal vs conditional coverage & proxy vs DFT gap."
+                "Use frozen V_hat for primary ranking. Report OOF coverage as empirical only and cite the separate independent calibration audit. Treat 90% as the target and distinguish proxy predictions from DFT or experimental evidence."
             ),
         },
         {
             "id": "P0-04",
             "topic": "QUBO-Ising Equivalence vs Integer Residual vs SDK 8-bit Dtype Precision vs Tolerances",
-            "conflicting_or_ambiguous_basis": "Comparing 0.0 integer spin energy diffs, ~1e-11 floating QUBO parity residuals, and 1e-8 audit tolerances or SDK int8 vs int64 behavior.",
+            "conflicting_or_ambiguous_basis": "Conflating historical floating SDK residuals, gap16 integer energy checks, the numerical audit tolerance, and SDK dtype behavior.",
             "verified_ground_truth_and_root_cause": (
-                "1) Exact Ising integer spin energy diff vs stored CSV & SPQC raw_spins.npy is 0.0; "
-                "2) Floating Ising-to-QUBO reconstruction residual (8x/offset/bias scaling) is <= 1.091e-11 (strictly < 1e-8 threshold); "
-                "3) Kaiwu adjust_ising_matrix_precision(..., bit_width=8) rejects np.int8 input when mult < 1.0 (e.g. L2_x4 mult=0.25 -> int8_ok=False) "
-                "yet passes identically on np.int64 (int64_ok=True), whereas mult=1.0 (L3_x1, L4_x1) passes both."
+                "Gap16 has a 0.0 maximum integer energy difference against reported energies for the 10 shared SPQC samples. "
+                "The historical Q3 Pool 12 maximum_sdk_residual is 1.0913936421275139e-11 (SDK Hamiltonian vs direct Ising). "
+                "Its separate maximum_qubo_residual is 5.3583804060508555e-12. Both are below the historical 1e-8 tolerance. "
+                "The archived L2_x4 precision check (multiplier 0.25) fails for int8 input and passes for int64. L3_x1 and L4_x1 (multiplier 1.0) pass for both."
             ),
             "canonical_v22_rule": (
-                "Report all four checks distinctly and require int8_matrix() pre-cast float bounds + SDK bit8 check on np.int64 (and note mult=1.0 int8 equivalence)."
+                "Cite experiments/q3/pool_12/ising_mapping.json for the historical floating checks and the gap16 certificate and SPQC summary for the integer checks. Keep the mathematical scale, SDK multiplier, dtype and tolerance separate."
             ),
         },
         {

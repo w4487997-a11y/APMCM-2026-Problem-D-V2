@@ -1,4 +1,5 @@
 {
+  "statistical_note": "Empirical row-level coverage on (A,B)-group-disjoint fit/cal/eval splits with the same fitted model for calibration and evaluation. For the archived calibration sizes, np.quantile(scores, ceil((n+1)*0.90)/n, method='higher') selects one rank above the nominal order statistic (ties may yield the same value). Group isolation alone does not establish row exchangeability. These measurements give no low-tail, per-material, or unlabeled-pool coverage guarantee.",
   "q1_02_independent_split_conformal_3seeds": [
     {
       "group_seed": 42,
