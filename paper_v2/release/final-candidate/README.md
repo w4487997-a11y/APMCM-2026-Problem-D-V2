@@ -7,8 +7,9 @@
 - [最终审核报告](04_Reviews/FINAL_REVIEW_REPORT.md)与[候选稿变更记录](04_Reviews/FINAL_CANDIDATE_CHANGELOG.md)
 - [附录源码清单](APPENDIX_SOURCE_MANIFEST.json)与[P4 图源清单](02_LaTeX_Source/manifests/P4_FIGURE_MANIFEST.json)
 - [发布文件列表](RELEASE_FILES.txt)与[SHA-256 清单](SHA256SUMS)
+- [最终发布清单](RELEASE_MANIFEST.json)与[论文和支撑材料交叉验收](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/f70330dad9b67289bb6ba292c44b01f1292d0f8d/submission/supporting_materials_30p/SUPPORTING_MATERIALS_AUDIT_REPORT.md)
 
-附录清单保留本地独立支撑包的核验记录。支撑 ZIP 由独立工作线管理。本目录的源文件和七幅图的既有导出用于论文构建。历史论文分支另有留存。
+本次定向封版的唯一 PDF SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`。打包时引用的早期 PDF 记录在最终发布清单的历史参照栏。附录清单保留本地独立支撑包的核验记录。支撑 ZIP 由独立工作线管理。本目录的源文件和七幅图的既有导出用于论文构建。历史论文分支另有留存。
 
 ## 编译论文
 

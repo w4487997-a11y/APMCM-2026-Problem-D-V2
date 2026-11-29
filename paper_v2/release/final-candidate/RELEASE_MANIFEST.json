@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "verified_date_beijing": "2026-11-30",
+  "team": "apmcm26312030",
+  "scientific_main": "55017b64119a330fd423ccdc83e7dfbf1ba63ef5",
+  "paper": {
+    "branch": "codex/v2-paper-final-candidate",
+    "artifact_commit": "309fb987e7abe070ed86676e3f36559a32cc3c38",
+    "path": "paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf",
+    "sha256": "57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3",
+    "physical_pages": 30,
+    "appendix_physical_pages": 5,
+    "main_tex_sha256": "84418df70f6fde7ea02c2f73840fa5257873b01ca304b361b5aa3f5a24e90d40",
+    "appendix_source_manifest_sha256": "1a4848f1feb672fc75aecdb63fad5edb9943bcde3e22c3516d4cec490af7f74d",
+    "appendix_excerpts": 8,
+    "appendix_excerpt_source_lines": 130
+  },
+  "supporting_materials": {
+    "branch": "codex/v2-supporting-materials-30p",
+    "acceptance_commit": "f70330dad9b67289bb6ba292c44b01f1292d0f8d",
+    "acceptance_report_path": "submission/supporting_materials_30p/SUPPORTING_MATERIALS_AUDIT_REPORT.md",
+    "archive_filename": "Dapmcm26312030fj.zip",
+    "archive_storage": "local",
+    "sha256": "4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d",
+    "bytes": 52058183,
+    "members": 308,
+    "programs": 71,
+    "byte_identical_program_path_pairs": 71,
+    "prediction_04": {
+      "archive_member": "09_04_Predictions/q1_holdout_predictions.csv",
+      "rows": 3703,
+      "columns": 10,
+      "sha256": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b"
+    }
+  },
+  "frozen_verification": {
+    "main_official_files": 47,
+    "zip_included_official_files": 46,
+    "zip_model_sha256": {
+      "handoff/v2/models/q1_v2_backup_b2.joblib": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+      "handoff/v2/models/q1_v2_final.joblib": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+      "handoff/v2/models/q23_v2_final.joblib": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60"
+    },
+    "zip_matrix_or_receipt_paths": 30,
+    "withheld_from_zip": {
+      "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84"
+    }
+  },
+  "archived_packaging_reference": {
+    "pdf_sha256": "21fdd7bab069eca9425a0cf00daf071c491a08aeab143f59345610af8d111640",
+    "label": "首页排版优化",
+    "role": "historical_packaging_reference",
+    "archive_excerpt_count": 5,
+    "archive_excerpt_source_lines": 94
+  }
+}
