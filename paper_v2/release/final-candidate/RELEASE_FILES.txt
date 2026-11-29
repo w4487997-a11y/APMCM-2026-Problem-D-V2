@@ -60,9 +60,11 @@
 02_LaTeX_Source/sections/07_ising_hardware_and_cost.tex
 02_LaTeX_Source/sections/08_results_and_limitations.tex
 02_LaTeX_Source/sections/09_conclusion.tex
+04_Reviews/AI_MARK_REMOVAL_CHANGELOG.md
 04_Reviews/FINAL_CANDIDATE_CHANGELOG.md
 04_Reviews/FINAL_REVIEW_REPORT.md
 APPENDIX_SOURCE_MANIFEST.json
+FINAL_PDF_SHA256.txt
 README.md
 RELEASE_FILES.txt
 RELEASE_MANIFEST.json

@@ -17,12 +17,12 @@
   },
   "supporting_materials": {
     "branch": "codex/v2-supporting-materials-30p",
-    "acceptance_commit": "f70330dad9b67289bb6ba292c44b01f1292d0f8d",
+    "acceptance_commit": "8d2184eeeac9ddfcd790763ffc6648f2369544d6",
     "acceptance_report_path": "submission/supporting_materials_30p/SUPPORTING_MATERIALS_AUDIT_REPORT.md",
     "archive_filename": "Dapmcm26312030fj.zip",
-    "archive_storage": "local",
-    "sha256": "4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d",
-    "bytes": 52058183,
+    "archive_storage": "github",
+    "sha256": "cbc97457775b46471cdf7d89e65772384a7917f0a03e739589fc32c4c12f8859",
+    "bytes": 52043521,
     "members": 308,
     "programs": 71,
     "byte_identical_program_path_pairs": 71,
@@ -31,7 +31,10 @@
       "rows": 3703,
       "columns": 10,
       "sha256": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b"
-    }
+    },
+    "artifact_commit": "722bb05f28a3d13b8d58910830da0561bd693dc4",
+    "archive_path": "submission/supporting_materials_30p/Dapmcm26312030fj.zip",
+    "archive_download_url": "https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/722bb05f28a3d13b8d58910830da0561bd693dc4/submission/supporting_materials_30p/Dapmcm26312030fj.zip"
   },
   "frozen_verification": {
     "main_official_files": 47,
@@ -52,5 +55,11 @@
     "role": "historical_packaging_reference",
     "archive_excerpt_count": 5,
     "archive_excerpt_source_lines": 94
+  },
+  "historical_supporting_materials": {
+    "artifact_commit": "e149b8455d3ca3718a272cb91661a981cccd9ec8",
+    "acceptance_commit": "f70330dad9b67289bb6ba292c44b01f1292d0f8d",
+    "sha256": "4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d",
+    "bytes": 52058183
   }
 }
