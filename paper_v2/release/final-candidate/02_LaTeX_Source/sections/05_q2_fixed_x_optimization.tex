@@ -1,0 +1,151 @@
+\section[Q2: Fixed-X Optimization]{Q2: Fixed-X Optimization\AIgenerated}
+\label{sec:q2-fixed-x}
+
+\subsection{Fixed-X formulation}
+
+\subsubsection{Fixed NO2 variables and masks}
+
+With \(X=\mathrm{NO}_2\), the decision is an ordered pair of cation
+elements. Let \(a_i,b_j\in\{0,1\}\) indicate the selections for the
+\(A\) and \(B\) sites. Each group has 52 entries. A legal state has
+\(\sum_i a_i=\sum_j b_j=1\), and its selected pair must satisfy
+\(M^{(p)}_{ij}=1\) for the pool \(p\) under consideration. Equal
+elements at both sites are allowed wherever the corresponding cell is
+admitted by the pool mask. Pool~07 admits all 2,704 pairs. Pool~11
+admits 529 pairs on the same grid. The two groups give 104 binary
+variables. The affine change from binary variables to spins is the
+standard QUBO-to-Ising step~\cite{Ceselli2023Encodings}, and the
+reference-spin representation used here has 105 spins in both pools.
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, rows 07 and 11.
+% Evidence: handoff/final/quantum/q2_summary.json, rows and spins; handoff/final/evaluation/q23_dependency_audit.json, q2.
+
+\subsubsection{Scaling, QUBO and legal energies}
+
+Let \(\ell_p\) and \(h_p\) be the minimum and maximum frozen
+\(\widehat V\) over the legal cells in pool \(p\). The within-pool
+min--max cost for a legal cell with score \(\widehat V_{ij}\) is
+\(C_{ij}^{(p)}=(\widehat V_{ij}-\ell_p)/(h_p-\ell_p)\) when
+\(h_p>\ell_p\), and zero when the scores are constant. Set
+\(C_{ij}^{(p)}=\gamma_p\) on masked cells, with \(\gamma_p>0\). The
+weights \(\lambda_A,\lambda_B>0\) enforce one selected variable per site. The floating objective has
+the following form, using squared one-hot penalties
+\cite{Lucas2014IsingFormulations}.
+\begin{equation}
+\begin{aligned}
+ E_{\mathrm Q}^{(p)}(a,b) ={}& \sum_{i,j} C_{ij}^{(p)}a_i b_j\\
+ & {}+ \lambda_A\left(\sum_i a_i-1\right)^2
+       + \lambda_B\left(\sum_j b_j-1\right)^2.
+\end{aligned}
+\label{eq:q2-floating-qubo}
+\end{equation}
+% Evidence: handoff/final/evaluation/q23_dependency_audit.json, q2. Scaling and penalties are expressed algebraically.
+
+Expanding the squares and using \(a_i^2=a_i\) and \(b_j^2=b_j\) gives
+an upper-triangular matrix. Within each site block the diagonal
+coefficient is \(-\lambda\) and the upper off-diagonal coefficient is
+\(2\lambda\), using the weight for that block. Each cross-site entry
+contains the cell cost once. The additive offset is
+\(o=\lambda_A+\lambda_B\). For legal states the penalties vanish. A
+masked one-hot pair costs \(\gamma_p\), while a state with invalid
+cardinality costs at least \(\min(\lambda_A,\lambda_B)\). Equality at
+the latter bound is attainable by selecting one element in the
+other block and leaving the block with smaller penalty empty. This
+comparison puts the objective and constraint costs on the same
+scale~\cite{Ayodele2022PenaltyWeights}.
+% Evidence: handoff/final/evaluation/q23_dependency_audit.json, q2 verified legal optima.
+% Evidence: experiments/q2/pool_{07,11}/q2_mapping.json and q2_energy_audit.json, both linked by the formal dependency audit.
+
+\subsection{Enumeration and solver evidence}
+
+\subsubsection{Enumeration and independent verification}
+
+With the scores already computed, a single scan over $|\mathcal D_p|$
+legal cells finds the minimum. The archived ranking sorts those cells by \((\widehat V,\mathrm{ID})\).
+Both pools returned ID~13153, \(\mathrm{LaTiO_2N}\), with the same
+dimensionless proxy score \(0.009086168073952993\). The floating-point
+audit checked all 2,704 and 529 legal states in their respective pools.
+The QUBO-to-Ising parity residuals were below \(10^{-8}\). The
+enumerated candidate provides a reference for checking decoded samples.
+Its physical properties are pending independent verification.
+% Evidence: handoff/final/quantum/q2_summary.json, enumerated_opt_id and enumerated_opt_v_hat.
+% Evidence: handoff/final/paper/FINAL_PAPER_HANDOFF.md, Section I Q2 audit; handoff/final/paper/LIMITATIONS.md, item 1.
+
+\subsubsection{Certified encoding and observed samples}
+
+Table~\ref{tab:q2-encoding} records the V2 encoding parameters. On
+legal cells the certified tier cost is
+\(K_{ij}^{(p)}=\lceil \kappa_p C_{ij}^{(p)}\rceil\), which preserves the
+zero minimum and can tie positive costs. Masked entries receive a
+separate fixed cost. The bias \(b\) and Ising scale \(a\) are defined in
+Section~\ref{sec:ising-hardware-cost}. The exact minimum illegal QUBO
+energy is 2 in the floating encoding and 0.5 in the certified encoding.
+For the deployed matrices this gives a four-unit integer gap above the
+legal optimum in each pool. Some positive legal tiers can exceed the
+lowest illegal energy, so every returned sample is decoded and checked.
+
+\begin{table}[htbp]
+\centering
+\caption{V2 Q2 implementation parameters. The floating costs use the
+common minimum \(\ell_p=0.009086168073952993\), with maxima
+\(h_{07}=67.287784\) and \(h_{11}=53.519269\) (rounded here).
+Integer-tier parameters refer to the certified, deployed matrices.\AIgenerated}
+\label{tab:q2-encoding}
+\begin{tabular}{lrrrr}
+\hline
+ & \multicolumn{2}{c}{Floating} & \multicolumn{2}{c}{Certified int8}\\
+Quantity & Pool 07 & Pool 11 & Pool 07 & Pool 11\\
+\hline
+Legal cost & \([0,1]\) & \([0,1]\) & \(\lceil C\rceil\) & \(\lceil3C\rceil\)\\
+One-hot weight per site & 2 & 2 & 0.5 & 0.5\\
+Masked cost \(\gamma_p\) & 2 & 2 & 1 & 1\\
+Offset \(o\) & 4 & 4 & 1 & 1\\
+Conversion bias \(b\) & 2768.473087 & 3688.183660 & 1312.75 & 1403.75\\
+Ising scale \(a\) & 1 & 1 & 8 & 8\\
+\hline
+\end{tabular}
+\end{table}
+% Evidence: experiments/q2/pool_{07,11}/q2_mapping.json, ising_mapping.json, precision_selection.json and ising_int8.npz.
+% Evidence: handoff/final/quantum/q2_summary.json and handoff/final/evaluation/q23_dependency_audit.json bind these archives to the submitted matrices.
+
+The matrix files and their SHA-256 digests identify the submitted instances.
+The floating-point audit checks every legal state,
+and the independent dependency audit enumerates the legal states on the
+exact submitted matrices and checks the recorded hardware samples.
+% Evidence: handoff/final/evaluation/q23_dependency_audit.json, q2 exact matrix identity and enumerated energies.
+% Evidence: handoff/final/evaluation/p0_conflict_reconciliation.csv, P0-01; handoff/final/paper/LIMITATIONS.md, item 4.
+
+Table~\ref{tab:q2-samples} separates local simulated annealing (SA) from
+the Special Purpose Quantum Computer (SPQC) tasks. Pool~07's
+direct-int8 local configuration returned 3,516 samples after deduplication
+within runs, given a nominal budget of \(30\times128=3{,}840\).
+Its legal rate was \(410/3{,}516=11.66\%\), and it recorded zero hits.
+% Evidence: handoff/final/evaluation/p0_conflict_reconciliation.csv, P0-05; handoff/final/quantum/q2_summary.json, 07.sa_summaries.direct_int8.
+
+\begin{table}[htbp]
+\centering
+\caption{Q2 sample counts by execution and encoding. Each entry gives
+returned samples, legal samples, and hits on the enumerated candidate.\AIgenerated}
+\label{tab:q2-samples}
+\begin{tabular}{lrr}
+\hline
+Execution and encoding & Pool 07 & Pool 11\\
+\hline
+Local SA, floating point  & 3,840 / 602 / 0   & 3,840 / 342 / 1\\
+Local SA, direct int8     & 3,516 / 410 / 0   & 3,840 / 0 / 0\\
+Local SA, certified int8  & 3,840 / 1,495 / 1 & 3,840 / 108 / 5\\
+SPQC, certified int8      & 10 / 1 / 1        & 10 / 1 / 1\\
+\hline
+\end{tabular}
+\end{table}
+% Evidence: handoff/final/quantum/q2_summary.json, sa_summaries and spqc_hardware for both pools.
+
+The two SPQC receipts each contain a single legal sample among ten
+returns. In both tasks that sample is at index~0 and decodes to
+ID~13153, at Ising energy \(-10{,}510\) for Pool~07 and \(-11{,}238\)
+for Pool~11. The maximum difference between recomputed and reported
+integer energies was \(0.0\) for each task. Device models and platform
+task IDs are unavailable in these receipts. The samples demonstrate
+reachability of the known proxy optimum on the corresponding
+certified matrices.
+% Evidence: handoff/final/quantum/q2_summary.json, spqc_hardware.
+% Evidence: handoff/final/quantum/spqc_hardware_ledger.csv, task_order 1 and 2; handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-01.

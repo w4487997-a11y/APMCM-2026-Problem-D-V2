@@ -1,0 +1,71 @@
+\newgeometry{top=25.4mm,bottom=25.4mm,left=20mm,right=20mm,headheight=14pt}
+\linespread{1}\selectfont
+\setlength{\parskip}{2pt}
+\setcounter{page}{1}
+\renewcommand{\thepage}{A-\arabic{page}}
+\pagestyle{appendixstyle}
+
+\newcommand{\AppendixPath}[1]{{\ProgramFont\fontsize{7.2pt}{9.8pt}\selectfont\detokenize{#1}}}
+\newenvironment{AppendixProgramIndex}{%
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l@{}l@{}l@{}l@{}}
+}{\end{tabular*}}
+\newcommand{\AppendixIndexRow}[4]{%
+  \makebox[19pt][l]{#1} &
+  \makebox[\dimexpr\linewidth-184pt\relax][l]{#2} &
+  \makebox[46pt][l]{#3} &
+  \makebox[119pt][l]{#4} \\}
+\newcommand{\ProgramIndexPart}[1]{%
+  \par\begingroup
+  \fontsize{8.3pt}{10.3pt}\selectfont
+  \renewcommand{\arraystretch}{1.12}%
+  \input{appendix/index_part#1}\par
+  \endgroup}
+\newcommand{\SourceCaption}[3]{%
+  \par\begingroup\footnotesize\raggedright
+  \textbf{#1}\enspace\nolinkurl{#2} (#3)\par\endgroup}
+
+\begin{center}
+\phantomsection
+\addcontentsline{toc}{section}{\protect\numberline{11}Appendix A. Software and Source Code}
+{\fontsize{16pt}{19pt}\selectfont\bfseries Appendix A. Software and Source Code\AIgenerated}
+\end{center}
+
+Sections A.3--A.5 excerpt the core implementations. The separate supporting ZIP contains the
+full source files listed in A.2, dependency specifications, and run and replay instructions.
+
+\subsection*{A.1 Software and Environment}
+The archived strict Windows replay of the frozen predictions used Python 3.10.11, NumPy 2.2.6,
+SciPy 1.15.3, scikit-learn 1.7.2, joblib 1.5.2 and threadpoolctl 3.6.0. The hardware workflow used
+Kaiwu SDK 1.4.3 and kaiwu-community 1.0.7. The seven manuscript figures were produced with Python
+3.12.14 and ReportLab 4.4.9, with Poppler 26.11.0 for PNG rendering and pypdf 6.21.4 for PDF checks.
+The supporting ZIP's \nolinkurl{README.md} links to the replay input and environment requirements.
+
+\subsection*{A.2 Program Index}
+Each file under \nolinkurl{01_Source_Code/} has a byte-identical copy at the same path from the ZIP root.
+\nolinkurl{SOURCE_MANIFEST.json} lists their hashes. Comparison entries are archived.
+\ProgramIndexPart{1}
+
+\clearpage
+\subsection*{A.2 Program Index (continued)}
+\ProgramIndexPart{2}
+
+\clearpage
+\subsection*{A.3 Core Q1 Source Code}
+The true violation uses the recorded signed gap. The surrogate combines the predicted zero-gap regime
+and the predicted positive-gap regime. Each block retains its original source line numbers.
+\input{appendix/listings_3}
+
+\clearpage
+\subsection*{A.4 Core Q2/Q3 Source Code}
+The Q2 block constructs the floating QUBO and returns its offset. The Q3 block builds the archived
+gap16 encoding and checks integer precision, legal energies and the lower bound for illegal states.
+\input{appendix/listings_4}
+
+\clearpage
+\subsection*{A.5 Ising Mapping and Verification}
+The first block maps the QUBO and decodes spins relative to the reference spin.
+The separate archived verification script recomputes integer energies from the same saved SPQC batch
+and compares them with the reported energies under both masks.
+\input{appendix/listings_5}
+
+\label{last-appendix-page}

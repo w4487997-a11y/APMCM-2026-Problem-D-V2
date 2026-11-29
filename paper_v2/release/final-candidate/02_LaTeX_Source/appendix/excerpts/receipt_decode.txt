@@ -1,0 +1,8 @@
+def decode(matrix, samples, seats):
+    data=samples.astype(np.int64)
+    e=-np.sum((data@matrix)*data,axis=1)
+    hit=(data[:,:-1]*data[:,-1,None])>0
+    u,b=np.split(hit,[156],axis=1)
+    count1,count2=u.sum(1),b.sum(1)
+    ids=np.array([seats.get((i,j),-1) if c1==c2==1 else -1 for i,j,c1,c2 in zip(u.argmax(1),b.argmax(1),count1,count2)])
+    return e,ids,count1,count2

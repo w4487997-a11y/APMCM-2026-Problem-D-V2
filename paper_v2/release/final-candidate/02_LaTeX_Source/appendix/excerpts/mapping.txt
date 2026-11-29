@@ -1,0 +1,19 @@
+def ising_from_qubo(q):
+    diagonal = np.diag(q)
+    upper = np.triu(q, 1)
+    incident = upper + upper.T
+    field = diagonal / 2 + incident.sum(axis=0) / 4
+    j = np.zeros((len(q) + 1, len(q) + 1))
+    j[:-1, :-1] = -incident / 8
+    j[-1, :-1] = j[:-1, -1] = -field / 2
+    return j, float(diagonal.sum() / 2 + upper.sum() / 4)
+
+
+def to_spins(bits):
+    return np.column_stack((2 * bits - 1, np.ones(len(bits), dtype=np.int8)))
+
+
+def from_spins(spins):
+    if spins.ndim != 2 or not len(spins) or not np.isin(spins, [-1, 1]).all():
+        raise ValueError('Invalid raw spin pool')
+    return (spins[:, :-1] * spins[:, -1:] + 1) // 2

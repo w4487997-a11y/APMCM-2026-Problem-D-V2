@@ -1,0 +1,38 @@
+def certify(kw, pool, penalty):
+    # The recorded level-one cost is zero only at the frozen proxy optimum.
+    cost = np.where(pool.legal, np.ceil(pool.scaled), 1).astype(np.int64)
+    m, n = cost.shape
+    if np.count_nonzero(cost == 0) != 1:
+        raise ValueError('Expected one zero-cost assignment')
+    q = np.zeros((m + n, m + n))
+    q[:m, :m] = np.triu(np.full((m, m), penalty.a), 1)
+    q[m:, m:] = np.triu(np.full((n, n), penalty.b), 1)
+    q[:m, m:] = cost + penalty.cross
+    q[np.arange(m), np.arange(m)] = (-penalty.a + penalty.u_shift) / 2 - penalty.cross
+    q[np.arange(m, m + n), np.arange(m, m + n)] = (-penalty.b + penalty.b_shift) / 2 - penalty.cross
+    offset = float(penalty.counts(0, 0)) / 2
+    j, bias = ising_from_qubo(q)
+    sdk_j, sdk_bias = kw.core.qubo_matrix_to_ising_matrix(q.copy(), decimal=False)
+    if not np.array_equal(j, sdk_j) or bias != sdk_bias:
+        raise ValueError('Kaiwu converter and independent conversion disagree')
+    matrix = j * (8 * penalty.scale)
+    if not int8_matrix(matrix) or not np.array_equal(kw.preprocess.adjust_ising_matrix_precision(matrix, bit_width=8), matrix):
+        raise ValueError(f'Kaiwu int8 preflight failed for {penalty.key}')
+    matrix = matrix.astype(np.int8)
+    bits = one_hot(pool.coordinates(), pool.legal.shape)
+    spins = to_spins(bits)
+    legal_energies = -energy(matrix.astype(np.int64), spins.astype(np.int64))
+    restored = legal_energies / (8 * penalty.scale) + bias + offset
+    if not np.array_equal(restored, cost[pool.legal]) or not np.array_equal(from_spins(-spins), bits):
+        raise ValueError('Legal enumeration or reference-spin check failed')
+    winners = np.flatnonzero(legal_energies == legal_energies.min())
+    raw = pool.raw[pool.legal]
+    if len(winners) != 1 or winners[0] != raw.argmin():
+        raise ValueError('The quantized matrix changes the unique proxy optimum')
+    # At most one of the m*n active pair terms can be zero, the others cost one.
+    u_counts, b_counts = np.ogrid[:m + 1, :n + 1]
+    bound = (penalty.counts(u_counts, b_counts) + 2 * np.maximum(u_counts * b_counts - 1, 0)) * (4 * penalty.scale)
+    bound[1, 1] = int(bound.max()) + 1
+    gap = min(int(bound.min()), 8 * penalty.scale) if not pool.legal.all() else int(bound.min())
+    if gap <= 0:
+        raise ValueError('An illegal occupancy has a nonpositive lower bound')

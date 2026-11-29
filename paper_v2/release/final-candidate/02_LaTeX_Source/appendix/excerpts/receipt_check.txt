@@ -1,0 +1,10 @@
+spins=np.load(primary/'raw_spins.npy',allow_pickle=False)
+sdk_energy=np.load(primary/'raw_reported_energies.npy',allow_pickle=False).reshape(-1)
+for code in ('08','12'):
+    q=task/f'pool_{code}'
+    mat=q/'ising_hardware_int8.csv'
+    ref=base['configurations'][winner]
+    assert digest(mat)==ref['matrix_sha256']
+    J=np.loadtxt(mat,delimiter=',',dtype=np.int64)
+    e,ids,c1,c2=decode(J, spins, axes[code])
+    np.testing.assert_array_equal(e,sdk_energy)

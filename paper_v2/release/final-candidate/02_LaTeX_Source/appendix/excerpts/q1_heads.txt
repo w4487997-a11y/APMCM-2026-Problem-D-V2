@@ -1,0 +1,23 @@
+        t1 = perf_counter()
+        p = np.mean([est.predict_proba(mat)[:, 1] for _, est in self.head_estimators['positive']], axis=0)
+        gpos = np.mean([est.predict(mat) for _, est in self.head_estimators['gap_positive']], axis=0)
+        ef = np.mean([est.predict(mat) for _, est in self.head_estimators['e_form']], axis=0)
+        vb0 = np.mean([est.predict(mat) for _, est in self.head_estimators['vbm_zero']], axis=0)
+        cb0 = np.mean([est.predict(mat) for _, est in self.head_estimators['cbm_zero']], axis=0)
+        vb1 = np.mean([est.predict(mat) for _, est in self.head_estimators['vbm_pos']], axis=0)
+        cb1 = np.mean([est.predict(mat) for _, est in self.head_estimators['cbm_pos']], axis=0)
+        t_pred = perf_counter() - t1
+
+        vbm = (1.0 - p) * vb0 + p * vb1
+        cbm = (1.0 - p) * cb0 + p * cb1
+        parts = {
+            'positive': p,
+            'gap_positive': gpos,
+            'e_form': ef,
+            'vbm': vbm,
+            'cbm': cbm,
+            'predict_feature_seconds': t_feat,
+            'predict_head_seconds': t_pred,
+        }
+        pred, raw = assemble_violation(parts, mode='standard')
+        return pred, raw, parts

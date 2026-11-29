@@ -1,0 +1,9 @@
+def make_qubo(cost, penalty):
+    """Store each quadratic term once in the upper triangle."""
+    n_a, n_b = cost.shape
+    q = np.zeros((n_a + n_b, n_a + n_b))
+    for block in (slice(0, n_a), slice(n_a, n_a + n_b)):
+        size = block.stop - block.start
+        q[block, block] = np.triu(np.full((size, size), 2 * penalty), 1) - penalty * np.eye(size)
+    q[:n_a, n_a:] = cost
+    return q, 2 * penalty

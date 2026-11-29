@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="394" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 394" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="394"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-394)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="480" height="394" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="369" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,738) scale(1,-1)">Frozen Q1 surrogate and band-gap penalty</text>
+			<text x="18" y="347" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,694) scale(1,-1)">PlanC_C5__bag5  ·  Ordered composition (A, B, X)</text>
+			<rect x="18" y="227" width="131" height="105" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="30" y="311" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,622) scale(1,-1)">Feature vector</text>
+			<text x="30" y="290" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,580) scale(1,-1)">74 nominal features</text>
+			<text x="30" y="273" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,546) scale(1,-1)">Element properties</text>
+			<text x="30" y="256" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,512) scale(1,-1)">and site encodings</text>
+			<path d="M 150,279 L 165,279 Z" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="170 279, 164.8038 276, 164.8038 282" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,57%); fill-rule: evenodd;"/>
+			<rect x="171" y="227" width="157" height="105" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="183" y="311" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,622) scale(1,-1)">7 heads per seed</text>
+			<text x="183" y="290" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,580) scale(1,-1)">P(g &gt; 0), formation energy</text>
+			<text x="183" y="273" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,546) scale(1,-1)">Positive-gap regression</text>
+			<text x="183" y="256" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,512) scale(1,-1)">VBM and CBM in each</text>
+			<text x="183" y="241" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,482) scale(1,-1)">gap regime (0 or &gt;0)</text>
+			<path d="M 329,279 L 344,279 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="349 279, 343.8038 276, 343.8038 282" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<rect x="350" y="227" width="112" height="105" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="361" y="311" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,622) scale(1,-1)">Mean each head</text>
+			<text x="361" y="290" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,580) scale(1,-1)">over 5 seeds</text>
+			<text x="361" y="273" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,546) scale(1,-1)">before assembling</text>
+			<text x="361" y="256" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,512) scale(1,-1)">the point score</text>
+			<path d="M 249,227 L 249,212 Z" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 2;"/>
+			<path d="M 249,212 L 126,212 Z" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 2;"/>
+			<path d="M 126,212 L 126,204 Z" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 3, 2;"/>
+			<polygon points="126 199, 123 204.1962, 129 204.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,35%,57%); fill-rule: evenodd;"/>
+			<path d="M 406,227 L 406,204 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="406 199, 403 204.1962, 409 204.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<rect x="18" y="143" width="215" height="56" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="30" y="178" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,356) scale(1,-1)">Auxiliary diagnostics</text>
+			<text x="30" y="159" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,318) scale(1,-1)">Assemble per-seed scores for spread.</text>
+			<rect x="247" y="143" width="215" height="56" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="259" y="178" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,356) scale(1,-1)">Formal screening rank</text>
+			<text x="259" y="159" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,318) scale(1,-1)">Rank by the frozen V_hat point score.</text>
+			<text x="18" y="119" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 12px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,238) scale(1,-1)">Band-gap penalty terms</text>
+			<rect x="18" y="30" width="215" height="79" style="stroke: rgb(53%,31%,11%); stroke-linecap: butt; stroke-width: 1; fill: rgb(98%,94%,90%); fill-rule: evenodd;"/>
+			<text x="30" y="89" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(53%,31%,11%); stroke:none;" transform="translate(0,178) scale(1,-1)">Signed ground-truth gap g (eV)</text>
+			<text x="30" y="70" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.6px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,140) scale(1,-1)">GapPen(g) = H(1.4 − g) + H(g − 3.1)</text>
+			<text x="30" y="53" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.6px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,106) scale(1,-1)">g = 0 gives 7.84. For g &lt; 0, the</text>
+			<text x="30" y="38" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.6px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,76) scale(1,-1)">signed penalty exceeds 7.84.</text>
+			<rect x="247" y="30" width="215" height="79" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="259" y="89" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,178) scale(1,-1)">Frozen surrogate mixture</text>
+			<text x="259" y="70" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.6px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,140) scale(1,-1)">(1 − p) × 7.84 + p × GapPen(g+)</text>
+			<text x="259" y="53" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.6px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,106) scale(1,-1)">p = mean P(g &gt; 0) over seeds.</text>
+			<text x="259" y="38" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.6px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,76) scale(1,-1)">g+ = max(0, conditional gap output).</text>
+			<text x="18" y="11" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,22) scale(1,-1)">H(d) = [max(0, d) / 0.5 eV]². Public 02/03 labels contained no negative gaps.</text>
+		</g>
+	</g>
+</svg>

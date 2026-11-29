@@ -1,0 +1,351 @@
+{
+  "science_commit": "55017b64119a330fd423ccdc83e7dfbf1ba63ef5",
+  "figure_count": 7,
+  "visual_reference": "writing_assets/v1_transfer/visualization_templates/",
+  "tools": {
+    "python": "3.12.14",
+    "reportlab": "4.4.9",
+    "pypdf": "6.21.4",
+    "png_renderer": "Poppler pdftoppm 26.11.0",
+    "png_dpi": 300
+  },
+  "shared_scripts": {
+    "paper_v2/figures/source/common.py": "c34e031bd8bf0c63e999e0d5b14df45a4c32b04f99fdd526f96eaa95b9fffeee",
+    "paper_v2/figures/source/build_figures.py": "c852d29bbb374962a9156f6901fe6253ab6f664fddd2c38ed7ebbeb3ad3a80a7"
+  },
+  "human_review": "Pending user selection and final manuscript placement",
+  "figures": [
+    {
+      "figure_id": "F01",
+      "chapter": "1.2",
+      "title": "Overall research framework",
+      "source_file": "paper_v2/figures/source/framework_and_pools.py",
+      "source_sha256": "5af3c70856ce79f6e2edae0216a0e5c1aad7ee04278be3ab6d758b5fdc3e16b8",
+      "evidence": [
+        {
+          "path": "handoff/final/FINAL_MANIFEST.json",
+          "sha256_at_commit": "8ba9cf623045051f77b453e2431a2c036e73a38956c184407844b670f3373210",
+          "selected_fields": "formal_primary_model.name and Q1/Q23 artifact SHA-256 identifiers"
+        },
+        {
+          "path": "handoff/final/evaluation/pool_truth_boundary.csv",
+          "sha256_at_commit": "7c590ddf732376095347c1fbaa82d4ac73dba4583c5752d02905b105bb5e3017",
+          "selected_fields": "used_for_q1_fit, used_for_q23_fit, 03 role and 04 label status"
+        },
+        {
+          "path": "handoff/final/evaluation/q23_dependency_audit.json",
+          "sha256_at_commit": "87d75aa0759b2ce93e18e5fc5ebe865460424653a2c34a00b96a72c9bdd71484",
+          "selected_fields": "Q2 pool keys, Q3 primary_pools and frozen prediction dependency"
+        },
+        {
+          "path": "handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md",
+          "sha256_at_commit": "88062224ecd0f0be5df05de1b1253aa6fd1ec1bc9db07bb50957990f9bb44346",
+          "selected_fields": "SC-01 and SC-06 scope of enumeration, hardware reachability and scientific validation"
+        }
+      ],
+      "pdf_dimensions_points": [
+        480,
+        389
+      ],
+      "png_dimensions_pixels": [
+        2000,
+        1621
+      ],
+      "exports": {
+        "pdf": {
+          "path": "paper_v2/figures/exports/F01_research_framework.pdf",
+          "sha256": "daf0306a3c1c7250fcede689acf585e37860075c7c6ce06ff8ef301f2247220d"
+        },
+        "svg": {
+          "path": "paper_v2/figures/exports/F01_research_framework.svg",
+          "sha256": "4f62e83e751c1a1b268622e445855f823f93c4466b4bbca7a7a337dd2e3054fc"
+        },
+        "png": {
+          "path": "paper_v2/figures/exports/F01_research_framework.png",
+          "sha256": "b311e249c9ae89bfe4d6ce71fd88af5a2014273344dfc1192a112f56172b3315"
+        }
+      }
+    },
+    {
+      "figure_id": "F02",
+      "chapter": "3.1–3.2",
+      "title": "Dataset splits and overlap",
+      "source_file": "paper_v2/figures/source/framework_and_pools.py",
+      "source_sha256": "5af3c70856ce79f6e2edae0216a0e5c1aad7ee04278be3ab6d758b5fdc3e16b8",
+      "evidence": [
+        {
+          "path": "handoff/final/evaluation/pool_truth_boundary.csv",
+          "sha256_at_commit": "7c590ddf732376095347c1fbaa82d4ac73dba4583c5752d02905b105bb5e3017",
+          "selected_fields": "pool_code, total_rows, overlap_with_02_or_03, unlabeled_unknown_rows and reverse-key evidence for 04"
+        }
+      ],
+      "pdf_dimensions_points": [
+        480,
+        362
+      ],
+      "png_dimensions_pixels": [
+        2000,
+        1509
+      ],
+      "exports": {
+        "pdf": {
+          "path": "paper_v2/figures/exports/F02_dataset_splits.pdf",
+          "sha256": "e5538216cb1ee37f4fd12dc4d2f56350aabfd1c880d65831e82de77389fa5115"
+        },
+        "svg": {
+          "path": "paper_v2/figures/exports/F02_dataset_splits.svg",
+          "sha256": "abdd2d73b2444a8cc31053040e3d4a9f588dd0727d394c6d9dbf523a8361b717"
+        },
+        "png": {
+          "path": "paper_v2/figures/exports/F02_dataset_splits.png",
+          "sha256": "3e575abde51a3387c630fbebe7a27131a52560e5b2fb8a007f22d21637695ef1"
+        }
+      }
+    },
+    {
+      "figure_id": "F03",
+      "chapter": "4.1",
+      "title": "Frozen Q1 surrogate and band-gap penalty",
+      "source_file": "paper_v2/figures/source/surrogate.py",
+      "source_sha256": "aa6b0cddfcec54a66a41e6a75a8bfd84c7c3744901325e6a50bb3944c83475d0",
+      "evidence": [
+        {
+          "path": "handoff/final/FINAL_MANIFEST.json",
+          "sha256_at_commit": "8ba9cf623045051f77b453e2431a2c036e73a38956c184407844b670f3373210",
+          "selected_fields": "formal_primary_model.name, features, seeds"
+        },
+        {
+          "path": "handoff/final/FINAL_MODEL_SPECIFICATION.md",
+          "sha256_at_commit": "4818b2422cc6b34a2afa7d985073cc9c134072f000cd0ec325cc0ff1825e26aa",
+          "selected_fields": "model roles, averaging then assembly, per-seed diagnostic scores"
+        },
+        {
+          "path": "handoff/final/paper/MATHEMATICAL_FORMULAS.md",
+          "sha256_at_commit": "8e8beac23f531f711343a1f9f245227eff3b19e4cad42c4a238d0da902398338",
+          "selected_fields": "Section I, signed observed gap, 0.5 eV scale, seven heads and conditional mixture"
+        }
+      ],
+      "pdf_dimensions_points": [
+        480,
+        394
+      ],
+      "png_dimensions_pixels": [
+        2000,
+        1642
+      ],
+      "exports": {
+        "pdf": {
+          "path": "paper_v2/figures/exports/F03_surrogate_architecture.pdf",
+          "sha256": "9598f0742d1bc8bc42f0419c9da9f7747843bd9f08b782cdcc799b6ecff77936"
+        },
+        "svg": {
+          "path": "paper_v2/figures/exports/F03_surrogate_architecture.svg",
+          "sha256": "4877cb1a580da278e19a8bad7645fe6f9bbf51aeb9b1f2c49c57d0a38e3c49cc"
+        },
+        "png": {
+          "path": "paper_v2/figures/exports/F03_surrogate_architecture.png",
+          "sha256": "4d54518c31677ecf551a6cdff3ecc2182467985eb2d2d13a4b5525c4a636dd63"
+        }
+      }
+    },
+    {
+      "figure_id": "F04",
+      "chapter": "4.2.1",
+      "title": "Surrogate performance on set 02",
+      "source_file": "paper_v2/figures/source/validation_plots.py",
+      "source_sha256": "384e5c440236ea76e8403d195062944bc908a7f3bdbce5e2ff1a21caeea4e086",
+      "evidence": [
+        {
+          "path": "handoff/final/evaluation/formal_model_selection_evidence.json",
+          "sha256_at_commit": "a9a5e8212d495944341ecc1dbaa3b882cccd2a1674a72cfc66ce2aeaf5babdf2",
+          "selected_fields": "cv_02_3split_comparison.*.ALL_02.{mae,low_V_mae,screening_score}; historical_03_frozen_evaluation.PlanC_C5__bag5_official_V_hat.subspaces.ALL_02"
+        },
+        {
+          "path": "handoff/final/paper/FINAL_RESULTS_TABLE.csv",
+          "sha256_at_commit": "47e0fd6356efa11f4229b7d2c4cc71eae8635edaf9164de81cc428bc53cfebf5",
+          "selected_fields": "dimensionless V and 02/03 protocol scopes"
+        },
+        {
+          "path": "q1/metrics.py",
+          "sha256_at_commit": "36b89bffb4d48efca3f476828aaf7c75d33408b1ad83d50e1798c7ada7dd5322",
+          "selected_fields": "LOW_V_CUTOFF = 5 and screening_score definition through the archived standard evaluation path"
+        }
+      ],
+      "pdf_dimensions_points": [
+        480,
+        326
+      ],
+      "png_dimensions_pixels": [
+        2000,
+        1359
+      ],
+      "exports": {
+        "pdf": {
+          "path": "paper_v2/figures/exports/F04_q1_performance.pdf",
+          "sha256": "5853ad5054759681a47e9765cf351e8fa77379e68a9356e8a6ef46efb5e8619f"
+        },
+        "svg": {
+          "path": "paper_v2/figures/exports/F04_q1_performance.svg",
+          "sha256": "5ebfb73df9b9c818447a1c21401d121c99544c5c8a022209ba9d1c5d546b6e64"
+        },
+        "png": {
+          "path": "paper_v2/figures/exports/F04_q1_performance.png",
+          "sha256": "2ad3905d327aeafab30bf4074ca8c18d3436a3baf1e48ca98b9e5c4b75e49896"
+        }
+      }
+    },
+    {
+      "figure_id": "F05",
+      "chapter": "4.2.2",
+      "title": "Observed interval coverage",
+      "source_file": "paper_v2/figures/source/validation_plots.py",
+      "source_sha256": "384e5c440236ea76e8403d195062944bc908a7f3bdbce5e2ff1a21caeea4e086",
+      "evidence": [
+        {
+          "path": "handoff/final/uncertainty/conformal_02_validation.json",
+          "sha256_at_commit": "aa0ce01746e86c5aa9618638b3b66eee880f8e5343be77668d5dc83385f74b65",
+          "selected_fields": "marginal_3split_mean, subgroup_3split_mean, target_coverage, statistical_note. Overall 11256 and low tail 222 per run"
+        },
+        {
+          "path": "handoff/final/uncertainty/independent_conformal_audit.json",
+          "sha256_at_commit": "9c2f65228d60516d6bd5e09a1f16df9dc30c1ab00b8378840441a4f2ae6eee81",
+          "selected_fields": "q1_02_mean_*; three q1_02 split records; q23_02plus03_independent_split_conformal; statistical_note. Overall / low-tail evaluation denominators"
+        }
+      ],
+      "pdf_dimensions_points": [
+        480,
+        328
+      ],
+      "png_dimensions_pixels": [
+        2000,
+        1367
+      ],
+      "exports": {
+        "pdf": {
+          "path": "paper_v2/figures/exports/F05_observed_coverage.pdf",
+          "sha256": "196db3f27fd53682f5b17b58defb65a42909e81af65a73e9730914c6237da295"
+        },
+        "svg": {
+          "path": "paper_v2/figures/exports/F05_observed_coverage.svg",
+          "sha256": "b0365726a23b33a899164b9c8fe9714b161f03503566c0160322f66017f4cb14"
+        },
+        "png": {
+          "path": "paper_v2/figures/exports/F05_observed_coverage.png",
+          "sha256": "6bc27def3ecfa7755b7df7b091eb7bf41f767287c5a9c14eeea7130db86b05ab"
+        }
+      }
+    },
+    {
+      "figure_id": "F08",
+      "chapter": "7.1",
+      "title": "QUBO-to-Ising energy mapping",
+      "source_file": "paper_v2/figures/source/mapping_and_hardware.py",
+      "source_sha256": "222859feef72f5771fd89c2ab9bb4bca1fe022d215f36dc194ad29c4b36ece5d",
+      "evidence": [
+        {
+          "path": "handoff/final/paper/MATHEMATICAL_FORMULAS.md",
+          "sha256_at_commit": "8e8beac23f531f711343a1f9f245227eff3b19e4cad42c4a238d0da902398338",
+          "selected_fields": "Section III energy convention and recovery scale"
+        },
+        {
+          "path": "experiments/q2/pool_07/ising_mapping.json",
+          "sha256_at_commit": "b9ea69a85f920861ba579c50524f3ef3e06d2236b72160e3de3e49d22e1ab313",
+          "selected_fields": "reference_index"
+        },
+        {
+          "path": "experiments/q3/pool_12/ising_mapping.json",
+          "sha256_at_commit": "32298a31ded7855c66cabfbe621fac53369ed4b31a808e77f145530185086cff",
+          "selected_fields": "reference_index, checks, bias, offset, maximum_sdk_residual, maximum_qubo_residual"
+        },
+        {
+          "path": "experiments/q3/pool_12/q3_energy_audit.json",
+          "sha256_at_commit": "2deebeddfb2f3be797a17813af8853838ac6d8248c45595ebf260139840302ca",
+          "selected_fields": "absolute_tolerance"
+        },
+        {
+          "path": "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/certificate.json",
+          "sha256_at_commit": "82ceec447eb1264c6a52be6e7570d7075b1ee5192baa99c4946bf0630467dc6a",
+          "selected_fields": "08.minimum_coefficient, 08.maximum_coefficient"
+        },
+        {
+          "path": "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/spqc_summary.json",
+          "sha256_at_commit": "56a3fc230df30d0ce8b3318fb2b4ce37202b71c0a38f7bb351d2f4941c1e4b28",
+          "selected_fields": "raw_samples, max_reported_energy_diff"
+        }
+      ],
+      "pdf_dimensions_points": [
+        480,
+        307
+      ],
+      "png_dimensions_pixels": [
+        2000,
+        1280
+      ],
+      "exports": {
+        "pdf": {
+          "path": "paper_v2/figures/exports/F08_qubo_ising_mapping.pdf",
+          "sha256": "3f483cb1fa92c195c48c1eda7cf1246ca57bcaa1b6879d0a680b917899fe251b"
+        },
+        "svg": {
+          "path": "paper_v2/figures/exports/F08_qubo_ising_mapping.svg",
+          "sha256": "14a0ce50488944638ac73d6f3eb603ad9df256efeef799e37233fd6b7e9fa80b"
+        },
+        "png": {
+          "path": "paper_v2/figures/exports/F08_qubo_ising_mapping.png",
+          "sha256": "410a36a542e4e00864565cb2c0ab4b6c44b4ae348cd1be953aa45e840b522fac"
+        }
+      }
+    },
+    {
+      "figure_id": "F09",
+      "chapter": "7.2",
+      "title": "Local SA and SPQC workflow",
+      "source_file": "paper_v2/figures/source/mapping_and_hardware.py",
+      "source_sha256": "222859feef72f5771fd89c2ab9bb4bca1fe022d215f36dc194ad29c4b36ece5d",
+      "evidence": [
+        {
+          "path": "handoff/final/quantum/spqc_hardware_ledger.csv",
+          "sha256_at_commit": "cb7422fe147808f1617f6f01124bb3d36f655161e6e9354507eb7c3f8790fe69",
+          "selected_fields": "task_order, task_name, device, platform_task_id, role, legal_samples, raw_samples, oracle_hits"
+        },
+        {
+          "path": "handoff/final/quantum/timing_and_cost_breakdown.csv",
+          "sha256_at_commit": "f41c4f36b8071b9658a399a78faff7c9d00094ef850d157dcdefc440afffdc26",
+          "selected_fields": "Q3_08_12_SPQC_gap16; spqc_single_evolution_ms and spqc_wall_poll_s"
+        },
+        {
+          "path": "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_08/spqc_hardware/spqc_summary.json",
+          "sha256_at_commit": "56a3fc230df30d0ce8b3318fb2b4ce37202b71c0a38f7bb351d2f4941c1e4b28",
+          "selected_fields": "raw_spins_sha256, raw_samples, legal_samples, best_legal_candidate.{id,sample_index}"
+        },
+        {
+          "path": "experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/apmcm_q3_gap16_b6/pool_12/spqc_hardware/spqc_summary.json",
+          "sha256_at_commit": "7976c83a55d2886c8c9f6775ed29530b34d6dd630146667621b0624a76ebffc2",
+          "selected_fields": "same identifiers for independent mask decoding of the same returned batch"
+        }
+      ],
+      "pdf_dimensions_points": [
+        480,
+        431
+      ],
+      "png_dimensions_pixels": [
+        2000,
+        1796
+      ],
+      "exports": {
+        "pdf": {
+          "path": "paper_v2/figures/exports/F09_hardware_workflow.pdf",
+          "sha256": "d3197a9bf83f94045fccd5339d92fcb7ff178ed04e064fae6f8f7831d115c1da"
+        },
+        "svg": {
+          "path": "paper_v2/figures/exports/F09_hardware_workflow.svg",
+          "sha256": "218fab30633f2c7676fe7ec07572eba43b28b2af4846908ce9641666e1b25a08"
+        },
+        "png": {
+          "path": "paper_v2/figures/exports/F09_hardware_workflow.png",
+          "sha256": "4ab46bcf716e9951832418c012ae151ee24dd7201d9dd946ed0a0e55d1b5948a"
+        }
+      }
+    }
+  ]
+}

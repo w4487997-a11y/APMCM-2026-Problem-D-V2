@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="362" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 362" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="362"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-362)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="480" height="362" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="337" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,674) scale(1,-1)">Dataset splits and overlap</text>
+			<text x="18" y="320" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,640) scale(1,-1)">Composition overlap is measured against labeled pools 02 and 03.</text>
+			<rect x="18" y="259" width="140" height="50" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="30" y="293" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,586) scale(1,-1)">02  /  11,256 rows</text>
+			<text x="30" y="278" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,556) scale(1,-1)">Q1 weight fit</text>
+			<text x="30" y="264" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,528) scale(1,-1)">Q2/Q3 refit input</text>
+			<rect x="170" y="259" width="140" height="50" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="182" y="293" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,586) scale(1,-1)">03  /  3,969 rows</text>
+			<text x="182" y="278" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,556) scale(1,-1)">Model selection</text>
+			<text x="182" y="264" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,528) scale(1,-1)">Q2/Q3 refit input</text>
+			<rect x="322" y="259" width="140" height="50" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="334" y="293" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,586) scale(1,-1)">04  /  3,703 rows</text>
+			<text x="334" y="278" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,556) scale(1,-1)">Q1 predictions</text>
+			<text x="334" y="264" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,528) scale(1,-1)">No public labels</text>
+			<text x="18" y="235" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,470) scale(1,-1)">07  Q2 full pool</text>
+			<text x="406.5751953125" y="235" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,470) scale(1,-1)">2,704 rows</text>
+			<rect x="18" y="215" width="357.13757396449705" height="13" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<rect x="375.13757396449705" y="215" width="86.86242603550295" height="13" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="18" y="200" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,400) scale(1,-1)">2,175 exact matches</text>
+			<text x="293.826171875" y="200" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,400) scale(1,-1)">11  529 rows, no public labels</text>
+			<text x="18" y="181" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,362) scale(1,-1)">08  Q3 full pool</text>
+			<text x="406.5751953125" y="181" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,362) scale(1,-1)">8,112 rows</text>
+			<rect x="18" y="161" width="357.13757396449705" height="13" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<rect x="375.13757396449705" y="161" width="86.86242603550295" height="13" style="stroke: rgb(19%,35%,57%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="18" y="146" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,292) scale(1,-1)">6,525 exact matches</text>
+			<text x="283.0693359375" y="146" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,292) scale(1,-1)">12  1,587 rows, no public labels</text>
+			<text x="18" y="117" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,234) scale(1,-1)">Blind-pool overlap audit</text>
+			<rect x="18" y="32" width="444" height="76" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="30" y="92" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,184) scale(1,-1)">Pool</text>
+			<text x="104" y="92" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,184) scale(1,-1)">Exact (A, B, X)</text>
+			<text x="283" y="92" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(53%,31%,11%); stroke:none;" transform="translate(0,184) scale(1,-1)">Reversed (B, A, X)</text>
+			<path d="M 29,86 L 451,86 Z" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="30" y="71" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,142) scale(1,-1)">04</text>
+			<text x="104" y="71" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,142) scale(1,-1)">0 / 3,703</text>
+			<text x="283" y="71" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,142) scale(1,-1)">2,989 / 3,703</text>
+			<text x="30" y="55" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,110) scale(1,-1)">11</text>
+			<text x="104" y="55" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,110) scale(1,-1)">0 / 529</text>
+			<text x="283" y="55" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,110) scale(1,-1)">Not reported</text>
+			<text x="30" y="39" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,78) scale(1,-1)">12</text>
+			<text x="104" y="39" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,78) scale(1,-1)">0 / 1,587</text>
+			<text x="283" y="39" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,78) scale(1,-1)">Not reported</text>
+			<text x="18" y="14" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 10px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,28) scale(1,-1)">Reversed matches flag related compositions and limit extrapolation claims.</text>
+		</g>
+	</g>
+</svg>

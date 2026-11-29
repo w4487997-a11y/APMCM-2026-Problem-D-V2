@@ -1,0 +1,150 @@
+% APMCM 2026 Problem D V2 manuscript.
+\documentclass{apmcmthesis}
+\usepackage{url}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
+\usepackage{etoolbox}
+\usepackage{fvextra}
+\urlstyle{same}
+\newfontfamily\ProgramFont{Menlo}
+\newcommand{\ProgramCodeSize}{\fontsize{8.2pt}{8.8pt}\selectfont}
+\newcommand{\ProgramCaption}[4]{%
+  \par\begingroup\footnotesize\raggedright
+  \textbf{#1}\enspace\nolinkurl{#2} (#3)\par
+  \nolinkurl{#4}\par\endgroup}
+\newcommand{\ProgramExcerpt}[2]{%
+  \VerbatimInput[fontsize=\ProgramCodeSize,formatcom={\ProgramFont\spaceskip=\fontdimen2\font\relax},
+    numbers=left,firstnumber=#1,numbersep=5pt,xleftmargin=22pt,
+    breaklines,breakanywhere,breaksymbolleft={},breaksymbolright={}]{appendix/excerpts/#2.txt}}
+
+% Place the link target on the title line so it moves with a page break.
+\makeatletter
+\patchcmd{\ttl@select}{\ttl@Hy@saveanchor}{}{}{%
+  \PackageError{apmcm-manuscript}{Could not place the heading anchors inline}{}}
+\renewcommand*{\ttl@Hy@refstepcounter}[1]{%
+  \LinkTargetOff\refstepcounter{#1}\LinkTargetOn
+  \ttl@Hy@steplink{#1}}
+\newcommand{\manuscriptheadinganchor}{\leavevmode\ttl@Hy@saveanchor}
+\makeatother
+
+% A4 margins and heading sizes follow the supplied Word reference.
+\geometry{top=25.4mm,bottom=25.4mm,left=25mm,right=25mm,headheight=14pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1em}
+\linespread{1.19}
+\setlength{\parskip}{3pt plus 1pt minus 1pt}
+\titleformat{\section}
+  {\centering\normalfont\fontsize{16pt}{19pt}\selectfont\bfseries}{\Roman{section}.}{.5em}{\manuscriptheadinganchor}
+\titleformat{\subsection}
+  {\normalfont\fontsize{14pt}{17pt}\selectfont\bfseries}{\thesubsection}{.5em}{\manuscriptheadinganchor}
+\titleformat{\subsubsection}
+  {\normalfont\normalsize\bfseries}{\thesubsubsection}{.5em}{\manuscriptheadinganchor}
+\captionsetup{font=normalsize,labelfont=bf,justification=centering}
+\pdfstringdefDisableCommands{\def\thinspace{}\def\AIgenerated{}}
+\graphicspath{{figures/exports/}{../05_Figures/exports/}}
+
+% The written competition rules call for a number on every page.
+% Keep the template body style and number the front matter separately.
+\fancypagestyle{frontmatterstyle}{
+  \fancyhf{}
+  \lhead{\small\team}
+  \rhead{\small Page \thepage}
+}
+
+% The final numbered page is the last reference page.
+\fancypagestyle{mainmatterstyle}{
+  \fancyhf{}
+  \lhead{\small\team}
+  \rhead{\small Page \thepage\ of \pageref{last-manuscript-page}}
+}
+
+\fancypagestyle{appendixstyle}{
+  \fancyhf{}
+  \lhead{\small\team}
+  \rhead{\small Page \thepage\ of \pageref{last-appendix-page}}
+}
+
+\tihao{D}
+\baominghao{apmcm26312030}
+
+\hypersetup{
+  pdftitle={Composition-Based Perovskite Screening with Finite-Precision Ising Verification},
+  pdfsubject={APMCM 2026 Problem D, Team apmcm26312030},
+  pdfauthor={},
+  pdfcreator={XeLaTeX},
+  bookmarksnumbered=true
+}
+\DeclareRobustCommand{\AIgenerated}{\hspace{0.15em}\raisebox{0.55ex}{\normalfont\scriptsize AI}}
+
+\begin{document}
+\pagenumbering{roman}
+\pagestyle{frontmatterstyle}
+\begingroup
+\linespread{1}\selectfont
+\begin{abstract}
+\begin{center}
+{\fontsize{16pt}{19pt}\selectfont\bfseries Composition-Based Perovskite Screening with Finite-Precision Ising Verification\par}
+\end{center}
+\vspace{2pt}
+\begingroup
+\linespread{1.24}\selectfont
+\setlength{\parskip}{8pt}
+
+We rank-order perovskite compositions by their predicted deviation from simultaneous constraints on formation energy, band gap, and band edges. The objective is a dimensionless sum of squared hinge penalties. Classical enumeration provides a reference for testing the finite-precision Ising encodings.\AIgenerated
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, Section I.
+
+For Q1, we averaged each of seven gradient-boosted prediction heads across five ensemble members. Across three grouped five-fold partitions of set 02, the mean absolute error was 2.1980 overall and 3.7009 among rows with true violation below 5. At a nominal target of 90\%, empirical out-of-fold coverage was 89.99\% overall and 81.23\% in the low tail. The frozen Q1 fit scored all 3,703 unlabeled compositions in set 04.
+% Evidence: handoff/final/paper/FINAL_RESULTS_TABLE.csv, Q1 and uncertainty results.
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, 04 label and row boundary.
+
+For Q2 and Q3, we enumerated legal compositions using scores from a separate fit on sets 02 and 03. Candidate 13153, $\mathrm{LaTiO_2N}$, minimized the proxy score in all four optimization pools. Each Q2 hardware task used a certified integer encoding and returned that candidate once in ten samples. In Q3, the gap16 certificate placed the legal optimum 16 integer energy units below the lowest illegal state. A single SPQC-550 batch of ten samples yielded seven legal states under the Pool 08 mask and four under the Pool 12 mask. The same sample attained the optimum under both masks at energy $-17{,}796$.
+% Evidence: handoff/final/quantum/q2_summary.json, 07, 11.
+% Evidence: handoff/final/quantum/q3_primary_spqc_summary.json, primary_pools and v2_followup_spqc_primary.
+
+The hardware reached the known proxy minimum on the tested certified Q2 and gap16 encodings. The candidate's physical properties and comparative end-to-end solver performance remain unverified.
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-01, SC-05 and SC-06.
+\par
+\endgroup
+\vspace{4pt}
+{\footnotesize\textit{The AI mark identifies AI-assisted drafting. The disclosure in Section~\ref{sec:introduction} describes its scope.}\par}
+\vspace{9pt}
+{\raggedright
+\keywords{%
+  \begin{tabular}[t]{@{}l@{}}
+    Perovskite screening; grouped validation;\\
+    binary quadratic optimization; finite-precision Ising encoding
+  \end{tabular}}\par}
+\end{abstract}
+\endgroup
+
+\clearpage
+{\linespread{1.24}\selectfont\setlength{\parskip}{0pt}\contentsmargin{2.35em}\tableofcontents}
+
+\newgeometry{top=25.4mm,bottom=25.4mm,left=31.8mm,right=31.8mm,headheight=14pt}
+\pagestyle{mainmatterstyle}
+\pagenumbering{arabic}
+
+% Use sec:, eq:, fig:, and tab: labels with stable descriptive names.
+% Use \ref for sections, figures, and tables and \eqref for equations.
+% Place figure/table labels after their captions and use \input for table sources.
+\input{sections/01_introduction}
+\input{sections/02_problem_formulation}
+\input{sections/03_data_and_audit}
+\input{sections/04_q1_surrogate_modeling}
+\input{sections/05_q2_fixed_x_optimization}
+\input{sections/06_q3_joint_optimization}
+\input{sections/07_ising_hardware_and_cost}
+\input{sections/08_results_and_limitations}
+\input{sections/09_conclusion}
+
+\ifdefined\PthreeReferenceSmokeTest
+  \PthreeReferenceSmokeTest
+  \nocite{*}
+\fi
+
+\clearpage
+\AddToHook{env/thebibliography/begin}{\raggedright\linespread{1.13}\selectfont\interlinepenalty=10000}
+\bibliographystyle{apmcm2026}
+\bibliography{references,ai_disclosure/tool_reference,contest_sources}
+\label{last-manuscript-page}
+\input{appendix/appendix_a}
+\end{document}

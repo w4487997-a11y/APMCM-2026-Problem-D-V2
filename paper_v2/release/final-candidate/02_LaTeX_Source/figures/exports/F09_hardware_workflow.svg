@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="431" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 431" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="431"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-431)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="480" height="431" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="406" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,812) scale(1,-1)">Local SA and SPQC workflow</text>
+			<rect x="18" y="369" width="444" height="23" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="29" y="377" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,754) scale(1,-1)">Local SA</text>
+			<text x="151" y="377" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,754) scale(1,-1)">Read matrix / run SA / decode samples</text>
+			<rect x="18" y="342" width="444" height="23" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(98%,94%,90%); fill-rule: evenodd;"/>
+			<text x="29" y="350" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(53%,31%,11%); stroke:none;" transform="translate(0,700) scale(1,-1)">SDK client</text>
+			<text x="151" y="350" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,700) scale(1,-1)">Check matrix precision / submit / poll / decode</text>
+			<rect x="18" y="315" width="444" height="23" rx="4" ry="4" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="29" y="323" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,646) scale(1,-1)">SPQC platform</text>
+			<text x="151" y="323" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,646) scale(1,-1)">Receive task / evolve spins / return batch</text>
+			<text x="18" y="296" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,592) scale(1,-1)">4 archived SPQC tasks</text>
+			<text x="29" y="279" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,558) scale(1,-1)">Task</text>
+			<text x="222" y="279" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,558) scale(1,-1)">Platform device</text>
+			<text x="363" y="279" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,558) scale(1,-1)">Legal</text>
+			<text x="408" y="279" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,558) scale(1,-1)">Proxy hits</text>
+			<path d="M 18,273 L 462,273 Z" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="29" y="258" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,516) scale(1,-1)">1</text>
+			<text x="49" y="258" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,516) scale(1,-1)">Q2 Pool 07</text>
+			<text x="222" y="258" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,516) scale(1,-1)">Unreported</text>
+			<text x="363" y="258" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,516) scale(1,-1)">1/10</text>
+			<text x="432" y="258" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,516) scale(1,-1)">1</text>
+			<text x="29" y="239" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,478) scale(1,-1)">2</text>
+			<text x="49" y="239" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,478) scale(1,-1)">Q2 Blind 11</text>
+			<text x="222" y="239" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,478) scale(1,-1)">Unreported</text>
+			<text x="363" y="239" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,478) scale(1,-1)">1/10</text>
+			<text x="432" y="239" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,478) scale(1,-1)">1</text>
+			<text x="29" y="220" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,440) scale(1,-1)">3</text>
+			<text x="49" y="220" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,440) scale(1,-1)">Q3 Baseline 08</text>
+			<text x="222" y="220" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,440) scale(1,-1)">Unreported</text>
+			<text x="363" y="220" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,440) scale(1,-1)">0/10</text>
+			<text x="432" y="220" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,440) scale(1,-1)">0</text>
+			<rect x="18" y="195" width="444" height="19" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="29" y="201" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,402) scale(1,-1)">4</text>
+			<text x="49" y="201" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,402) scale(1,-1)">Q3 gap16 (08 and 12)</text>
+			<text x="222" y="201" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,402) scale(1,-1)">SPQC-550</text>
+			<text x="363" y="201" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,402) scale(1,-1)">Shared decode</text>
+			<text x="18" y="184" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,368) scale(1,-1)">Device and platform task ID unreported for tasks 1, 2, 3.</text>
+			<text x="18" y="163" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,326) scale(1,-1)">Gap16 shared decode</text>
+			<rect x="18" y="83" width="142" height="66" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="29" y="123" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,246) scale(1,-1)">One returned batch</text>
+			<text x="29" y="103" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,206) scale(1,-1)">10 spin vectors</text>
+			<path d="M 160,116 L 175,116 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 175,133 L 175,99 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 175,133 L 184,133 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="189 133, 183.8038 130, 183.8038 136" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<rect x="189" y="117" width="128" height="32" rx="4" ry="4" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="200" y="136" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,272) scale(1,-1)">Pool 08 mask</text>
+			<text x="200" y="123" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,246) scale(1,-1)">7/10 legal</text>
+			<path d="M 175,99 L 184,99 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="189 99, 183.8038 96, 183.8038 102" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<rect x="189" y="83" width="128" height="32" rx="4" ry="4" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="200" y="102" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,204) scale(1,-1)">Pool 12 mask</text>
+			<text x="200" y="89" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,178) scale(1,-1)">4/10 legal</text>
+			<path d="M 317,133 L 331,133 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 317,99 L 331,99 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 331,133 L 331,99 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 331,116 L 341,116 Z" style="stroke: rgb(7%,45%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="346 116, 340.8038 113, 340.8038 119" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,45%,42%); fill-rule: evenodd;"/>
+			<rect x="346" y="83" width="116" height="66" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="356" y="131" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,262) scale(1,-1)">Same proxy hit</text>
+			<text x="356" y="114" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,228) scale(1,-1)">Sample index 0</text>
+			<text x="356" y="98" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,196) scale(1,-1)">Candidate 13153</text>
+			<text x="18" y="58" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 11px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,116) scale(1,-1)">Gap16 timing scopes</text>
+			<rect x="18" y="14" width="142" height="34" rx="4" ry="4" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="28" y="35" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,70) scale(1,-1)">Device per evolution</text>
+			<text x="28" y="21" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,42) scale(1,-1)">9.464 ms</text>
+			<rect x="169" y="14" width="142" height="34" rx="4" ry="4" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="179" y="35" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,70) scale(1,-1)">Platform wall time</text>
+			<text x="179" y="21" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,42) scale(1,-1)">28 s</text>
+			<rect x="320" y="14" width="142" height="34" rx="4" ry="4" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="330" y="35" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,70) scale(1,-1)">SDK observation</text>
+			<text x="330" y="21" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,42) scale(1,-1)">36 s</text>
+		</g>
+	</g>
+</svg>

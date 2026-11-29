@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="307" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 307" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="307"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-307)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="480" height="307" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="18" y="282" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 15px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,564) scale(1,-1)">QUBO-to-Ising energy mapping</text>
+			<rect x="18" y="200" width="134" height="65" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="28" y="247" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,494) scale(1,-1)">Binary QUBO</text>
+			<rect x="173" y="200" width="134" height="65" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="183" y="247" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,494) scale(1,-1)">Augmented spins</text>
+			<rect x="328" y="200" width="134" height="65" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,98%); fill-rule: evenodd;"/>
+			<text x="338" y="247" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,494) scale(1,-1)">Ising matrix</text>
+			<path d="M 153,232 L 167,232 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="172 232, 166.8038 229, 166.8038 235" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<path d="M 308,232 L 322,232 Z" style="stroke: rgb(32%,39%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="327 232, 321.8038 229, 321.8038 235" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,47%); fill-rule: evenodd;"/>
+			<text x="28" y="228" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,456) scale(1,-1)">E_Q = x^T Q x + offset</text>
+			<text x="28" y="211" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,422) scale(1,-1)">Upper triangular Q</text>
+			<text x="183" y="228" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,456) scale(1,-1)">s = (2x - 1, +1)</text>
+			<text x="183" y="211" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,422) scale(1,-1)">Decode via s_i s_ref</text>
+			<text x="338" y="228" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,456) scale(1,-1)">E_I = -s^T J s</text>
+			<text x="338" y="211" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,422) scale(1,-1)">Symmetric, zero diagonal</text>
+			<text x="18" y="184" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,368) scale(1,-1)">x_i = (s_i s_ref + 1) / 2</text>
+			<text x="236.041015625" y="184" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,368) scale(1,-1)">Reference index (0-based)   Q2 104   /   Q3 208</text>
+			<rect x="18" y="30" width="215" height="140" rx="5" ry="5" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="29" y="153" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(19%,35%,57%); stroke:none;" transform="translate(0,306) scale(1,-1)">Historical Pool 12 | float mapping</text>
+			<text x="29" y="138" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,276) scale(1,-1)">1,587 legal states</text>
+			<text x="29" y="121" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,242) scale(1,-1)">E_Q = E_I + bias + offset</text>
+			<text x="29" y="105" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,210) scale(1,-1)">Bias 16,625.9104  |  Offset 4</text>
+			<path d="M 29,96 L 222,96 Z" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="29" y="81" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,162) scale(1,-1)">Max. SDK vs direct Ising difference</text>
+			<text x="29" y="67" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,134) scale(1,-1)">1.0913936421275139e-11</text>
+			<text x="29" y="52" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,104) scale(1,-1)">Max. QUBO round-trip difference</text>
+			<text x="29" y="38" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,76) scale(1,-1)">5.3583804060508555e-12</text>
+			<rect x="247" y="30" width="215" height="140" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,94%); fill-rule: evenodd;"/>
+			<text x="258" y="153" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10.5px;fill: rgb(7%,45%,42%); stroke:none;" transform="translate(0,306) scale(1,-1)">Gap16 | integer receipt</text>
+			<text x="258" y="138" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,276) scale(1,-1)">10 spin vectors in one shared batch</text>
+			<text x="258" y="121" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,242) scale(1,-1)">E_Q = E_I / 16 + bias + offset</text>
+			<text x="258" y="105" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,210) scale(1,-1)">J entries -110 to 14  |  int8: -128 to 127</text>
+			<path d="M 258,96 L 451,96 Z" style="stroke: rgb(82%,87%,90%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="258" y="81" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,162) scale(1,-1)">Max. recomputed vs reported energy</text>
+			<text x="258" y="67" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(9%,16%,25%); stroke:none;" transform="translate(0,134) scale(1,-1)">0.0</text>
+			<text x="258" y="52" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,104) scale(1,-1)">Pool 08 and Pool 12 use the same batch</text>
+			<text x="18" y="17" style="font-family: Bitstream Vera Sans, DejaVu Sans, sans-serif; font-size: 9.5px;fill: rgb(32%,39%,47%); stroke:none;" transform="translate(0,34) scale(1,-1)">Historical floating-point audit tolerance  1e-08</text>
+		</g>
+	</g>
+</svg>

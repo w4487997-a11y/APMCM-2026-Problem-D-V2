@@ -1,0 +1,5 @@
+    if mode == 'standard':
+        vb = np.asarray(parts['vbm'], dtype=np.float64)
+        cb = np.asarray(parts['cbm'], dtype=np.float64)
+        other = f_pen + (np.maximum(5.73 - vb, 0.0) / 0.5) ** 2 + (np.maximum(cb - 4.50, 0.0) / 0.5) ** 2
+        raw = other + (1.0 - p) * ZERO_GAP_PENALTY + p * g_pen

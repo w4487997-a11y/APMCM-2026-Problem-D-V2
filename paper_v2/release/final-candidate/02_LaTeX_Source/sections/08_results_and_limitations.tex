@@ -1,0 +1,35 @@
+\section[Results, Discussion and Limitations]{Results, Discussion and Limitations\AIgenerated}
+\label{sec:results-limitations}
+
+\subsection{Task results and error attribution}
+
+\subsubsection{Results overview across tasks}
+% Evidence: handoff/final/paper/FINAL_RESULTS_TABLE.csv, 02 three-split CV and unlabeled-pools rows.
+% Evidence: handoff/final/evaluation/shortlist_03_and_pools_check.json, frozen 04/07/11/08/12 ranking records.
+% Evidence: handoff/final/quantum/spqc_hardware_ledger.csv, task_order 1--4.
+The mean absolute error in the true low tail exceeds the overall error (3.7009 versus 2.1980). Removing the D4 descriptor group in the archived comparison increases the overall MAE from 2.1980 to 2.3446, while low-tail MAE rises from 3.7009 to 8.3207. A feature group's screening value can therefore be obscured by an average over the full development set. Figure~\ref{fig:observed-coverage} also shows that the intervals cover a smaller share of rows in the true low tail. The historical $\mathrm{BaAlFO_2}$ false positive illustrates a separate ranking risk: a large prediction error can put a high-violation candidate first.
+
+The two frozen fits both rank $\mathrm{LaTiO_2N}$ (13153) first in their respective candidate domains, with scores of approximately 0.009173 for Q1 and 0.009086 for Q2/Q3. The two fits share the same specification and the 02 training rows. Their agreement describes these fits and pools. The split, ablation, and encoding studies vary different factors and do not form a common perturbation grid.
+
+\subsubsection{Four-layer error attribution}
+% Evidence: handoff/final/evaluation/p0_conflict_reconciliation.csv, P0-03 and P0-04.
+% Evidence: handoff/final/quantum/q3_rank_fidelity_benchmark.csv, float_joint_qubo and v2_gap16_a1_b6_x2.
+% Evidence: handoff/final/quantum/spqc_hardware_ledger.csv and handoff/final/quantum/q2_summary.json, sample observations.
+\textbf{Prediction.} A surrogate error can make a poor candidate appear favorable before optimization begins. Solving the encoded problem exactly can still return that candidate.
+\textbf{Mapping.} Energy agreement tests whether the implementation faithfully evaluates the chosen encoding. The historical floating residuals and the gap16 integer receipt comparison verify different mappings, as detailed in Section~\ref{sec:ising-hardware-cost}.
+\textbf{Quantization.} Gap16 keeps the enumerated minimum and ties all other legal states. Its ground-state gap certifies feasibility of a ground state under either mask. In Pool 08, the archive records 8,112 distinct legal energies for the floating reference and two under gap16. With candidate ID breaking ties, only one of the 25 lowest-score compositions appears in the first 25 by gap16 energy. Gap16 therefore resolves the known optimum while giving up the ordering needed for a broader shortlist~\cite{Muecke2025QuboCompression}.
+\textbf{Sampling.} Gap16 hardware returned illegal states despite the certified gap. The comparison of seven versus four legal samples measures how the two masks filter the same batch. Repeatability would require independent batches.
+
+\subsection{Reliability and reproducibility}
+
+\subsubsection{Reliability, limitations and rejected claims}
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-01 and SC-04--SC-06.
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, 03/04 boundaries.
+The grouped 02 folds assess transfer to held-out ordered pairs within the development data. The selected model's 03 replay is historical. Pool~\texttt{04} has no public labels. It has zero exact matches and 2,989 of 3,703 reversed A/B matches to the labeled pools, which qualifies extrapolation. The risk rankings discussed in Section~\ref{sec:q1-surrogate} remain diagnostic. The frozen point score remains the primary ranking. Overall empirical coverage does not establish a coverage guarantee for low-tail or individual predictions \cite{Barber2021ConditionalLimits}.
+
+Device models and platform task IDs for the first three SPQC submissions are unverified. Task-level debits and monetary costs remain unknown. Comparison of speed or advantage would require matched end-to-end workloads, including preparation and decoding as well as solver execution.
+
+\subsubsection{Reproducibility and next verification}
+% Evidence: handoff/final/reproducibility/REPRODUCIBILITY.md, sections A and C, archived checks and numerical environment.
+% Evidence: handoff/final/FINAL_ACCEPTANCE.md and handoff/final/OUTPUT_HASHES.json, archive and reproducibility checks.
+The handoff records model, prediction and matrix hashes and links to the archived comparison and replay procedures. The seven project prediction CSVs match the frozen release byte for byte. The supporting ZIP contains the 71 program files indexed in Appendix A, the frozen 04 predictions, three frozen model weights, dependency lists, selected evidence, and replay instructions. Full replay also requires the authorized contest inputs, the recorded numerical environment, and case-specific archives.

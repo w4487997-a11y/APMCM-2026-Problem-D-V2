@@ -1,0 +1,40 @@
+\section[Q3: Joint Optimization]{Q3: Joint Optimization\AIgenerated}
+\label{sec:q3-joint}
+
+\subsection{Joint formulation}
+
+\subsubsection{Joint A--X and B encoding}
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, section III.
+% Evidence: handoff/final/evaluation/pool_truth_boundary.csv, pools 08 and 12.
+Q3 varies all three composition choices. Index the ordered pairs $(A,X)$ by $i\in\{1,\ldots,156\}$, using the 52 choices of $A$ and the three anions $X\in\{\mathrm{O}_3,\mathrm{NO}_2,\mathrm{FO}_2\}$. Index the 52 choices of $B$ by $j$. Two binary blocks, $u_i$ and $b_j$, represent these indices. A one-hot assignment selects one pair $(A,X)$ and one $B$. This gives 208 logical variables and 209 spins after adding the reference spin. The two-block encoding follows the one-hot construction used in Ising formulations of discrete choices \cite{Lucas2014IsingFormulations}.
+
+Write $m=\sum_i u_i$ and $n=\sum_j b_j$. A decoded state is legal for pool $p$ when $m=n=1$ and the selected cell satisfies the pool mask $M^{(p)}_{ij}=1$. Pool~\texttt{08} contains 8,112 compositions on the full grid. Pool~\texttt{12} is the 1,587-row blind subset identified in Section~\ref{sec:data-audit}. Both use the same variable ordering. A one-hot assignment outside the blind mask is excluded from the Pool~\texttt{12} result even if it is legal in Pool~\texttt{08}.
+
+\subsubsection{Floating target and gap16 construction}
+% Evidence: handoff/final/quantum/q3_primary_spqc_summary.json, primary_pools.08 and primary_pools.12.
+% Evidence: handoff/final/paper/MATHEMATICAL_FORMULAS.md, section III, gap16 energy and certificate.
+The floating benchmark minimizes the frozen Q2/Q3 surrogate score $\widehat V_{ij}$ over each pool's legal cells. Enumeration selects ID~13153 ($\mathrm{LaTiO_2N}$) in both pools, with $\widehat V\simeq0.00908617$. As in Q2, the archived floating objectives use pool-local min--max scaling and masked cost 2. For gap16 the archived cost is $\lceil\widehat V^{\mathrm{scaled}}_{ij}\rceil$ on legal cells and 1 on masked cells. The unique enumerated minimum is at zero-based coordinate $(67,45)$ and receives cost zero. All remaining cells receive cost one. The encoding is oracle-informed because it uses the enumerated optimum to define the zero tier. It preserves that minimum and ties the other candidates.
+% Evidence: experiments/q3/pool_{08,12}/q3_mapping.json for the historical floating objectives; handoff/final/paper/PAPER_EVIDENCE_INDEX.md links the gap16 certificate.
+
+With $d_U=m-1$ and $d_B=n-1$, the archived gap16 QUBO is
+\begin{equation}
+  \label{eq:q3-gap16}
+  E_{\mathrm{QUBO}}(u,b)=\sum_{i,j}C_{ij}u_i b_j
+      +\tfrac12 d_U^2+3d_B^2-3d_U d_B-\tfrac12 d_U.
+\end{equation}
+For one-hot states the penalty terms vanish. For other occupancies the cost sum is $mn-u_{i_*}b_{j_*}$, where $(i_*,j_*)$ denotes the zero-cost cell. The certificate checks all $157\times53$ occupancy pairs, allowing the zero cell to be selected only when both blocks are occupied. This comparison includes potential cost reductions from violating a constraint~\cite{Ayodele2022PenaltyWeights}. The minimum non-one-hot QUBO energy is 1, attained by the empty assignment. A masked one-hot state in Pool~\texttt{12} also costs 1. Because the legal optimum has energy zero, the factor of 16 in the Ising mapping yields an exact gap of 16 integer energy units, measured from that optimum. Preserving the minimum and preserving the ordering are separate properties of coefficient compression \cite{Muecke2025QuboCompression}.
+
+\subsection{Primary and supplementary evidence}
+
+\subsubsection{Legal energies and historical correction}
+% Evidence: handoff/final/quantum/q3_primary_spqc_summary.json, v2_baseline_spqc and v2_followup_spqc_primary.
+% Evidence: handoff/final/quantum/spqc_hardware_ledger.csv, task_order 3--4 and shared_batch_disclosure.
+% Evidence: handoff/final/paper/FINAL_RESULTS_TABLE.csv, Q3 Optimization row, and handoff/final/quantum/q3_rank_fidelity_benchmark.csv, pairwise_projection_107.
+The historical gap4 matrix had legal optimum $-14{,}310$ and a four-unit gap to the lowest illegal energy. Its hardware run returned zero legal states out of ten. The lowest returned energy was $-14{,}306$, with occupancy $(0,1)$, which selects no $(A,X)$ pair. A separate 107-variable projection also changed the candidate ranking, selecting ID~18771 in the archived comparison. The gap16 certificate gives a legal optimum of $-17{,}796$ for both masks on its own integer scale. The follow-up hardware result is a single batch of ten spin vectors decoded under both masks. Section~\ref{sec:ising-hardware-cost} reports the legality and hit counts by mask. The two matrices' absolute energy values are specific to their respective encodings.
+
+\subsubsection{Supplementary encodings and scope}
+% Evidence: handoff/final/quantum/q3_rank_fidelity_benchmark.csv and q3_kaiwu_fair_budget_benchmark.csv, prelocked_L3_phys, prelocked_L3_devq, blind12_independent_gap8.
+% Evidence: handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md, SC-03 and SC-06.
+The supplementary variants were evaluated with local simulated annealing. The fixed-threshold variant used thresholds chosen after inspecting Pool~\texttt{08} and returned 698 legal states out of 3,814, with one hit of the surrogate optimum. The quantile variant used in-sample scores on \texttt{02}+\texttt{03} and returned 269 legal states out of 3,810, with two hits. The mask-isolated Pool~\texttt{12} variant used its known surrogate optimum to set the zero-cost tier and returned 1,070 legal states out of 3,840, with two hits. The counts describe the returned samples for each configuration. The archive contains no SA convergence trajectories.
+
+For the specific sparse Top-50 step encoding in the archive, $L$ indexes the nonzero tiers and the zero tier adds one level. The signed 8-bit coefficient restriction permits at most $L=4$ within the symmetric zero-bias penalty family examined. At $L=5$, the minimum required maximum coupling magnitude is 174, outside the signed 8-bit range. The result applies to that parameterization and direct embedding.
