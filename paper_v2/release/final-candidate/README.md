@@ -8,9 +8,9 @@
 - [附录源码清单](APPENDIX_SOURCE_MANIFEST.json)与[P4 图源清单](02_LaTeX_Source/manifests/P4_FIGURE_MANIFEST.json)
 - [发布文件列表](RELEASE_FILES.txt)与[SHA-256 清单](SHA256SUMS)
 - [最终发布清单](RELEASE_MANIFEST.json)与[论文和支撑材料交叉验收](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/8d2184eeeac9ddfcd790763ffc6648f2369544d6/submission/supporting_materials_30p/SUPPORTING_MATERIALS_AUDIT_REPORT.md)
-- [AI 标记核对记录](04_Reviews/AI_MARK_REMOVAL_CHANGELOG.md)与[固定论文 SHA-256](FINAL_PDF_SHA256.txt)
+- [上一版 AI 标记核对记录](04_Reviews/AI_MARK_REMOVAL_CHANGELOG.md)与[固定论文 SHA-256](FINAL_PDF_SHA256.txt)
 
-本次定向封版的唯一 PDF SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`。打包时引用的早期 PDF 记录在最终发布清单的历史参照栏。附录清单保留本地独立支撑包的核验记录。支撑 ZIP 由独立工作线管理。本目录的源文件和七幅图的既有导出用于论文构建。历史论文分支另有留存。
+本次审核通过的 PDF SHA-256 为 `687fef7062d239e3109e39f42089b5bbd5b875c6bff05b0e764b1434890b7429`。打包时引用的早期 PDF 记录在最终发布清单的历史参照栏。附录清单保留本地独立支撑包的核验记录。支撑 ZIP 由独立工作线管理。本目录的源文件和七幅图的既有导出用于论文构建。历史论文分支另有留存。
 
 ## 编译论文
 

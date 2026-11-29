@@ -5,13 +5,14 @@
   "scientific_main": "55017b64119a330fd423ccdc83e7dfbf1ba63ef5",
   "paper": {
     "branch": "codex/v2-paper-final-candidate",
-    "artifact_commit": "309fb987e7abe070ed86676e3f36559a32cc3c38",
+    "artifact_commit": "a343c7ffb2cf8bd778c1a6c8203d5ff67d9ce102",
     "path": "paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf",
-    "sha256": "57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3",
+    "sha256": "687fef7062d239e3109e39f42089b5bbd5b875c6bff05b0e764b1434890b7429",
+    "size_bytes": 491953,
     "physical_pages": 30,
     "appendix_physical_pages": 5,
-    "main_tex_sha256": "84418df70f6fde7ea02c2f73840fa5257873b01ca304b361b5aa3f5a24e90d40",
-    "appendix_source_manifest_sha256": "1a4848f1feb672fc75aecdb63fad5edb9943bcde3e22c3516d4cec490af7f74d",
+    "main_tex_sha256": "f40d340808e922a32fca01e724a11f0d5e7a34ae2ffdcf5b926c1e9bd16e3aec",
+    "appendix_source_manifest_sha256": "bed1ad1073313af3501fb0145c297b82d8f1eb3f97be12e1960809f1d1717e0f",
     "appendix_excerpts": 8,
     "appendix_excerpt_source_lines": 130
   },

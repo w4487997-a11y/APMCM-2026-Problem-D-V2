@@ -1434,8 +1434,8 @@
     }
   ],
   "pdf": {
-    "sha256": "57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3",
-    "size_bytes": 492982,
+    "sha256": "687fef7062d239e3109e39f42089b5bbd5b875c6bff05b0e764b1434890b7429",
+    "size_bytes": 491953,
     "summary_sheet_pages": 1,
     "contents_pages": 2,
     "body_pages": 20,
@@ -1444,7 +1444,8 @@
     "physical_pages": 30,
     "verified_pdf_code_lines": 130,
     "program_index_rows": 71,
-    "difference_among_first_25_pdf_pages": [],
+    "comparison_pdf_sha256": "57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3",
+    "difference_among_first_25_pdf_pages": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 19, 20, 21, 22, 25],
     "selected_document_status": "review_copy_full_source_clause_unmet"
   },
   "light_polish": {
