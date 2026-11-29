@@ -1,6 +1,16 @@
 # APMCM D 题 apmcm26312030 支撑材料
 
-当前配对 PDF 的 SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`，本地支撑 ZIP 的 SHA-256 为 `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d`。打包时引用的 30 页「首页排版优化」是历史参照。当前配对及源码、04 和冻结资产对账见[交叉验收报告](SUPPORTING_MATERIALS_AUDIT_REPORT.md)。论文正式数据与模型来自 GitHub `main` 提交 `55017b64119a330fd423ccdc83e7dfbf1ba63ef5`。附录 A 的 71 个程序按已核验的论文清单保存。[固定源提交](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/55017b64119a330fd423ccdc83e7dfbf1ba63ef5)
+当前配对 PDF 的 SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`，支撑 ZIP 的 SHA-256 为 `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d`。打包时引用的 30 页「首页排版优化」是历史参照。当前配对及源码、04 和冻结资产对账见[交叉验收报告](SUPPORTING_MATERIALS_AUDIT_REPORT.md)。论文正式数据与模型来自 GitHub `main` 提交 `55017b64119a330fd423ccdc83e7dfbf1ba63ef5`。附录 A 的 71 个程序按已核验的论文清单保存。[固定源提交](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/55017b64119a330fd423ccdc83e7dfbf1ba63ef5)
+
+## GitHub 发布
+
+ZIP 本体已作为普通 Git 二进制文件上传至 `codex/v2-supporting-materials-30p`，路径为 `submission/supporting_materials_30p/Dapmcm26312030fj.zip`。制品提交为 `e149b8455d3ca3718a272cb91661a981cccd9ec8`。从 GitHub 完整下载后实测 **52,058,183 字节（49.65 MiB）**，CRC 通过，与本地逐字节一致。SHA-256 为 `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d`。[直接下载 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/e149b8455d3ca3718a272cb91661a981cccd9ec8/submission/supporting_materials_30p/Dapmcm26312030fj.zip)
+
+当前 30 页论文以 `codex/v2-paper-final-candidate` 的 `2054c9cb8be175e6fd627417109f647cc3c0fd9c` 为准，PDF SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`。04 预测为 3,703 条记录、10 列，SHA-256 为 `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b`。[固定 PDF](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/2054c9cb8be175e6fd627417109f647cc3c0fd9c/paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf)
+
+论文分支的 `RELEASE_MANIFEST.json` 保留发布时的本地存储记录。本支撑分支记录 GitHub 实际下载位置，论文分支和归档字节保持原样。
+
+平台上传和实际 04 栏位仍由队长确认。[发布文件 SHA-256](SUPPORTING_MATERIALS_SHA256.txt) · [待确认事项](SUPPORTING_MATERIALS_UNRESOLVED.md)
 
 ## 附录程序与目录
 
