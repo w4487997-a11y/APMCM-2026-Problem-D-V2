@@ -6,9 +6,11 @@
 |---|---|
 | A. 英文 SPQC 声明门禁 | PASS |
 | B. 自动化回归测试 | PASS（8/8） |
-| C. 六张冻结预测表严格重放 | FAIL（2 张逐项相等，4 张有差异）。原始 Windows 运行环境还原 BLOCKED |
+| C. 六张冻结预测表严格重放 | Windows 锁定环境 6/6 PASS，原重放阻塞已关闭。本文的 macOS 对照保留 2/6 PASS、4/6 FAIL。 |
 | D. 冻结资产完整性 | PASS |
-| E. PR 工程封版 | REQUEST CHANGES。需在原始或经证实数值等效的环境再验证零误差 |
+| E. PR 工程封版 | Windows 严格复验已满足原 REQUEST CHANGES 的重放要求。建议 APPROVE，待队友在 PR #1 正式审核。 |
+
+Windows 结果来自独立证据包，固定于 `a08a295b9b969f60039b3869b0cf8fd7bd913180`，共 20,338 行且两套验证器交叉通过。[整改报告与证据索引](V2_2_PR1_FINAL_REMEDIATION_REPORT_20261129.md#windows-独立零误差复验)
 
 ## 1. 英文 SPQC 门禁与回归
 
@@ -33,7 +35,7 @@
 
 ## 2. 冻结预测重放
 
-**环境来源。** `handoff/v2/manifest.json`、`handoff/q1_v2/manifest.json`、`requirements-baseline.txt`、冻结 Q1 和 Q23 日志记录 Python 3.10.11、NumPy 2.2.6、SciPy 1.15.3、scikit-learn 1.7.2、joblib 1.5.2、threadpoolctl 3.6.0。归档命令与工作路径指向 Windows，未记录精确 Windows build、CPU 或原 BLAS/OpenMP 构建。pandas 未列为该推理链依赖，CSV 使用标准库读写。当前 ARM Mac 未发现原 Python 3.10.11、Windows 运行环境或可用的本机 x86 执行环境。原始环境重放 BLOCKED。
+**环境来源。** `handoff/v2/manifest.json`、`handoff/q1_v2/manifest.json`、`requirements-baseline.txt`、冻结 Q1 和 Q23 日志记录 Python 3.10.11、NumPy 2.2.6、SciPy 1.15.3、scikit-learn 1.7.2、joblib 1.5.2、threadpoolctl 3.6.0。历史归档命令与工作路径指向 Windows，未记录精确 Windows build、CPU 或原 BLAS/OpenMP 构建。pandas 未列为该推理链依赖，CSV 使用标准库读写。以下为当时使用 ARM Mac 的对照记录，当时尚未取得 Windows 独立复验证据。
 
 **实际环境。** 两个独立克隆使用同一个现有 Python 3.12.14、macOS 27.0.1 arm64 环境和上述五项相同版本库。复用之前验收的同版本 SciPy 1.15.3 临时库。实测加载 OpenBLAS 0.3.28 和 libomp，各限制为 1 线程。pandas 未安装且未参与。全局 Python 与仓库依赖保持原状。
 

@@ -15,7 +15,7 @@
 | **真值重合与披露边界** | 全库重合稽核并明确 `13153` 无公开真值标签 | `07` 与 `02+03` 重合 `2,175/2,704`；`08` 重合 `6,525/8,112`；`04/11/12` 重合 `0`；[pool_truth_boundary.csv](handoff/final/evaluation/pool_truth_boundary.csv) |
 | **Q2/Q3 真机归档** | 前三个 SPQC 任务的设备与平台 ID 缺证。gap16 有 SPQC-550 凭证，08/12 使用同一批10条样本 | 08 为 7/10、12 为 4/10 合法，同一 `sample_index=0` 命中 13153 @ -17796。[硬件账本](handoff/final/quantum/spqc_hardware_ledger.csv) |
 | **Q3 本地 SA 补充对照** | `prelocked_L3_phys` 是观察 Pool 08 后的固定阈值敏感性。 `prelocked_L3_devq` 使用 02+03 训练内预测分位数。 `blind12_independent_gap8` 为掩码隔离、oracle-informed 本地 SA | [排序保真度](handoff/final/quantum/q3_rank_fidelity_benchmark.csv)与[本地 SA 预算](handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv) |
-| **工程验收** | 仓内锁定元素表，独立验收与历史复现分开 | [验收与复现说明](handoff/final/reproducibility/REPRODUCIBILITY.md) |
+| **工程验收** | Windows 锁定环境的六表严格重放通过，相关阻塞已关闭。04 平台验收及 PR 审批由队员完成。 | 固定 `a08a295`，6/6、20,338 个预测值严格零误差，26/26 项冻结资产 SHA-256 一致。macOS 对照仍有 19 处非零差异。[独立复验证据](audit/reviews/V2_2_PR1_FINAL_REMEDIATION_REPORT_20261129.md#windows-独立零误差复验) |
 
 ---
 

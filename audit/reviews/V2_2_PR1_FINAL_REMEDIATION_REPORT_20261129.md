@@ -1,16 +1,16 @@
 # V2.2 PR #1 独立终审整改与工程封版
 
-执行日期为 2026-11-29（北京时间）。起始 HEAD 为 `74adde4f79b3a5fdd23f981cb7173863efd0e45a`，原始 main 基线为 `803a83274f87c0f8ec50cc45d97819ed68575978`。
+执行日期为 2026-11-29（北京时间）。起始 HEAD 为 `74adde4f79b3a5fdd23f981cb7173863efd0e45a`，原始 main 基线为 `803a83274f87c0f8ec50cc45d97819ed68575978`。同日补充固定提交的 Windows 独立复验证据。
 
 ## 封版判断
 
 | 维度 | 结果 | 依据 |
 |---|---|---|
-| 技术工程 | CONDITIONAL PASS | 派生交付可确定性重建，47 项哈希和冻结保护通过。本机仍出现严格浮点重放差异，原始 main 在相同环境复现同一首个失败。 |
+| 技术工程 | PASS（参考环境） | 47 项正式交付哈希和冻结保护通过。Windows 锁定环境六表逐项严格零误差，原环境重放阻塞已关闭。macOS 严格对照仍为 FAIL。 |
 | 科学证据链 | PASS | 正式入口、派生表、账本及检查点一致。正向门禁和指定负向检查均达到预期。 |
-| 论文交付准备 | CONDITIONAL PASS | 可引用冻结结果及本报告中的证据边界，复审时应保留本机严格重放失败及原始 16 项清单缺证。 |
+| 论文交付准备 | CONDITIONAL PASS | 可引用冻结结果及有环境限定的 Windows 复验。保留 macOS 对照、原始 16 项清单缺证及已有科学证据边界。 |
 | 官方 04 | UNVERIFIED | DATA-M001 的 12 项平台清单由队长确认。 |
-| PR #1 合并建议 | REQUEST CHANGES | 四项 P1 整改已由定向门禁验证。严格冻结预测重放仍需在能复现原始逐字节数值的环境中验证，或由队长另行决定跨平台验收标准。 |
+| PR #1 复审建议 | APPROVE | 四项 P1 整改已由定向门禁验证，Windows 严格重放阻塞已关闭。由队友审核证据并作出正式 GitHub 审批，由队长决定合并和发布。 |
 
 ## AC-01 至 AC-06
 
@@ -89,7 +89,29 @@ gap16 单次演化 9.464 ms，平台墙钟 28 s，SDK 观察 36 s，单任务扣
 
 NOT RUN 共 10 项，对应表内 10 个 deselected，不重复计数。6 项会拟合开发数据：`f0_equivalence`、`grouped_platt`、`smear_and_v2_05`、`f0_reproduces`、`b2_runs_without`、`c5_bag5_and_a1`。其余为历史 `staging_qubo_audits`（兄弟 V1 源码路径）、`preflight_offline`（Kaiwu 缺失）、`isolation_paths`（指定 V2.1 历史工作树名）及 `l3_exact_ising_conversion`（构建历史研究矩阵）。未进行训练、预测生成、矩阵重建、SA 或真机提交。
 
+## Windows 独立零误差复验
+
+队友在固定 HEAD `a08a295b9b969f60039b3869b0cf8fd7bd913180`、Windows 10（日志记为 `Windows-10-10.0.26200-SP0`，AMD64）、Python 3.10.11 和锁定依赖下执行只读复验。NumPy 2.2.6、SciPy 1.15.3、scikit-learn 1.7.2、joblib 1.5.2 和 threadpoolctl 3.6.0 与固定提交的环境清单一致。pandas 未安装，推理使用标准库 CSV。
+
+| 冻结预测表 | 行数 | Windows 非零差异 | Windows 最大绝对 / 相对误差 | 此前 macOS 非零差异 |
+|---|---:|---:|---:|---:|
+| Q1 04 C5 | 3,703 | 0 | 0 / 0 | 3 |
+| Q1 04 B2 | 3,703 | 0 | 0 / 0 | 11 |
+| Q2 Pool 07 | 2,704 | 0 | 0 / 0 | 0 |
+| Q2 Pool 11 | 529 | 0 | 0 / 0 | 0 |
+| Q3 Pool 08 | 8,112 | 0 | 0 / 0 | 4 |
+| Q3 Pool 12 | 1,587 | 0 | 0 / 0 | 1 |
+| **合计** | **20,338** | **0（6/6 PASS）** | **0 / 0** | **19（2/6 PASS）** |
+
+Windows 原始 [Markdown 报告](windows_prediction_replay/windows_replay_report.md)和 [JSON 结果](windows_prediction_replay/windows_replay_result.json)记录六表候选 ID 顺序一致，20,338 个 `V_hat` 值逐项精确相等。按[双验证器交叉记录](windows_prediction_replay/CROSS_CHECK_VS_FIRST_REPLAY.md)，第一次逐表推理并以 `.17g` 序列化进行内存字节比对，第二次对 Q2/Q3 并集推理后按 ID 回填并严格比对 float64。两套验证器均通过 6/6。此次证据包含第二套可执行工具以及首次结果的交叉记录。
+
+此前 macOS arm64 兼容环境的最大绝对误差为 `1.4210854715202004e-14`，原始 main 和当时 PR 在同一环境均为 19 处严格非零差异。[macOS 工程对照](V2_2_PR1_FINAL_ENGINEERING_VERIFICATION_20261129.md)仍为该环境下的 FAIL。Windows PASS 的范围限于记录的运行环境，差异原因未确定。
+
+[资产审计原件](windows_prediction_replay/FROZEN_ASSET_SHA256_AUDIT.json)中的 26 项 SHA-256 在 Windows 运行前后完全一致。归档时逐项与固定 Git 提交及当前工作区对账，26/26 一致。四份证据原件和四个[复验工具](windows_prediction_replay/README.md)均与收到的 `V2_PR1_INDEPENDENT_REPLAY.zip` 成员逐字节一致。原 ZIP SHA-256 为 `67b663ba205dad4f6d07fb9beb0c53f852afee49e37d4a23d50abedbfe74cd2a`。工具说明和依赖锁已核对，本次归档未重复运行推理。
+
 ## 变更范围及资产保护
+
+以下记录为前次整改的变更范围。本次 Windows 补证提交仅归档证据与工具并更新验收文档，冻结模型、预测、输入、正式矩阵、SPQC 样本、回执及正式哈希清单均保持原样。
 
 完整 Git tree 对账使用路径、模式、对象类型和 blob。原始 main 929 项，起始 PR 949 项，本轮 950 项。较原始 main 为新增 21、修改 44、删除 0，保持此前 PR 的 54 个变更路径。735 个受保护路径差异为 0，另逐字节比较 114 组原始对象与工作文件的 SHA-256。保护范围包含官方题目、原始输入、权重、元素表、7 份预测、Q2/Q3 矩阵及全部硬件归档、历史 Bundle、核心模型代码和历史实验文件。
 
@@ -105,4 +127,4 @@ NOT RUN 共 10 项，对应表内 10 个 deselected，不重复计数。6 项会
 
 - 队长确认 04 平台字段、上传状态和成功回执。现有 12 项清单保持原状，DATA-M001 保持 UNVERIFIED。
 - 原始 16 项独立清单仍未提供。保留 16 项重建映射的来源限制。
-- 队友复审本轮增量，复核严格重放的环境一致性后再决定合并和发布。历史标签 `v2.2.0` 仍指向原始基线。
+- 队友复审 Windows 证据和本次增量后，在 PR #1 提交正式审批。合并和发布由队长决定，历史标签 `v2.2.0` 仍指向原始基线。

@@ -1,0 +1,262 @@
+{
+  "status": "PASS",
+  "expected_head": "a08a295b9b969f60039b3869b0cf8fd7bd913180",
+  "environment": {
+    "system": "Windows",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "machine": "AMD64",
+    "python": "3.10.11",
+    "git": "git version 2.53.0.windows.2",
+    "head": "a08a295b9b969f60039b3869b0cf8fd7bd913180",
+    "packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "joblib": "1.5.2",
+      "threadpoolctl": "3.6.0",
+      "pandas": null
+    },
+    "expected_packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "joblib": "1.5.2",
+      "threadpoolctl": "3.6.0"
+    },
+    "pandas_role": "Recorded only. The archived inference path uses the standard-library CSV reader.",
+    "threadpools": [
+      {
+        "internal_api": "openblas",
+        "version": "0.3.29",
+        "architecture": "Haswell",
+        "num_threads": 1
+      },
+      {
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1
+      },
+      {
+        "internal_api": "openblas",
+        "version": "0.3.28",
+        "architecture": "Haswell",
+        "num_threads": 1
+      }
+    ],
+    "composition_dtype": "<U3",
+    "union_composition_dtype": "<U3",
+    "score_dtype": "float64",
+    "q23_union_rows": 8112
+  },
+  "verified_assets": [
+    {
+      "kind": "input",
+      "path": "2026 APMCM Problem D/date/04_castelli_test_holdout.csv",
+      "sha256": "8ed9d46b8c134ce55a633df768acbd0ce2beff4e49df4ee5bc41f06d71c58d52"
+    },
+    {
+      "kind": "input",
+      "path": "2026 APMCM Problem D/date/07_castelli_q2_pool.csv",
+      "sha256": "a0cd72b4b0ca52269277d4e8287da92d8d8751a291733586fba8a08d8d3f91fe"
+    },
+    {
+      "kind": "input",
+      "path": "2026 APMCM Problem D/date/08_castelli_q3_pool.csv",
+      "sha256": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b"
+    },
+    {
+      "kind": "input",
+      "path": "2026 APMCM Problem D/date/11_castelli_q2_pool_blind.csv",
+      "sha256": "8227db4320dd5a435e993a261ede446ee2068382ee8e4648152fd42a593c0721"
+    },
+    {
+      "kind": "input",
+      "path": "2026 APMCM Problem D/date/12_castelli_q3_pool_blind.csv",
+      "sha256": "321cef2c4fafcf66b7141360e7dc247b9f6f71ac60c6206c0f910303a3f67868"
+    },
+    {
+      "kind": "model",
+      "path": "handoff/v2/models/q1_v2_final.joblib",
+      "sha256": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7"
+    },
+    {
+      "kind": "model",
+      "path": "handoff/v2/models/q1_v2_backup_b2.joblib",
+      "sha256": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b"
+    },
+    {
+      "kind": "model",
+      "path": "handoff/v2/models/q23_v2_final.joblib",
+      "sha256": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60"
+    },
+    {
+      "kind": "element table",
+      "path": "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+      "sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84"
+    },
+    {
+      "kind": "frozen prediction",
+      "path": "handoff/final/predictions/q1_holdout_predictions.csv",
+      "sha256": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b"
+    },
+    {
+      "kind": "frozen prediction",
+      "path": "handoff/final/predictions/q1_holdout_predictions_b2_backup.csv",
+      "sha256": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75"
+    },
+    {
+      "kind": "frozen prediction",
+      "path": "handoff/final/predictions/q2_pool_predictions.csv",
+      "sha256": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829"
+    },
+    {
+      "kind": "frozen prediction",
+      "path": "handoff/final/predictions/q2_blind_predictions.csv",
+      "sha256": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539"
+    },
+    {
+      "kind": "frozen prediction",
+      "path": "handoff/final/predictions/q3_pool_predictions.csv",
+      "sha256": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4"
+    },
+    {
+      "kind": "frozen prediction",
+      "path": "handoff/final/predictions/q3_blind_predictions.csv",
+      "sha256": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719"
+    }
+  ],
+  "tables": [
+    {
+      "table": "Q1 04 C5",
+      "path": "handoff/final/predictions/q1_holdout_predictions.csv",
+      "sha256": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+      "rows": 3703,
+      "expected_rows": 3703,
+      "id_order_matches": true,
+      "prediction_field": "V_hat",
+      "equal_count": 3703,
+      "nonzero_difference_count": 0,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "first_difference": null,
+      "nonfinite_values": [],
+      "missing_ids": [],
+      "issues": [],
+      "blank_id_rows": [],
+      "missing_replay_ids": [],
+      "duplicate_ids": [],
+      "compared_finite_count": 3703,
+      "status": "PASS"
+    },
+    {
+      "table": "Q1 04 B2",
+      "path": "handoff/final/predictions/q1_holdout_predictions_b2_backup.csv",
+      "sha256": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+      "rows": 3703,
+      "expected_rows": 3703,
+      "id_order_matches": true,
+      "prediction_field": "V_hat",
+      "equal_count": 3703,
+      "nonzero_difference_count": 0,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "first_difference": null,
+      "nonfinite_values": [],
+      "missing_ids": [],
+      "issues": [],
+      "blank_id_rows": [],
+      "missing_replay_ids": [],
+      "duplicate_ids": [],
+      "compared_finite_count": 3703,
+      "status": "PASS"
+    },
+    {
+      "table": "Q2 Pool 07",
+      "path": "handoff/final/predictions/q2_pool_predictions.csv",
+      "sha256": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+      "rows": 2704,
+      "expected_rows": 2704,
+      "id_order_matches": true,
+      "prediction_field": "V_hat",
+      "equal_count": 2704,
+      "nonzero_difference_count": 0,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "first_difference": null,
+      "nonfinite_values": [],
+      "missing_ids": [],
+      "issues": [],
+      "blank_id_rows": [],
+      "missing_replay_ids": [],
+      "duplicate_ids": [],
+      "compared_finite_count": 2704,
+      "status": "PASS"
+    },
+    {
+      "table": "Q2 Pool 11",
+      "path": "handoff/final/predictions/q2_blind_predictions.csv",
+      "sha256": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+      "rows": 529,
+      "expected_rows": 529,
+      "id_order_matches": true,
+      "prediction_field": "V_hat",
+      "equal_count": 529,
+      "nonzero_difference_count": 0,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "first_difference": null,
+      "nonfinite_values": [],
+      "missing_ids": [],
+      "issues": [],
+      "blank_id_rows": [],
+      "missing_replay_ids": [],
+      "duplicate_ids": [],
+      "compared_finite_count": 529,
+      "status": "PASS"
+    },
+    {
+      "table": "Q3 Pool 08",
+      "path": "handoff/final/predictions/q3_pool_predictions.csv",
+      "sha256": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+      "rows": 8112,
+      "expected_rows": 8112,
+      "id_order_matches": true,
+      "prediction_field": "V_hat",
+      "equal_count": 8112,
+      "nonzero_difference_count": 0,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "first_difference": null,
+      "nonfinite_values": [],
+      "missing_ids": [],
+      "issues": [],
+      "blank_id_rows": [],
+      "missing_replay_ids": [],
+      "duplicate_ids": [],
+      "compared_finite_count": 8112,
+      "status": "PASS"
+    },
+    {
+      "table": "Q3 Pool 12",
+      "path": "handoff/final/predictions/q3_blind_predictions.csv",
+      "sha256": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719",
+      "rows": 1587,
+      "expected_rows": 1587,
+      "id_order_matches": true,
+      "prediction_field": "V_hat",
+      "equal_count": 1587,
+      "nonzero_difference_count": 0,
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "first_difference": null,
+      "nonfinite_values": [],
+      "missing_ids": [],
+      "issues": [],
+      "blank_id_rows": [],
+      "missing_replay_ids": [],
+      "duplicate_ids": [],
+      "compared_finite_count": 1587,
+      "status": "PASS"
+    }
+  ]
+}

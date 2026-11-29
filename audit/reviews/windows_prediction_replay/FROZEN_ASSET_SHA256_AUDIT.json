@@ -1,0 +1,125 @@
+{
+  "repo_head_before": "a08a295b9b969f60039b3869b0cf8fd7bd913180",
+  "repo_head_after": "a08a295b9b969f60039b3869b0cf8fd7bd913180",
+  "all_frozen_assets_unchanged": true,
+  "asset_count": 26,
+  "sibling_worktrees_unchanged": true,
+  "pre_assets": {
+    "handoff/final/FINAL_MANIFEST.json": "3873c7ec15888a4227ca64cc3bba9e10f78328055e84060586535db134d14e31",
+    "handoff/v2/manifest.json": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
+    "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+    "handoff/v2/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+    "handoff/v2/models/q1_v2_final.joblib": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+    "handoff/v2/models/q1_v2_backup_b2.joblib": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+    "handoff/v2/models/q23_v2_final.joblib": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+    "2026 APMCM Problem D/date/02_castelli_train.csv": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "2026 APMCM Problem D/date/03_castelli_val.csv": "42a62b0fa114a736ea5003ad48615359d8d1046bf73286c8ccefc5a386df2d3d",
+    "2026 APMCM Problem D/date/04_castelli_test_holdout.csv": "8ed9d46b8c134ce55a633df768acbd0ce2beff4e49df4ee5bc41f06d71c58d52",
+    "2026 APMCM Problem D/date/07_castelli_q2_pool.csv": "a0cd72b4b0ca52269277d4e8287da92d8d8751a291733586fba8a08d8d3f91fe",
+    "2026 APMCM Problem D/date/11_castelli_q2_pool_blind.csv": "8227db4320dd5a435e993a261ede446ee2068382ee8e4648152fd42a593c0721",
+    "2026 APMCM Problem D/date/08_castelli_q3_pool.csv": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b",
+    "2026 APMCM Problem D/date/12_castelli_q3_pool_blind.csv": "321cef2c4fafcf66b7141360e7dc247b9f6f71ac60c6206c0f910303a3f67868",
+    "handoff/final/predictions/q1_holdout_predictions.csv": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+    "handoff/final/predictions/q1_holdout_predictions_b2_backup.csv": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+    "handoff/final/predictions/q2_pool_predictions.csv": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+    "handoff/final/predictions/q2_blind_predictions.csv": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+    "handoff/final/predictions/q3_pool_predictions.csv": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+    "handoff/final/predictions/q3_blind_predictions.csv": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719",
+    "handoff/v2/q1_holdout_predictions.csv": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+    "handoff/v2/q1_holdout_predictions_b2_backup.csv": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+    "handoff/v2/q2_pool_predictions.csv": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+    "handoff/v2/q2_blind_predictions.csv": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+    "handoff/v2/q3_pool_predictions.csv": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+    "handoff/v2/q3_blind_predictions.csv": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719"
+  },
+  "post_assets": {
+    "handoff/final/FINAL_MANIFEST.json": "3873c7ec15888a4227ca64cc3bba9e10f78328055e84060586535db134d14e31",
+    "handoff/v2/manifest.json": "6139b25056fc7b217f63ef5197455ae894b6e41c0a0a00d504a71ad0ecddd59a",
+    "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+    "handoff/v2/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
+    "handoff/v2/models/q1_v2_final.joblib": "0d9fdcbf4b7148be9d23f10fbe5b3934ef1f1753a8f9613aae11f17df2b0a3c7",
+    "handoff/v2/models/q1_v2_backup_b2.joblib": "12b9e2f04bcd51fb0f94796a3f433e1734dcd58da4a25486581918d5bab2cd7b",
+    "handoff/v2/models/q23_v2_final.joblib": "c7c64f1657d5e4afd0566929e355665cf5593cabc372dc4750908b6e5d559c60",
+    "2026 APMCM Problem D/date/02_castelli_train.csv": "973e6a6d39e1846338f4df8870b0e223d573849d38b10eeddc70f11e6e5918f3",
+    "2026 APMCM Problem D/date/03_castelli_val.csv": "42a62b0fa114a736ea5003ad48615359d8d1046bf73286c8ccefc5a386df2d3d",
+    "2026 APMCM Problem D/date/04_castelli_test_holdout.csv": "8ed9d46b8c134ce55a633df768acbd0ce2beff4e49df4ee5bc41f06d71c58d52",
+    "2026 APMCM Problem D/date/07_castelli_q2_pool.csv": "a0cd72b4b0ca52269277d4e8287da92d8d8751a291733586fba8a08d8d3f91fe",
+    "2026 APMCM Problem D/date/11_castelli_q2_pool_blind.csv": "8227db4320dd5a435e993a261ede446ee2068382ee8e4648152fd42a593c0721",
+    "2026 APMCM Problem D/date/08_castelli_q3_pool.csv": "d09da16984ab90b110c934bdd51e129818d5d527d75854f74acf8c98d73b941b",
+    "2026 APMCM Problem D/date/12_castelli_q3_pool_blind.csv": "321cef2c4fafcf66b7141360e7dc247b9f6f71ac60c6206c0f910303a3f67868",
+    "handoff/final/predictions/q1_holdout_predictions.csv": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+    "handoff/final/predictions/q1_holdout_predictions_b2_backup.csv": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+    "handoff/final/predictions/q2_pool_predictions.csv": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+    "handoff/final/predictions/q2_blind_predictions.csv": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+    "handoff/final/predictions/q3_pool_predictions.csv": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+    "handoff/final/predictions/q3_blind_predictions.csv": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719",
+    "handoff/v2/q1_holdout_predictions.csv": "bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b",
+    "handoff/v2/q1_holdout_predictions_b2_backup.csv": "df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75",
+    "handoff/v2/q2_pool_predictions.csv": "8421fe03ec8461ae996762101694db924079ebbbb27e84f5b9d38fd8fb1de829",
+    "handoff/v2/q2_blind_predictions.csv": "8c9bfd622e441a0236ffcb940c1ddbd83481e65b1cee7c640748dca5d3be6539",
+    "handoff/v2/q3_pool_predictions.csv": "e59dc03bcab93f332a3509422ae3fc7e0bec1d52c25068fa3c46595cdecbe5d4",
+    "handoff/v2/q3_blind_predictions.csv": "291570efc7b2c9d9f80220689c8aba650b3ae6031d9e8b772b0adc799e697719"
+  },
+  "worktrees_before": {
+    "apmcmdq1": {
+      "head": "6c1590955c4fdfa9875640a119996888cb31a4e2",
+      "branch": "main",
+      "porcelain": [
+        " D APMCM_D_final_execution.md",
+        " M EXPERIMENT_LOG.md",
+        " M PROJECT_STATUS.md",
+        " M README.md",
+        "?? experiments/q2/",
+        "?? experiments/q3/",
+        "?? q2/",
+        "?? q3/"
+      ]
+    },
+    "apmcmdq1-v2": {
+      "head": "6e0542127e198cab216499f30b8cbe41103e22d3",
+      "branch": "HEAD",
+      "porcelain": []
+    },
+    "apmcmdq1-v2.1": {
+      "head": "4ca52a8eb5f23712864242bfe79f58ef055e4e1e",
+      "branch": "feat/v2.1-targeted-optimization",
+      "porcelain": []
+    },
+    "apmcmdq1-v2.2": {
+      "head": "803a83274f87c0f8ec50cc45d97819ed68575978",
+      "branch": "main",
+      "porcelain": []
+    }
+  },
+  "worktrees_after": {
+    "apmcmdq1": {
+      "head": "6c1590955c4fdfa9875640a119996888cb31a4e2",
+      "branch": "main",
+      "porcelain": [
+        " D APMCM_D_final_execution.md",
+        " M EXPERIMENT_LOG.md",
+        " M PROJECT_STATUS.md",
+        " M README.md",
+        "?? experiments/q2/",
+        "?? experiments/q3/",
+        "?? q2/",
+        "?? q3/"
+      ]
+    },
+    "apmcmdq1-v2": {
+      "head": "6e0542127e198cab216499f30b8cbe41103e22d3",
+      "branch": "HEAD",
+      "porcelain": []
+    },
+    "apmcmdq1-v2.1": {
+      "head": "4ca52a8eb5f23712864242bfe79f58ef055e4e1e",
+      "branch": "feat/v2.1-targeted-optimization",
+      "porcelain": []
+    },
+    "apmcmdq1-v2.2": {
+      "head": "803a83274f87c0f8ec50cc45d97819ed68575978",
+      "branch": "main",
+      "porcelain": []
+    }
+  }
+}
