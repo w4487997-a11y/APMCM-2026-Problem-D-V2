@@ -1,10 +1,10 @@
 # APMCM D 题 apmcm26312030 支撑材料
 
-本包对应 30 页「首页排版优化」论文。论文正式数据与模型来自 GitHub `main` 提交 `55017b64119a330fd423ccdc83e7dfbf1ba63ef5`。附录 A 的 71 个程序按已核验的论文清单保存。[固定源提交](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/55017b64119a330fd423ccdc83e7dfbf1ba63ef5)
+当前配对 PDF 的 SHA-256 为 `57acf096c2eddc7688f95febbf5736ba36ecd2b2343afde5281ebb4b4004daa3`，本地支撑 ZIP 的 SHA-256 为 `4adbed5bac5281b0251f1477ef1f5083953a0461551dcb534fb149f12477f86d`。打包时引用的 30 页「首页排版优化」是历史参照。当前配对及源码、04 和冻结资产对账见[交叉验收报告](SUPPORTING_MATERIALS_AUDIT_REPORT.md)。论文正式数据与模型来自 GitHub `main` 提交 `55017b64119a330fd423ccdc83e7dfbf1ba63ef5`。附录 A 的 71 个程序按已核验的论文清单保存。[固定源提交](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/55017b64119a330fd423ccdc83e7dfbf1ba63ef5)
 
 ## 附录程序与目录
 
-`01_Source_Code/` 存放全部 71 个独立程序，保留其仓库相对路径。ZIP 根下另提供这 71 个程序的等字节路径副本，以便直接使用 PDF 表中的路径。副本只为兼容附录路径。总计仍是 71 个独立程序。根目录 `SOURCE_MANIFEST.json` 列出 S01–S71 的路径、用途、分类、依赖与 SHA-256。附录五段 94 行摘录放在 `05_Validation_and_Audit/appendix/excerpts/`，摘录与程序原行逐字节一致。
+`01_Source_Code/` 存放全部 71 个独立程序，保留其仓库相对路径。ZIP 根下另提供这 71 个程序的等字节路径副本，以便直接使用 PDF 表中的路径。副本只为兼容附录路径。总计仍是 71 个独立程序。根目录 `SOURCE_MANIFEST.json` 列出 S01–S71 的路径、用途、分类、依赖与 SHA-256。打包时的历史附录五段 94 行摘录放在 `05_Validation_and_Audit/appendix/excerpts/`，这些历史摘录与程序原行逐字节一致。当前论文的 8 段共 130 行摘录对照同一套完整源码核验。
 
 | 附录分类 | 程序数 |
 | --- | ---: |
