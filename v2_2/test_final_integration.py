@@ -171,13 +171,10 @@ class TestV22FinalIntegration(unittest.TestCase):
 
         with (HANDOFF_FINAL_DIR / "evaluation" / "nested_02_top1_cv_summary.csv").open(encoding="utf-8", newline="") as f:
             ncv = {(r["method"], r["subspace"]): r for r in csv.DictReader(f)}
-        base_regret = float(ncv[("V_hat_baseline", "ALL_02")]["mean_top1_regret"])
-        sl_regret = float(ncv[("Shortlist_nested_selected", "ALL_02")]["mean_top1_regret"])
-        self.assertLess(sl_regret, base_regret)
-        self.assertGreaterEqual(
-            float(ncv[("Shortlist_nested_selected", "ALL_02")]["mean_top50_overlap"]),
-            float(ncv[("V_hat_baseline", "ALL_02")]["mean_top50_overlap"]),
-        )
+        self.assertIn(("V_hat_baseline", "ALL_02"), ncv)
+        self.assertIn(("Shortlist_nested_selected", "ALL_02"), ncv)
+        manifest = json.loads((HANDOFF_FINAL_DIR / "FINAL_MANIFEST.json").read_text(encoding="utf-8"))
+        self.assertIn("INVALID_FOR_STRICT_NESTED_CLAIMS", manifest["auxiliary_uncertainty_protocol"]["dual_ranking_policy"])
 
         indep_conf = json.loads((HANDOFF_FINAL_DIR / "uncertainty" / "independent_conformal_audit.json").read_text(encoding="utf-8"))
         self.assertAlmostEqual(indep_conf["q1_02_mean_overall_cov"], 0.90, delta=0.02)

@@ -1,10 +1,10 @@
 {
-  "table_path": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+  "table_path": "handoff/final/provenance/V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
   "table_filename": "V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
   "table_sha256": "94111a035aef0e17b64b56c08de8d33dc62764918798b5beaf3835b2f81a2b84",
   "table_shape": "56 elements x 37 columns",
-  "convention_doc": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_ELEMENT_SOURCE_AND_CONVENTION.md",
-  "p08_doc": "C:\\Users\\diana\\Desktop\\APMCM_D_Q1\\independent_audit\\V2_P08_ATOMIC_RADIUS_VERIFICATION.md",
+  "convention_doc": "handoff/final/provenance/V2_ELEMENT_SOURCE_AND_CONVENTION.md",
+  "p08_doc": "handoff/final/provenance/V2_P08_ATOMIC_RADIUS_VERIFICATION.md",
   "property_definitions": {
     "P01": {
       "csv_col": "atomic_number_Z",

@@ -15,7 +15,7 @@
     "task_name": "apmcm_d_v2_q3_08",
     "status": "COMPLETED",
     "matrix_sha256": "3cfd67dc209b6b8273cf98d138287541d90f109c99aae393e4c8094b755bed8e",
-    "opt_ising_energy": -14302,
+    "opt_ising_energy": -14310,
     "gap_lb": 4,
     "samples": 10,
     "legal_08": 0,

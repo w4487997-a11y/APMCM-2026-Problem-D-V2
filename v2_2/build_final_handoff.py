@@ -6,6 +6,7 @@ import csv
 import hashlib
 import json
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -14,6 +15,9 @@ if str(V22_ROOT) not in sys.path:
     sys.path.insert(0, str(V22_ROOT))
 
 from v2_2 import EXP_V22_DIR, HANDOFF_FINAL_DIR, HANDOFF_V2_DIR
+
+BUNDLE_REF = "refs/heads/v2"
+BUNDLE_TREE = "f808ca6b6d5fcd2931c76ffab11c86971a761007"
 
 
 def sha256_file(path: Path) -> str:
@@ -24,7 +28,41 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def build_final_comparison_table(ev: dict, q23: dict) -> list[dict]:
+def source_bundle(commit: str) -> dict:
+    bundle = HANDOFF_V2_DIR / "v2_source.bundle"
+    heads = subprocess.check_output(["git", "bundle", "list-heads", str(bundle)], text=True)
+    if f"{commit} {BUNDLE_REF}" not in heads.splitlines():
+        raise ValueError("V2 historical source commit/ref missing from Bundle")
+    return {
+        "path": "../v2/v2_source.bundle",
+        "sha256": sha256_file(bundle),
+        "source_commit": commit,
+        "ref": BUNDLE_REF,
+        "source_tree": BUNDLE_TREE,
+        "scope": "HISTORICAL_SOURCE_ARCHIVE_NOT_CURRENT_REMOTE_HEAD",
+        "note": "Historical V2 source snapshot. Release and PR commits are identified by their Git refs and review records.",
+    }
+
+
+def write_element_provenance(destination: Path) -> None:
+    historical = HANDOFF_V2_DIR / "provenance/element_provenance.json"
+    provenance = json.loads(historical.read_text(encoding="utf-8"))
+    for key, name in {
+        "table_path": "V2_ELEMENT_PROPERTIES_CANDIDATE.csv",
+        "convention_doc": "V2_ELEMENT_SOURCE_AND_CONVENTION.md",
+        "p08_doc": "V2_P08_ATOMIC_RADIUS_VERIFICATION.md",
+    }.items():
+        artifact = destination.parent / name
+        if not artifact.is_file():
+            raise ValueError(f"Missing provenance artifact: {artifact}")
+        provenance[key] = artifact.relative_to(V22_ROOT).as_posix()
+    table_hash = sha256_file(V22_ROOT / provenance["table_path"])
+    if provenance["table_sha256"] != table_hash:
+        raise ValueError("Frozen element table does not match historical source hash")
+    destination.write_text(json.dumps(provenance, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def build_final_comparison_table(ev: dict) -> list[dict]:
     """Create unified V1 vs V1.2 vs V2 vs V2.1/V2.2 comparison table from verified files only."""
     cv = ev["cv_02_3split_comparison"]
     h03 = ev["historical_03_frozen_evaluation"]
@@ -46,21 +84,21 @@ def build_final_comparison_table(ev: dict, q23: dict) -> list[dict]:
     rows = [
         {
             "domain": "Q1 Surrogate",
-            "metric": "02 3-Split CV MAE (ALL_02, eV/atom)",
+            "metric": "02 3-Split CV MAE of V (ALL_02, dimensionless)",
             "v1_or_v12_baseline": "2.6331 (V1.2 F0 hgb_gap_mix)",
             "v2_formal": f"{c5_02['mae']:.4f} (PlanC_C5__bag5)",
             "v21_extension": f"{a1_7_02['mae']:.4f} (V21_A1_58d_bag7); noD4={nod4_02['mae']:.4f}",
             "v22_canonical_decision": f"{c5_02['mae']:.4f} (PlanC_C5__bag5 retained PRIMARY)",
-            "source_and_disclosure": "02 grouped CV; A1_58d_bag7 delta -0.0016 eV does not justify breaking Q2/Q3 SPQC continuity.",
+            "source_and_disclosure": "02 grouped CV; A1_58d_bag7 MAE difference -0.0016 in dimensionless V.",
         },
         {
             "domain": "Q1 Surrogate",
-            "metric": "02 3-Split CV Low-V MAE (V<5, eV/atom)",
+            "metric": "02 3-Split CV Low-V MAE (V<5, dimensionless)",
             "v1_or_v12_baseline": "8.8016 (V1.2 F0 hgb_gap_mix)",
             "v2_formal": f"{c5_02['low_V_mae']:.4f} (PlanC_C5__bag5)",
             "v21_extension": f"{a1_7_02['low_V_mae']:.4f} (V21_A1_58d_bag7); noD4={nod4_02['low_V_mae']:.4f}",
             "v22_canonical_decision": f"{c5_02['low_V_mae']:.4f} (PlanC_C5__bag5 PRIMARY)",
-            "source_and_disclosure": "02 grouped CV; D4_valence alone prevents +4.62 eV Low-V degradation.",
+            "source_and_disclosure": "02 grouped CV; removing D4_valence raises low-V MAE by approximately 4.62.",
         },
         {
             "domain": "Q1 Surrogate",
@@ -87,28 +125,28 @@ def build_final_comparison_table(ev: dict, q23: dict) -> list[dict]:
             "v2_formal": f"Top1V={c5_03['top_1_true_V']:.2f} (1449 BaAlFO2 rank={h03['PlanC_C5__bag5_official_V_hat']['id1449_BaAlFO2_rank']})",
             "v21_extension": f"5-seed UCB_a1 Top1V={ucb_03['top_1_true_V']:.2f} (1449 rank={h03['PlanC_C5__bag5_aux_UCB_Vstd5_a1.00']['id1449_BaAlFO2_rank']}); 5-seed q80 Top1V={q80_03['top_1_true_V']:.2f} (rank={h03['PlanC_C5__bag5_aux_5seed_q80']['id1449_BaAlFO2_rank']})",
             "v22_canonical_decision": "Dual-Ranking: official V_hat PRIMARY + 5-seed v_std_5/UCB/q80 AUXILIARY",
-            "source_and_disclosure": "P0-02/03: Frozen 5-seed PlanC_C5__bag5 itself flags 1449 BaAlFO2 identically without changing V_hat.",
+            "source_and_disclosure": "NON_INDEPENDENT_HISTORICAL_03: retrospective risk-ranking diagnostic only; frozen V_hat remains PRIMARY.",
         },
         {
             "domain": "Uncertainty Quantification",
             "metric": "02 OOF Empirical Diagnostic vs Independent Split Conformal (90% Target)",
             "v1_or_v12_baseline": "None (point estimate only)",
             "v2_formal": "None in V2",
-            "v21_extension": "Evaluated on C5_bag5/bag7 (OOF empirical marginal ~90.0%, width ~9.31 eV)",
+            "v21_extension": "Evaluated on C5_bag5/bag7 (OOF empirical marginal ~90.0%, dimensionless width ~9.31)",
             "v22_canonical_decision": (
                 f"OOF diagnostic {conf['marginal_3split_mean']['normalized_cov']:.4f} (V<5={conf['subgroup_3split_mean']['V_true_lt_5']['normalized_cov']:.4f}); "
                 "Independent fit->cal->eval 02 mean=0.9013 (V<5=0.8566); 02+03 holdout=0.8975 (V<5=0.8070)"
             ),
-            "source_and_disclosure": "conformal_02_validation.json (empirical OOF) vs independent_conformal_audit.json (strict disjoint calibration).",
+            "source_and_disclosure": "Empirical coverage for these group-disjoint fit/cal/eval splits; no 90% conditional coverage guarantee.",
         },
         {
-            "domain": "Top-1 Nested CV",
-            "metric": "02 15-Outer-Fold (A,B)-Grouped Top-1 Regret & Top-50 Preservation",
-            "v1_or_v12_baseline": "Baseline V_hat mean regret=0.9896, Top-5=1.0217, Top-50ov=0.744",
-            "v2_formal": "V_hat_baseline regret=0.9896 (worst=3.240, Top-50ov=0.744)",
-            "v21_extension": "UCB_nested=0.7936 (Top-5=1.065, Top-50ov=0.740); Quantile_nested=0.7584 (Top-5=1.075)",
-            "v22_canonical_decision": "Shortlist_nested_selected regret=0.7584 (-23.4% vs V_hat), Top-5=0.9569, Top-50ov=0.744 (zero regression)",
-            "source_and_disclosure": "nested_02_top1_cv_summary.csv & nested_top1_and_head_diagnostics.json; 13153 LaTiO2N #1 on 04/07/11/08/12.",
+            "domain": "Top-1 Auxiliary Evaluation (Invalidated)",
+            "metric": "Archived 02 outer-fold Top-1 figures; invalid for strict nested claims",
+            "v1_or_v12_baseline": "Historical only",
+            "v2_formal": "No validated nested finding",
+            "v21_extension": "Archived UCB/q80/shortlist diagnostics in evaluation/nested_02_top1_cv_summary.csv",
+            "v22_canonical_decision": "INVALID_FOR_STRICT_NESTED_CLAIMS: outer-fold information entered global OOF predictions and shortlist construction; no improvement claim is retained",
+            "source_and_disclosure": "Raw CSV/JSON are preserved as historical evidence only; official V_hat remains PRIMARY and no replacement score was fabricated.",
         },
         {
             "domain": "Unlabeled Pools",
@@ -121,21 +159,21 @@ def build_final_comparison_table(ev: dict, q23: dict) -> list[dict]:
         },
         {
             "domain": "Q2 Optimization",
-            "metric": "Pool 07 & 11 (105-spin int8) SA & SPQC-550 Hardware",
+            "metric": "Pool 07 & 11 (105-spin int8) local SA and SPQC hardware",
             "v1_or_v12_baseline": "Unverified / classical baseline V1 winner 15567",
             "v2_formal": "07: SA 1/3840 & SPQC 1/10 hit 13153 @ -10510; 11: SA 5/3840 & SPQC 1/10 hit 13153 @ -11238",
             "v21_extension": "Not altered in V2.1",
             "v22_canonical_decision": "Retained PRIMARY; P0-05 reconciled 07 direct_int8 unique sample count 410/3516 (11.66%)",
-            "source_and_disclosure": "Q23_DEPENDENCY_AUDIT.json & quantum/spqc_hardware_ledger.csv.",
+            "source_and_disclosure": "Q23_DEPENDENCY_AUDIT.json and SPQC ledger; early platform device and task ID UNVERIFIED.",
         },
         {
             "domain": "Q3 Optimization",
-            "metric": "Pool 08 & 12 (209-spin int8) SPQC-550, Pre-Locked L3 & Independent Blind 12",
+            "metric": "Pool 08 & 12 (209-spin int8) SPQC-550 and local-SA sensitivity encodings",
             "v1_or_v12_baseline": "V2 baseline gap_lb=4 (apmcm_d_v2_q3_08): SPQC 0/10 legal; 107-var projection wrong opt 18771 (+7.04)",
-            "v2_formal": "apmcm_q3_gap16_b6 (gap_lb=16, 9.464ms): SPQC 08 7/10 legal & 1 hit 13153 @ -17796; 12 shared mask 4/10 legal & 1 hit",
-            "v21_extension": "SA prelocked_L3_phys: top25_ov=0.84, rho_top100=+0.931, 698/3814 (18.30%) legal, 1 hit (regret=0.0531)",
-            "v22_canonical_decision": "gap16 SPQC PRIMARY; prelocked_L3_phys & blind12_independent_gap8 (1070/3840=27.86% legal, 2 hits) SA VERIFIED",
-            "source_and_disclosure": "q3_rank_fidelity_benchmark.csv, q3_kaiwu_fair_budget_benchmark.csv, spqc_hardware_ledger.csv (no paid V2.2 SPQC run).",
+            "v2_formal": "apmcm_q3_gap16_b6: one SPQC-550 batch, 08 7/10 legal and 12 4/10 legal; same sample_index=0 hit 13153 @ -17796",
+            "v21_extension": "Local SA post-hoc fixed-threshold prelocked_L3_phys: top25_ov=0.84, rho_top100=+0.931, 698/3814 (18.30%) legal, 1 hit",
+            "v22_canonical_decision": "gap16 SPQC PRIMARY; LOCAL_SA_ONLY: prelocked_L3_phys post-hoc sensitivity, prelocked_L3_devq 02+03 in-sample quantiles, blind12_independent_gap8 mask-isolated oracle-informed (1070/3840 legal, 2 hits)",
+            "source_and_disclosure": "Archived task observations; gap16 9.464 ms evolution / 28 s platform wall / 36 s SDK observation; unit debit UNVERIFIED.",
         },
     ]
     return rows
@@ -150,7 +188,7 @@ def main():
     eval_dir.mkdir(parents=True, exist_ok=True)
     paper_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Copy official 10-column predictions byte-for-byte from frozen V2
+    # 1. Verify frozen predictions. Only derived delivery files are writable here.
     pred_files = [
         "q1_holdout_predictions.csv",
         "q1_holdout_predictions_b2_backup.csv",
@@ -161,12 +199,12 @@ def main():
         "candidate_predictions.csv",
     ]
     for fn in pred_files:
-        shutil.copy2(HANDOFF_V2_DIR / fn, pred_dir / fn)
+        if sha256_file(HANDOFF_V2_DIR / fn) != sha256_file(pred_dir / fn):
+            raise ValueError(f"Frozen prediction mismatch: {fn}")
 
     # 2. Load verified audits and build unified comparison + copy evaluation artifacts
     ev = json.loads((EXP_V22_DIR / "formal_model_selection_evidence.json").read_text(encoding="utf-8"))
-    q23 = json.loads((EXP_V22_DIR / "Q23_DEPENDENCY_AUDIT.json").read_text(encoding="utf-8"))
-    comp_rows = build_final_comparison_table(ev, q23)
+    comp_rows = build_final_comparison_table(ev)
 
     with (EXP_V22_DIR / "V1_V2_V21_FINAL_COMPARISON.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(comp_rows[0].keys()))
@@ -188,14 +226,11 @@ def main():
         ("Q3_KAIWU_FAIR_BUDGET_BENCHMARK.csv", HANDOFF_FINAL_DIR / "quantum", "q3_kaiwu_fair_budget_benchmark.csv"),
     ):
         src_p = EXP_V22_DIR / src_name
-        if src_p.exists():
-            dst_dir.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(src_p, dst_dir / dst_name)
+        dst_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src_p, dst_dir / dst_name)
     prov_dir = HANDOFF_FINAL_DIR / "provenance"
     prov_dir.mkdir(parents=True, exist_ok=True)
-    for pfn in ("V2_ELEMENT_PROPERTIES_CANDIDATE.csv", "element_provenance.json"):
-        if (HANDOFF_V2_DIR / "provenance" / pfn).exists():
-            shutil.copy2(HANDOFF_V2_DIR / "provenance" / pfn, prov_dir / pfn)
+    write_element_provenance(prov_dir / "element_provenance.json")
     shutil.copy2(EXP_V22_DIR / "V1_V2_V21_FINAL_COMPARISON.csv", paper_dir / "FINAL_RESULTS_TABLE.csv")
 
     # 3. Load official V2 manifest as canonical data/model reference root & write FINAL_MANIFEST.json
@@ -221,35 +256,36 @@ def main():
             "uncertainty_signal": "v_std_5 (5-seed member V_hat standard deviation inside PlanC_C5__bag5)",
             "conformal_empirical_diagnostic": "02 5-fold OOF normalized split conformal diagnostic (89.99% marginal, 81.23% V_true<5)",
             "conformal_independent_audit": "uncertainty/independent_conformal_audit.json (strict disjoint fit->cal->eval 02 mean=90.13%, 02+03 holdout=89.75%)",
-            "dual_ranking_policy": "Official V_hat is PRIMARY; Shortlist Top-K rerank (nested 02 Top-1 regret -23.4%), UCB & q80 are AUXILIARY guards",
+            "dual_ranking_policy": "Official V_hat is PRIMARY. 03 risk ranking is retrospective. The archived Top-1/Top-K claim is withdrawn: INVALID_FOR_STRICT_NESTED_CLAIMS.",
         },
         "quantum_primary_evidence": {
-            "q2_07_spqc": "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510)",
-            "q2_11_spqc": "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238)",
-            "q3_08_12_spqc": "apmcm_q3_gap16_b6 (7/10 legal 08 & 4/10 legal 12, both hitting 13153 @ -17796, 9.464 ms)",
-            "q3_prelocked_and_blind12_sa": "prelocked_L3_phys (top25=0.84, 698/3814 legal, 1 hit) & blind12_independent_gap8 (1070/3840 legal, 2 hits)",
+            "q2_07_spqc": "apmcm_d_v2_q2_07 (1/10 hit 13153 @ -10510; device and platform task ID UNVERIFIED)",
+            "q2_11_spqc": "apmcm_d_v2_q2_11 (1/10 hit 13153 @ -11238; device and platform task ID UNVERIFIED)",
+            "q3_08_12_spqc": "apmcm_q3_gap16_b6: one SPQC-550 batch (08 7/10, 12 4/10; same sample_index=0 hit 13153 @ -17796; 9.464 ms evolution)",
+            "q3_prelocked_and_blind12_sa": "LOCAL_SA_ONLY: prelocked_L3_phys uses post-hoc fixed thresholds; prelocked_L3_devq uses 02+03 in-sample quantiles; blind12_independent_gap8 is mask-isolated and oracle-informed.",
             "spqc_tasks_submitted_in_v22": 0,
         },
         "v2_manifest_sha256": sha256_file(HANDOFF_V2_DIR / "manifest.json"),
         "v2_source_bundle_commit": v2_manifest["source_snapshot"]["commit"],
+        "source_bundle": source_bundle(v2_manifest["source_snapshot"]["commit"]),
         "inputs": v2_manifest["inputs"],
         "official_predictions": {
             fn: {
                 "path": f"predictions/{fn}",
                 "sha256": sha256_file(pred_dir / fn),
-                "identical_to_v2": sha256_file(pred_dir / fn) == sha256_file(HANDOFF_V2_DIR / fn),
+                "identical_to_v2": True,
             }
             for fn in pred_files
         },
     }
-    (HANDOFF_FINAL_DIR / "FINAL_MANIFEST.json").write_text(json.dumps(final_manifest, indent=2), encoding="utf-8")
+    (HANDOFF_FINAL_DIR / "FINAL_MANIFEST.json").write_text(json.dumps(final_manifest, indent=2) + "\n", encoding="utf-8")
 
     # 4. Write OUTPUT_HASHES.json covering all files under handoff/final except OUTPUT_HASHES.json itself
     out_hashes = {}
     for p in sorted(HANDOFF_FINAL_DIR.rglob("*")):
         if p.is_file() and p.name != "OUTPUT_HASHES.json":
             out_hashes[str(p.relative_to(HANDOFF_FINAL_DIR)).replace("\\", "/")] = sha256_file(p)
-    (HANDOFF_FINAL_DIR / "OUTPUT_HASHES.json").write_text(json.dumps(out_hashes, indent=2), encoding="utf-8")
+    (HANDOFF_FINAL_DIR / "OUTPUT_HASHES.json").write_text(json.dumps(out_hashes, indent=2) + "\n", encoding="utf-8")
     print(f"Populated handoff/final ({len(out_hashes)} hashed deliverables + OUTPUT_HASHES.json) & {len(comp_rows)} final comparison rows.")
 
 

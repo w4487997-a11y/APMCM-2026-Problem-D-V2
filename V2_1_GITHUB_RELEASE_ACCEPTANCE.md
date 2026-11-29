@@ -1,5 +1,7 @@
 # V2.1 GitHub 发布与远程验收报告 (`APMCM-2026-Problem-D-V2`)
 
+> **历史归档声明**：本文件记录V2.1发布时的历史状态；其中当时的`main`、模型冻结状态、分支及真机执行情况均为当时事实，不代表当前V2.2正式版本。当前论文和正式交付必须以 [handoff/final/](handoff/final/) 为唯一入口。下文保留历史实验事实，但本机工作区路径不构成可复现证据。
+
 > **执行时间**：2026-11-28 北京时间  
 > **核心结论**：全部 V2.1 专项研究、可复现代码、15 组 Q3 矩阵、基准汇总、论文手交接材料均已安全推送至 `https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git` 的独立分支 **`feat/v2.1-targeted-optimization`**（并建立版本标签 `v2.0.0` 与 `v2.1.0`）。**正式 `main` 分支与 V1 仓库均保持字节级零修改。**
 
@@ -11,9 +13,9 @@
 |---|---|---|---|---|
 | **V2 目标仓库正式主分支** | `https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git` | `main` / tag `v2.0.0` | `6e0542127e198cab216499f30b8cbe41103e22d3` | **完整冻结保留（未覆盖）** |
 | **V2.1 研究与交付分支（标签锚点）** | `https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2.git` | `feat/v2.1-targeted-optimization` / tag `v2.1.0` | `355735ed0d01f6002879e403b34f071c74866076` | **已推送并远程哈希对齐** |
-| **V1 历史与队友工作区（严格只读）** | `https://github.com/w4487997-a11y/APMCM-2026-Problem-D.git` (`C:\Users\diana\Desktop\APMCM_D_Q1\apmcmdq1`) | `main` (`6c15909...` 本地 / `f274362...` 远程) | 本地 `6c1590955c4fdfa9875640a119996888cb31a4e2` | **0 修改、0 提交、0 推送** |
-| **V2 正式本地工作树** | `C:\Users\diana\Desktop\APMCM_D_Q1\apmcmdq1-v2` | `main` | `6e0542127e198cab216499f30b8cbe41103e22d3` | **工作区干净、0 修改** |
-| **V2.1 本地工作树** | `C:\Users\diana\Desktop\APMCM_D_Q1\apmcmdq1-v2.1` | `feat/v2.1-targeted-optimization` | `355735ed...` + 本验收文档提交 | 已同步追踪远程分支 |
+| **V1 历史与队友工作区（严格只读）** | `https://github.com/w4487997-a11y/APMCM-2026-Problem-D.git`（历史本地工作区未纳入制品） | `main` (`6c15909...` 本地 / `f274362...` 远程) | 本地 `6c1590955c4fdfa9875640a119996888cb31a4e2` | **0 修改、0 提交、0 推送** |
+| **V2 正式历史工作树** | 仓库内历史记录 | `main` | `6e0542127e198cab216499f30b8cbe41103e22d3` | **当时工作区干净、0 修改** |
+| **V2.1 历史工作树** | 仓库内历史记录 | `feat/v2.1-targeted-optimization` | `355735ed...` + 本验收文档提交 | 当时已同步追踪远程分支 |
 
 ### 为何 V2.1 未合入 `main`？
 依据任务规则第八部分第五步（“如果优化实验尚未证明 V2.1 应当替换原 V2 正式模型，则仍然保留原 V2 为正式主版本，将全部 V2.1 研究成果上传至独立实验分支”）：

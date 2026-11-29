@@ -123,3 +123,8 @@
 - 选中 `A=1 B=6 G=-3 DU=-1 DB=0` 并将矩阵整体加倍，整数系数范围 `[-110,14]`，合法最优与非法状态的能量下界间隔由 4 增至 16。209 自旋通过 Kaiwu 1.4.3 预检。从当前优化配额提交一项 SPQC-550 任务 `84480e66fc1a4e279ee0c4127e45d9a6`。[矩阵证书](experiments/q3/hardware_followup/a1_b6_g-3_u-1_b0_x2/certificate.json)
 - 主池 `08` 真机样本 7/10 合法，盲池 `12` 共用回传样本 4/10 合法，两池均命中代理整数模型唯一最优一次。最优为 ID `13153`，`V_hat=0.0090861681`，复算 Ising 能量 `-17,796`。原预测、原交付包和先前真机产物继续作为归档。[论文补充证据](experiments/q3/hardware_followup/PAPER_EVIDENCE.md) · [独立复核](experiments/q3/hardware_followup/independent_verification.json)
 - Codex 根据本地冻结模型、后台任务日志和平台回传，辅助矩阵认证、复核和附录证据整理。队员采纳、独立审核与正式披露情况由团队补录。
+
+## PR #1 Windows 独立复验证据归档（2026-11-29，北京时间）
+
+- 队友在固定 `a08a295b9b969f60039b3869b0cf8fd7bd913180`、Windows 10 / Python 3.10.11 和归档锁定依赖下，对冻结权重和官方输入执行只读重放。两套验证器交叉通过，六表共 20,338 个预测值零差异，26 项资产运行前后 SHA-256 一致。[运行报告](audit/reviews/windows_prediction_replay/windows_replay_report.md) · [交叉对照](audit/reviews/windows_prediction_replay/CROSS_CHECK_VS_FIRST_REPLAY.md) · [资产哈希](audit/reviews/windows_prediction_replay/FROZEN_ASSET_SHA256_AUDIT.json)
+- Codex 对账 ZIP 原件、冻结资产和工具版本，整理验收证据。本次仅核验记录与文件，没有执行新的预测或实验。

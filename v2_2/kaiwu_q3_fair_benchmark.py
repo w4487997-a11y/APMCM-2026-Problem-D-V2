@@ -1,4 +1,4 @@
-"""Stage 3 Kaiwu Fixed-Budget Fair Benchmark Runner (08 pre-locked + ablation + independent Pool 12)."""
+"""Stage 3 Kaiwu Fixed-Budget Fair Benchmark Runner (Pool 08 threshold sensitivity and oracle-informed mask-isolated Pool 12 local SA)."""
 
 from __future__ import annotations
 

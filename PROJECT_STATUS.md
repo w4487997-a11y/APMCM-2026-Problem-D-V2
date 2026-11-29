@@ -1,20 +1,21 @@
 # APMCM 2026 Problem D — 项目总状态与唯一正式终版声明 (`V2.2` / `v2.2.0`)
 
-> **正式发布状态（2026-11-29 北京时间）**：**`V2.2`（`main` 分支 / 标签 `v2.2.0`）已作为唯一正式终版发布并冻结**，唯一正式交付入口为 [handoff/final/](handoff/final/)。此前 `V2.0`（`v2.0.0`、`6e05421`）、`V2.1`（`v2.1.0`、`4ca52a8`）及 `V1.2` 全部转为历史归档、对照实验与版本追溯记录，不再作为并列正式交付版本；原 V1 仓库全程严格只读未动。
+> 固定标签 `v2.2.0` 指向原始发布基线 `803a832`。当前证据链修订位于 `codex/v22-audit-and-fixes`，由 PR #1 审核，未来修订发布的提交和标签由队长确认。各版本的正式交付入口统一为 [handoff/final/](handoff/final/)；V2.0、V2.1 与 V1.2 为历史归档。
 
 ---
 
-## 一、V2.2 正式终版核心成果（`main` / `v2.2.0` / [handoff/final/](handoff/final/)）
+## 一、V2.2 冻结成果与证据边界
 
 | 领域 | V2.2 唯一正式定型结论 | 关键量化指标与核验位置 |
 |---|---|---|
 | **Q1 主代理架构** | **`PlanC_C5__bag5`**（74 维，5 种子 `mf=0.85`：`02`-only 用于 `04`；`02+03` 用于 `07/11/08/12`）+ 零外数备选 `PlanB_B2__single` | `02` 3 划分 CV：`MAE = 2.1980`（vs V1.2 `2.6331`）、`Low-V MAE = 3.7009`（vs `8.8016`）、`Scr = 0.4400`；[FINAL_MODEL_SPECIFICATION.md](handoff/final/FINAL_MODEL_SPECIFICATION.md) |
 | **数学公式与单元测试对齐** | 全面统一为五项平方铰链 `H(d)=[max(0,d)/0.5]^2=4[max(0,d)]^2` 与 `ZERO_GAP_PENALTY = 7.84` | 与 `exact_violation` / `assemble_violation` 逐行零误差对齐；[MATHEMATICAL_FORMULAS.md](handoff/final/paper/MATHEMATICAL_FORMULAS.md) |
-| **头级诊断与嵌套 Top-1 CV** | `02` 15 外折按 `(A,B)` 分组嵌套 CV 优选 `Shortlist` 伴随风险重排（不改动 `V_hat`） | Top-1 后悔 **`0.9896 → 0.7584` (`-23.4%`)**、`Top-5 = 0.9569`、`Top-50 overlap = 0.744` 零退化；`03` 将 `1449 BaAlO2F` 降位并推举 `18479 LaZrO2N`（`V_true=0.36`）；全 5 池锁定 **`13153 LaTiO2N`**；[nested_02_top1_cv_summary.csv](handoff/final/evaluation/nested_02_top1_cv_summary.csv) |
+| **Top-1 辅助评价勘误** | 全局 OOF 和 shortlist 构造引入外折信息，旧 Top-1、Top-5、Top-50 验证主张已撤回，标记 `INVALID_FOR_STRICT_NESTED_CLAIMS` | `03` 风险排序仅作历史回顾，正式排序使用冻结 `V_hat`。[原始归档数据](handoff/final/evaluation/nested_02_top1_cv_summary.csv) |
 | **OOF 诊断 vs 独立 Split Conformal** | 严格区分 `02` OOF 经验风险诊断与独立 `fit -> cal -> eval` 校准实验 | OOF 边际 `89.99%`（`V_true<5=81.23%`）；独立校准 `02` 均值 **`90.13%`**（`V_true<5=85.66%`）、`02+03` **`89.75%`**（`V_true<5=80.70%`）；[independent_conformal_audit.json](handoff/final/uncertainty/independent_conformal_audit.json) |
 | **真值重合与披露边界** | 全库重合稽核并明确 `13153` 无公开真值标签 | `07` 与 `02+03` 重合 `2,175/2,704`；`08` 重合 `6,525/8,112`；`04/11/12` 重合 `0`；[pool_truth_boundary.csv](handoff/final/evaluation/pool_truth_boundary.csv) |
-| **Q2/Q3 SPQC 账本与预锁定保序** | Q2 (`07/11`) 与 Q3 (`apmcm_q3_gap16_b6`) 实测为 `PRIMARY`；新增 `prelocked_L3_phys` 与独立盲池 `blind12_independent_gap8` 公平 SA 验证 | 4 项 SPQC 任务全账本（`9.464 ms` 单演化、`08` `7/10` 合法 & `12` `4/10` 合法命中 `-17,796`）；`prelocked_L3_phys` `top25=0.84, rho_top100=+0.931`、`18.30%` SA 合法 `1` 命中；`blind12` `27.86%` 合法 `2` 命中；[spqc_hardware_ledger.csv](handoff/final/quantum/spqc_hardware_ledger.csv) · [q3_rank_fidelity_benchmark.csv](handoff/final/quantum/q3_rank_fidelity_benchmark.csv) |
-| **工程闭合与自包含验算** | 消除兄弟目录与工作区名耦合，元素表溯源闭合至 [handoff/final/provenance/](handoff/final/provenance/) | `v2_2.final_acceptance = PASS`（`47/47` 哈希 + `6` CSV 重放 `diff=0.0`）、独立克隆测试 `PASS`、`unittest 49/49 OK` |
+| **Q2/Q3 真机归档** | 前三个 SPQC 任务的设备与平台 ID 缺证。gap16 有 SPQC-550 凭证，08/12 使用同一批10条样本 | 08 为 7/10、12 为 4/10 合法，同一 `sample_index=0` 命中 13153 @ -17796。[硬件账本](handoff/final/quantum/spqc_hardware_ledger.csv) |
+| **Q3 本地 SA 补充对照** | `prelocked_L3_phys` 是观察 Pool 08 后的固定阈值敏感性。 `prelocked_L3_devq` 使用 02+03 训练内预测分位数。 `blind12_independent_gap8` 为掩码隔离、oracle-informed 本地 SA | [排序保真度](handoff/final/quantum/q3_rank_fidelity_benchmark.csv)与[本地 SA 预算](handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv) |
+| **工程验收** | Windows 锁定环境的六表严格重放通过。审批前诊断路径及英文硬件声明回归通过。04 平台验收及 PR 审批由队员完成。 | 固定 `a08a295`，6/6、20,338 个预测值严格零误差，26/26 项冻结资产 SHA-256 一致。macOS 对照仍有 19 处非零差异。[独立复验证据](audit/reviews/V2_2_PR1_FINAL_REMEDIATION_REPORT_20261129.md#windows-独立零误差复验) · [审批前回归](audit/reviews/V2_2_PR1_FINAL_ENGINEERING_VERIFICATION_20261129.md#审批前增量复查) |
 
 ---
 

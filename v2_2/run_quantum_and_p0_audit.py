@@ -242,7 +242,7 @@ def audit_q3_artifacts() -> tuple[dict, list[dict]]:
             "task_name": b_hw["task_name"],
             "status": b_hw["status"],
             "matrix_sha256": sha256_file(b_pdir / "ising_hardware_int8.csv"),
-            "opt_ising_energy": int(-energy(b_mat, spins08).min()),
+            "opt_ising_energy": int((-energy(b_mat, spins08)).min()),
             "gap_lb": 4,
             "samples": 10,
             "legal_08": 0,
