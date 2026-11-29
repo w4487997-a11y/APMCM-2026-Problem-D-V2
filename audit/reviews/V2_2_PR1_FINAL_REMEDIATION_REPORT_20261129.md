@@ -10,7 +10,7 @@
 | 科学证据链 | PASS | 正式入口、派生表、账本及检查点一致。正向门禁和指定负向检查均达到预期。 |
 | 论文交付准备 | CONDITIONAL PASS | 可引用冻结结果及有环境限定的 Windows 复验。保留 macOS 对照、原始 16 项清单缺证及已有科学证据边界。 |
 | 官方 04 | UNVERIFIED | DATA-M001 的 12 项平台清单由队长确认。 |
-| PR #1 复审建议 | APPROVE | 四项 P1 整改已由定向门禁验证，Windows 严格重放阻塞已关闭。由队友审核证据并作出正式 GitHub 审批，由队长决定合并和发布。 |
+| PR #1 复审建议 | APPROVE | Windows 严格重放阻塞已关闭，审批前诊断路径和英文声明回归通过。由队友审核证据并作出正式 GitHub 审批，由队长决定合并和发布。 |
 
 ## AC-01 至 AC-06
 
@@ -108,6 +108,19 @@ Windows 原始 [Markdown 报告](windows_prediction_replay/windows_replay_report
 此前 macOS arm64 兼容环境的最大绝对误差为 `1.4210854715202004e-14`，原始 main 和当时 PR 在同一环境均为 19 处严格非零差异。[macOS 工程对照](V2_2_PR1_FINAL_ENGINEERING_VERIFICATION_20261129.md)仍为该环境下的 FAIL。Windows PASS 的范围限于记录的运行环境，差异原因未确定。
 
 [资产审计原件](windows_prediction_replay/FROZEN_ASSET_SHA256_AUDIT.json)中的 26 项 SHA-256 在 Windows 运行前后完全一致。归档时逐项与固定 Git 提交及当前工作区对账，26/26 一致。四份证据原件和四个[复验工具](windows_prediction_replay/README.md)均与收到的 `V2_PR1_INDEPENDENT_REPLAY.zip` 成员逐字节一致。原 ZIP SHA-256 为 `67b663ba205dad4f6d07fb9beb0c53f852afee49e37d4a23d50abedbfe74cd2a`。工具说明和依赖锁已核对，本次归档未重复运行推理。
+
+## PR #1 审批前门禁修复
+
+审批前基线为 `0d7a55df0188e09817d0a5b3737e1b5c5a990fc2`。诊断中的仓库相对路径统一以 `.as_posix()` 输出，原有路径门禁条件和诊断类别保持原样。英文声明门禁识别执行频次和硬件任务名词，保留否定判断，并按分句区分已归档硬件任务与本地 SA 的归因。历史 Top-K 撤回状态和 Q3 补充证据等级保持原样。[实现及工程回归记录](V2_2_PR1_FINAL_ENGINEERING_VERIFICATION_20261129.md#审批前增量复查)
+
+| 验收范围 | 实际结果 |
+|---|---|
+| 原有 `tests/` 与 `v2_2/test_final_integration.py` 的 29 项 | 28 项直接运行通过。1 项含重新推理，本轮复核其七份预测的哈希断言和既有 Windows 6/6 严格重放证据。 |
+| 新增回归 | 3 项通过，覆盖 5 个英文负向表述、3 个正向表述、4 条原失败断言的两种路径格式。 |
+| 历史注入 | N01–N07（含 N05 三个变体）、LINK、HASH 共 11 个，加 N-EN-01–04，共 15 个负例均按预期退出 1。P01 与正向账本用例通过。 |
+| 正式门禁和资产 | 门禁退出 0，47/47 交付哈希通过。8 个 Windows 复验证据与工具文件逐字节一致，26/26 冻结资产 SHA-256 复核一致。 |
+
+本轮为工程回归及文件对账。训练、预测、矩阵构建、SA 和 SPQC 均未执行。
 
 ## 变更范围及资产保护
 

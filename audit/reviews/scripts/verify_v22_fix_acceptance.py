@@ -24,6 +24,9 @@ EXPERIMENTS = ROOT / "experiments/final_integration"
 INVALID = "INVALID_FOR_STRICT_NESTED_CLAIMS"
 GAP16_TASK = "apmcm_q3_gap16_b6"
 GAP16_CHECKPOINT_SHA = "706b2f9ba5c4d1af375ffbedff087cfbc0111e8d910ee1f103f616b06dd10a85"
+ARCHIVED_HARDWARE_TASKS = (
+    "apmcm_d_v2_q2_07", "apmcm_d_v2_q2_11", "apmcm_d_v2_q3_08", GAP16_TASK,
+)
 LOCAL_SA_EXPERIMENTS = {
     "blind12_independent_gap8": "Pool 12 mask-isolated, oracle-informed local SA only",
     "prelocked_l3_phys": "post-hoc fixed-threshold local SA only",
@@ -34,11 +37,21 @@ EN_EXECUTION = re.compile(
     r"\b(?:execut\w*|ran|run(?:s|ning)?|submit\w*|perform\w*|conduct\w*|demonstrat\w*|validat\w*|confirm\w*)\b",
     re.I,
 )
-EN_TASK = re.compile(r"^\s+(?:hardware\s+)?(?:jobs?|runs?|tasks?|submissions?|experiments?)\b", re.I)
+EN_TASK_NOUN = r"(?:jobs?|runs?|tasks?|submissions?|experiments?)"
+EN_TASK = re.compile(rf"^\s+(?:hardware\s+)?{EN_TASK_NOUN}\b", re.I)
+EN_LOCAL_SA_HARDWARE = re.compile(
+    rf"{EN_HARDWARE.pattern}(?:\s+hardware\b)?|\bhardware(?=\s+{EN_TASK_NOUN}\b)", re.I,
+)
+EN_ARCHIVED_TASK_SUBJECT = re.compile(
+    rf"^\s*(?:the\s+)?(?:archived\s+)?(?:task\s+)?(?:gap4|gap16|{'|'.join(ARCHIVED_HARDWARE_TASKS)})\b",
+    re.I,
+)
 EN_TASK_QUALIFIER = re.compile(r"\b(?:paid|independen\w*|two|multiple|separate|distinct|[2-9])\b", re.I)
 EN_CLASSIFIES_AS = re.compile(r"\b(?:is|was|were|are)\s+(?:(?:an?|two|paid|independent|real|actual)\s+)*$", re.I)
+EN_PLATFORM_VERB = r"(?:ran|run|executed|performed|conducted|submitted|tested|validated)"
+EN_RUN_FREQUENCY = r"(?:once|twice|repeatedly|[\w-]+\s+times)"
 EN_EXECUTED_ON = re.compile(
-    r"\b(?:ran|run|executed|performed|conducted|submitted|tested|validated)\s+"
+    rf"\b{EN_PLATFORM_VERB}\s+(?:{EN_RUN_FREQUENCY}\s+)?"
     r"(?:on|using|via|in|to|with)\s+(?:(?:an?|the|actual|real)\s+)*$", re.I,
 )
 EN_MULTIPLE_TASKS = re.compile(
@@ -46,8 +59,9 @@ EN_MULTIPLE_TASKS = re.compile(
     r"(?:(?:paid|independent|separate|distinct|real|actual)\s+)*$", re.I,
 )
 EN_DENIED_HARDWARE = re.compile(
-    r"\b(?:no|without|never|not)\s+(?:(?:any|an?|two|paid|independent|actual|real|executed|performed|"
-    r"conducted|run|ran|submitted|on|in|by|using)\s+)*$", re.I,
+    r"\b(?:no|without|never|not)\s+"
+    rf"(?:(?:any|an?|two|paid|independent|actual|real|{EN_PLATFORM_VERB}|{EN_RUN_FREQUENCY}|"
+    r"on|in|by|using|via|to|with)\s+)*$", re.I,
 )
 
 FORMAL_DOCS = [
@@ -87,10 +101,13 @@ def csv_rows(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(stream))
 
 
-def claims_english_hardware_execution(statement: str) -> bool:
+def claims_english_hardware_execution(statement: str, experiment: str) -> bool:
     """Attribute execution verbs and task counts to non-negated hardware mentions."""
     for clause in re.split(r"\b(?:but|whereas|while)\b", statement, flags=re.I):
-        for match in EN_HARDWARE.finditer(clause):
+        # Keep assertions about a named ledger task scoped to that clause.
+        if EN_ARCHIVED_TASK_SUBJECT.match(clause) and not re.search(rf"\b{experiment}\b", clause, re.I):
+            continue
+        for match in EN_LOCAL_SA_HARDWARE.finditer(clause):
             before, after = clause[:match.start()], clause[match.end():]
             if EN_DENIED_HARDWARE.search(before):
                 continue
@@ -104,7 +121,7 @@ def claims_english_hardware_execution(statement: str) -> bool:
 def assert_scientific_prose(path: Path) -> None:
     """Inspect individual statements and table cells, not document-wide labels."""
     for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-        where = f"{path.relative_to(ROOT)}:{number}"
+        where = f"{path.relative_to(ROOT).as_posix()}:{number}"
         plain = line.replace("**", "").replace("\x60", "")
         for statement in re.split(r"[。！？；;|]|\.(?=\s|$)", plain):
             if re.search(r"0\.9896|0\.7584|23\.4\s*%", statement):
@@ -122,7 +139,7 @@ def assert_scientific_prose(path: Path) -> None:
             for experiment, scope in LOCAL_SA_EXPERIMENTS.items():
                 if not re.search(rf"\b{experiment}\b", statement, re.I):
                     continue
-                assert not claims_english_hardware_execution(statement), (
+                assert not claims_english_hardware_execution(statement, experiment), (
                     f"{where}: {experiment}: unsupported hardware execution claim. "
                     f"Recorded scope is {scope}; no SPQC task receipts or independent hardware runs "
                     "for this experiment in the verified ledger."
@@ -152,7 +169,7 @@ def assert_portable_paths(path: Path, text: str) -> None:
     assert not re.search(
         r"file:/+|[A-Za-z]:[\\/]+Users[\\/]+|/(?:Users|home)/|\\?\.gemini[\\/]+antigravity|antigravity[^\n]*[\\/]scratch",
         text, re.I,
-    ), f"Personal absolute path or file URI: {path.relative_to(ROOT)}"
+    ), f"Personal absolute path or file URI: {path.relative_to(ROOT).as_posix()}"
 
 
 def assert_local_markdown_links(path: Path) -> None:
@@ -163,7 +180,9 @@ def assert_local_markdown_links(path: Path) -> None:
         if not target or re.match(r"^(?:https?|mailto):", target, re.I):
             continue
         resolved = (path.parent / unquote(target)).resolve()
-        assert resolved.is_relative_to(ROOT) and resolved.exists(), f"broken local link in {path}: {raw}"
+        assert resolved.is_relative_to(ROOT) and resolved.exists(), (
+            f"broken local link in {path.relative_to(ROOT).as_posix()}: {raw}"
+        )
 
 
 def verify_evidence_tables() -> None:
@@ -188,7 +207,7 @@ def verify_evidence_tables() -> None:
         supplement[1],
     ), "Q3 formal results supplement scope"
     for copy in (FINAL / "evaluation/v1_v2_v21_final_comparison.csv", EXPERIMENTS / "V1_V2_V21_FINAL_COMPARISON.csv"):
-        assert table.read_bytes() == copy.read_bytes(), f"final results mirror: {copy}"
+        assert table.read_bytes() == copy.read_bytes(), f"final results mirror: {copy.relative_to(ROOT).as_posix()}"
     rank = {row["encoding_name"]: row for row in csv_rows(FINAL / "quantum/q3_rank_fidelity_benchmark.csv")}
     assert rank["prelocked_L3_phys"]["rule_origin"].startswith("POSTHOC_FIXED_THRESHOLD_L3")
     assert rank["prelocked_L3_devq"]["rule_origin"].startswith("TRAIN_IN_SAMPLE_02_03_QUANTILE_L3")
@@ -197,9 +216,7 @@ def verify_evidence_tables() -> None:
 def verify_hardware_ledger() -> None:
     ledger = FINAL / "quantum/spqc_hardware_ledger.csv"
     rows = csv_rows(ledger)
-    assert [r["task_name"] for r in rows] == [
-        "apmcm_d_v2_q2_07", "apmcm_d_v2_q2_11", "apmcm_d_v2_q3_08", GAP16_TASK,
-    ], "hardware task set"
+    assert tuple(r["task_name"] for r in rows) == ARCHIVED_HARDWARE_TASKS, "hardware task set"
     assert set(LOCAL_SA_EXPERIMENTS).isdisjoint(r["task_name"].lower() for r in rows)
     checkpoints = {}
     for row in rows:
@@ -314,7 +331,7 @@ verify_evidence_tables()
 # Historical V2.1 documents are retained but must be explicitly archived.
 for path in (ROOT / "V2_1_GITHUB_RELEASE_ACCEPTANCE.md", ROOT / "V2_1_PAPER_HANDOFF.md"):
     opening = "\n".join(path.read_text(encoding="utf-8").splitlines()[:12])
-    assert "历史归档" in opening and "handoff/final/" in opening, path
+    assert "历史归档" in opening and "handoff/final/" in opening, path.relative_to(ROOT).as_posix()
     assert_local_markdown_links(path)
 
 # Bundle provenance must be complete and executable.

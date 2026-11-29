@@ -5,7 +5,7 @@
 | 验收项 | 结果 |
 |---|---|
 | A. 英文 SPQC 声明门禁 | PASS |
-| B. 自动化回归测试 | PASS（8/8） |
+| B. 自动化回归测试 | 原有英文用例 8/8，审批前新增回归 3/3，历史注入 15/15 按预期拦截。 |
 | C. 六张冻结预测表严格重放 | Windows 锁定环境 6/6 PASS，原重放阻塞已关闭。本文的 macOS 对照保留 2/6 PASS、4/6 FAIL。 |
 | D. 冻结资产完整性 | PASS |
 | E. PR 工程封版 | Windows 严格复验已满足原 REQUEST CHANGES 的重放要求。建议 APPROVE，待队友在 PR #1 正式审核。 |
@@ -32,6 +32,21 @@ Windows 结果来自独立证据包，固定于 `a08a295b9b969f60039b3869b0cf8fd
 | P-EN-04 | 原样正式交付 | 0 |
 
 旧门禁对 N-EN-01、02、03 均返回 0，成功复现原句和两个改写的漏检。N-EN-04 在新增 gap16 英文任务数量检查前也错误返回 0。最终 8 个用例全部通过。N-EN-01–03 由 `handoff/final/FINAL_ACCEPTANCE.md:9` 的 `unsupported hardware execution claim` 拦截，N-EN-04 由同文件同一注入位置的共享样本任务数断言拦截。正向正式门禁同时通过 47 项交付哈希。
+
+### 审批前增量复查
+
+在 `0d7a55df` 上复现 N-EN-01–04 的四个 Windows 路径断言失败。原因是诊断直接格式化本机路径。门禁改用 `relative_to(ROOT).as_posix()`，在 macOS 上通过 `PureWindowsPath` 与 `PurePosixPath` 分别验证四条断言。
+
+原英文规则要求执行动词紧跟介词，且通用 `hardware task` 缺少匹配。新增回归覆盖如下，均在隔离的临时 Git 副本中注入并恢复原始文档及哈希清单。[门禁脚本](scripts/verify_v22_fix_acceptance.py) · [回归测试](../../tests/test_v22_spqc_claims.py)
+
+| 用例 | 预期与实测 |
+|---|---|
+| `blind12_independent_gap8 was executed twice on SPQC-550.` | 旧门禁退出 0，修复后退出 1，报告 `unsupported hardware execution claim`。 |
+| `three times using SPQC hardware`、通用 `hardware task` 分类与归因，以及本地 SA 后追加真机执行声明 | 四个变体均退出 1。 |
+| 明确否定真机执行、本地 SA 无真机任务、同一句用不同分句陈述真实 gap16 任务 | 三个变体均退出 0，保留账本记录的真实硬件表述。 |
+| 历史注入和 P01 | 15 个历史负例各退出 1。P01 与正式门禁退出 0，47/47 交付哈希通过。 |
+
+macOS Python 3.12.14 上执行原套件中可直接运行的 28 项和新增 3 项，全部通过。包含模型推理的 `test_official_predictions_byte_identical_and_frozen_replay` 本轮按冻结要求保留已归档 Windows 运行结果，并通过门禁验证其非推理部分的七份预测哈希。[Windows 证据及资产对账](V2_2_PR1_FINAL_REMEDIATION_REPORT_20261129.md#windows-独立零误差复验)
 
 ## 2. 冻结预测重放
 

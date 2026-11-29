@@ -20,7 +20,7 @@
 | 10 | Q3阈值分级编码的证据定位 | 5 | [q3_rank_fidelity_benchmark.csv](handoff/final/quantum/q3_rank_fidelity_benchmark.csv) | PASS WITH LIMITATION：`prelocked_L3_phys`是事后固定阈值敏感性 |
 | 11 | Pool 12补充编码的独立性边界 | 5 | [q3_kaiwu_fair_budget_benchmark.csv](handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv) | PASS WITH LIMITATION：掩码隔离但`oracle-informed`，非独立盲发现 |
 | 12 | 本地SA、SDK预检与SPQC真机严格区分 | 5 | [spqc_hardware_ledger.csv](handoff/final/quantum/spqc_hardware_ledger.csv) | PASS；gap16的08/12为同一批10样本；前三项平台设备和 ID 缺证 |
-| 13 | 端到端交付、哈希及自包含验收 | 6 | [OUTPUT_HASHES.json](handoff/final/OUTPUT_HASHES.json) · [Windows 独立复验](audit/reviews/V2_2_PR1_FINAL_REMEDIATION_REPORT_20261129.md#windows-独立零误差复验) | PASS（参考环境）。47 项交付哈希和门禁通过，Windows 六表严格零误差，26 项运行前后 SHA-256 一致。macOS 对照保留。 |
+| 13 | 端到端交付、哈希及自包含验收 | 6 | [OUTPUT_HASHES.json](handoff/final/OUTPUT_HASHES.json) · [Windows 独立复验](audit/reviews/V2_2_PR1_FINAL_REMEDIATION_REPORT_20261129.md#windows-独立零误差复验) · [审批前回归](audit/reviews/V2_2_PR1_FINAL_ENGINEERING_VERIFICATION_20261129.md#审批前增量复查) | PASS（参考环境）。47 项交付哈希、路径及英文声明门禁通过。Windows 六表严格零误差，26 项运行前后 SHA-256 一致。macOS 对照保留。 |
 | 14 | V2.2阶段是否新增SPQC提交 | 7 | [spqc_hardware_proposal_v22.json](handoff/final/quantum/spqc_hardware_proposal_v22.json) | PASS：`spqc_submission_executed_in_v2_2=false` |
 | 15 | Git发布、唯一入口和远程状态 | 8 | [README.md](README.md)；PR #1 | PARTIAL：V2.2基线已在`main`，本轮收尾修复待PR审核合并 |
 | 16 | 最终冻结及不再开启新研究路线 | 9 | [FINAL_ACCEPTANCE.md](handoff/final/FINAL_ACCEPTANCE.md) | PASS（官方04平台格式仍由Task 08单独保持UNVERIFIED） |
