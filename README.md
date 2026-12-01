@@ -6,12 +6,14 @@
 
 | 成果 | 固定提交与入口 | SHA-256 |
 | --- | --- | --- |
-| 30 页最终论文 PDF | `526c1e4bbc0fd927791306ed09ba54cca3c6a5bc` · [论文 PDF](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf) | `687fef7062d239e3109e39f42089b5bbd5b875c6bff05b0e764b1434890b7429` |
+| 30 页最终论文 PDF | `526c1e4bbc0fd927791306ed09ba54cca3c6a5bc` · [下载论文 PDF](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf) | `687fef7062d239e3109e39f42089b5bbd5b875c6bff05b0e764b1434890b7429` |
 | 最终 LaTeX 与七幅图 | 同一论文发布提交 · [LaTeX 工程](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/02_LaTeX_Source) · [绘图源码与导出](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/02_LaTeX_Source/figures) | [完整清单](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/SHA256SUMS) |
-| 正式支撑 ZIP | `39bf947e058df55f2fba0c791b12904e5f3b821f` · [支撑材料 ZIP](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/39bf947e058df55f2fba0c791b12904e5f3b821f/submission/supporting_materials_30p/Dapmcm26312030fj.zip) · [支撑材料清单](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/39bf947e058df55f2fba0c791b12904e5f3b821f/submission/supporting_materials_30p/SUPPORTING_MATERIALS_MANIFEST.json) | `4f25693bd2af30b5f4032aba892fa845e89304697aaf9a24cdf8fc78bc06a2a3` |
+| 正式支撑 ZIP | `39bf947e058df55f2fba0c791b12904e5f3b821f` · [下载支撑材料 ZIP](https://raw.githubusercontent.com/w4487997-a11y/APMCM-2026-Problem-D-V2/39bf947e058df55f2fba0c791b12904e5f3b821f/submission/supporting_materials_30p/Dapmcm26312030fj.zip) · [支撑材料清单](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/39bf947e058df55f2fba0c791b12904e5f3b821f/submission/supporting_materials_30p/SUPPORTING_MATERIALS_MANIFEST.json) | `4f25693bd2af30b5f4032aba892fa845e89304697aaf9a24cdf8fc78bc06a2a3` |
 | 04 正式预测 | 科学基线 · [预测 CSV](handoff/final/predictions/q1_holdout_predictions.csv) | `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b` |
 
 支撑 ZIP 包含 308 项。论文附录列出 71 个程序，ZIP 为每个程序提供两条字节一致的路径。正式 04 预测为 3,703 条、10 列，ZIP 内副本与科学基线一致。七幅图为 F01、F02、F03、F04、F05、F08、F09，每幅提供 PDF、PNG 和 SVG。较早发布记录中的 PDF 和 ZIP 配对见[历史索引](archive/README.md)。
+
+[发布状态与制品配对](archive/RELEASES.md)说明科学基线、论文发布分支、支撑材料发布分支和归档导航的分工，并区分历史配对记录。
 
 ## 正式科学交付
 
