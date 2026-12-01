@@ -1,43 +1,39 @@
-# 2026 APMCM Problem D — V2.2 正式交付
+# APMCM 2026 D 题 · V2.2 科研成果
 
-> **唯一正式版本与交付声明**：
-> - 固定标签 `v2.2.0` 指向原始发布基线 `803a832`。`codex/v22-audit-and-fixes` 承载 PR #1 待审修订。未来修订发布的提交和标签由队长确认。
-> - **`handoff/final/` 为唯一正式交付入口**：所有论文撰写、评审核验、预测结果、数学公式、不确定性量化、量子真机证据及元素溯源请一律以 [handoff/final/](handoff/final/) 为准。
-> - **历史归档声明**：`v2.0.0`（`handoff/v2/`，`6e05421`）、`v2.1.0`（`feat/v2.1-targeted-optimization`，`4ca52a8`）以及 V1.2（`handoff/v1_2/`）仅完整保留作历史归档、对照实验与版本追溯记录，不再作为并列正式交付版本。原 V1 仓库保持严格只读。
+本项目使用材料组分与元素描述符预测钙钛矿的综合违约度，再用预测结果选取候选，构建 QUBO 并验证求解。V2.2 正式科学交付固定于 `55017b64119a330fd423ccdc83e7dfbf1ba63ef5`。V1 是独立的历史研究与写作资源仓库。[V1 归档](https://github.com/w4487997-a11y/APMCM-2026-Problem-D)
 
----
+## 论文与支撑材料
 
-## 一、唯一正式交付总入口 (`handoff/final/`)
+| 成果 | 固定提交与入口 | SHA-256 |
+| --- | --- | --- |
+| 30 页最终论文 PDF | `526c1e4bbc0fd927791306ed09ba54cca3c6a5bc` · [论文 PDF](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/01_Final_PDF/Dapmcm26312030.pdf) | `687fef7062d239e3109e39f42089b5bbd5b875c6bff05b0e764b1434890b7429` |
+| 最终 LaTeX 与七幅图 | 同一论文发布提交 · [LaTeX 工程](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/02_LaTeX_Source) · [绘图源码与导出](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/tree/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/02_LaTeX_Source/figures) | [完整清单](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/SHA256SUMS) |
+| 正式支撑 ZIP | `39bf947e058df55f2fba0c791b12904e5f3b821f` · [支撑材料 ZIP](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/39bf947e058df55f2fba0c791b12904e5f3b821f/submission/supporting_materials_30p/Dapmcm26312030fj.zip) · [支撑材料清单](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/39bf947e058df55f2fba0c791b12904e5f3b821f/submission/supporting_materials_30p/SUPPORTING_MATERIALS_MANIFEST.json) | `4f25693bd2af30b5f4032aba892fa845e89304697aaf9a24cdf8fc78bc06a2a3` |
+| 04 正式预测 | 科学基线 · [预测 CSV](handoff/final/predictions/q1_holdout_predictions.csv) | `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b` |
 
-| 模块 / 用途 | 唯一正式入口路径 | 说明 |
-| :--- | :--- | :--- |
-| **正式交付总览与验收** | [handoff/final/README.md](handoff/final/README.md) · [FINAL_ACCEPTANCE.md](handoff/final/FINAL_ACCEPTANCE.md) · [V2_2_FINAL_INTEGRATION_ACCEPTANCE.md](V2_2_FINAL_INTEGRATION_ACCEPTANCE.md) | `47` 项 SHA-256 清单与全流程验收说明 |
-| **论文撰写统一交接包** | [handoff/final/paper/FINAL_PAPER_HANDOFF.md](handoff/final/paper/FINAL_PAPER_HANDOFF.md) · [FINAL_RESULTS_TABLE.csv](handoff/final/paper/FINAL_RESULTS_TABLE.csv) | 叙事骨架、总表与直接可引用结论 |
-| **数学公式、边界与局限** | [MATHEMATICAL_FORMULAS.md](handoff/final/paper/MATHEMATICAL_FORMULAS.md) · [SCIENTIFIC_CLAIMS_REGISTER.md](handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md) · [LIMITATIONS.md](handoff/final/paper/LIMITATIONS.md) · [PAPER_EVIDENCE_INDEX.md](handoff/final/paper/PAPER_EVIDENCE_INDEX.md) | 精确违约度公式 `H(d)=[max(0,d)/0.5]^2`、`7.84`、合规红线与局限性 |
-| **唯一正式主模型与权重** | [FINAL_MODEL_SPECIFICATION.md](handoff/final/FINAL_MODEL_SPECIFICATION.md) · [FINAL_MANIFEST.json](handoff/final/FINAL_MANIFEST.json) · [OUTPUT_HASHES.json](handoff/final/OUTPUT_HASHES.json) | `PlanC_C5__bag5` (74 维 5 种子 `mf=0.85`: [Q1](handoff/v2/models/q1_v2_final.joblib) / [Q2-Q3](handoff/v2/models/q23_v2_final.joblib)) + 零外数备选 [B2](handoff/v2/models/q1_v2_backup_b2.joblib) |
-| **官方 10 列候选预测** | [handoff/final/predictions/](handoff/final/predictions/) (`04`、`07`、`11`、`08`、`12` 与总表) | 7 份冻结文件与 `handoff/v2/` 逐字节一致。运行环境的严格重放结果单列于整改报告 |
-| **Top-1历史诊断与真值边界** | [nested_02_top1_cv_summary.csv](handoff/final/evaluation/nested_02_top1_cv_summary.csv) · [nested_top1_and_head_diagnostics.json](handoff/final/evaluation/nested_top1_and_head_diagnostics.json) · [shortlist_03_and_pools_check.json](handoff/final/evaluation/shortlist_03_and_pools_check.json) · [pool_truth_boundary.csv](handoff/final/evaluation/pool_truth_boundary.csv) | 原“严格嵌套Top-1改善”因外折信息泄漏已撤回；原数值标记 `INVALID_FOR_STRICT_NESTED_CLAIMS`，正式主排序仍为`V_hat` |
-| **OOF 诊断与独立 Split Conformal** | [conformal_02_validation.json](handoff/final/uncertainty/conformal_02_validation.json) · [independent_conformal_audit.json](handoff/final/uncertainty/independent_conformal_audit.json) · [handoff/final/uncertainty/](handoff/final/uncertainty/) | 区分 `02` 经验 OOF 诊断（`89.99%`）与独立 `fit->cal->eval`（`90.13%` / `89.75%`），全 5 池共识 `13153 LaTiO2N` 第 1 |
-| **Q2/Q3 量子实证、保序与账本** | [spqc_hardware_ledger.csv](handoff/final/quantum/spqc_hardware_ledger.csv) · [timing_and_cost_breakdown.csv](handoff/final/quantum/timing_and_cost_breakdown.csv) · [q3_rank_fidelity_benchmark.csv](handoff/final/quantum/q3_rank_fidelity_benchmark.csv) · [q3_kaiwu_fair_budget_benchmark.csv](handoff/final/quantum/q3_kaiwu_fair_budget_benchmark.csv) | 4项SPQC真机任务；`prelocked_L3_phys`为Pool-08观察后的阈值敏感性，`prelocked_L3_devq`使用02+03训练内预测分位数，`blind12_independent_gap8`为掩码隔离且oracle-informed。三者均仅属本地 SA |
-| **闭合元素表与溯源文档** | [handoff/final/provenance/](handoff/final/provenance/) | 仓内自包含 56 元素物性表、`element_provenance.json`、来源约定与 P08 核验 |
-| **复现指南与版本变更** | [REPRODUCIBILITY.md](handoff/final/reproducibility/REPRODUCIBILITY.md) · [PROJECT_STATUS.md](PROJECT_STATUS.md) · [CHANGELOG.md](CHANGELOG.md) | 端到端脚本与版本演进记录 |
+支撑 ZIP 包含 308 项。论文附录列出 71 个程序，ZIP 为每个程序提供两条字节一致的路径。正式 04 预测为 3,703 条、10 列，ZIP 内副本与科学基线一致。七幅图为 F01、F02、F03、F04、F05、F08、F09，每幅提供 PDF、PNG 和 SVG。较早发布记录中的 PDF 和 ZIP 配对见[历史索引](archive/README.md)。
 
----
+## 正式科学交付
 
-## 二、冻结交付只读验收
+| 资产 | 入口 |
+| --- | --- |
+| 总览、交付清单与验收 | [handoff/final/](handoff/final/) · [正式 Manifest](handoff/final/FINAL_MANIFEST.json) · [47 项 SHA-256](handoff/final/OUTPUT_HASHES.json) · [最终验收](handoff/final/FINAL_ACCEPTANCE.md) |
+| 代理模型和权重 | [模型规格](handoff/final/FINAL_MODEL_SPECIFICATION.md) · [冻结权重目录](handoff/v2/models/) · [权重与交付文件哈希](handoff/v2/output_hashes.json) |
+| 候选预测与数据边界 | [冻结预测](handoff/final/predictions/) · [数据契约](DATA_CONTRACT.md) · [标签及池边界](handoff/final/evaluation/pool_truth_boundary.csv) |
+| QUBO 与硬件证据 | [Q2 实验与矩阵](experiments/q2/) · [Q3 实验与矩阵](experiments/q3/) · [SPQC 账本与检查点索引](handoff/final/quantum/spqc_hardware_ledger.csv) · [时间和成本口径](handoff/final/quantum/timing_and_cost_breakdown.csv) |
+| 方法、结论与局限 | [正式结果总表](handoff/final/paper/FINAL_RESULTS_TABLE.csv) · [数学公式](handoff/final/paper/MATHEMATICAL_FORMULAS.md) · [科学主张登记](handoff/final/paper/SCIENTIFIC_CLAIMS_REGISTER.md) · [局限性](handoff/final/paper/LIMITATIONS.md) · [元素来源](handoff/final/provenance/) |
+
+Q1 正式模型为 `PlanC_C5__bag5`，02 集三次分组交叉验证的 MAE 为 2.1980，低违约度区间 MAE 为 3.7009。LaTiO₂N（编号 13153）在五个池的代理预测排序中居首，其真值仍缺验证。02 的 OOF 覆盖率 89.99% 属经验诊断；独立 Split Conformal 在 02 和 02+03 的相应边际覆盖率为 90.13% 和 89.75%。[正式结果与评价边界](handoff/final/paper/FINAL_RESULTS_TABLE.csv)
+
+SPQC 账本有四项任务。Q2 的 07、11 池各有 1/10 样本命中；Q3 的早期基线为 0/10 合法。Q3 gap16 的 08、12 池用同一批 10 条样本，分别有 7 条和 4 条合法结果，命中均来自同一个 `sample_index=0`。前三项设备与平台任务 ID 未暴露，gap16 单任务扣费缺独立核验。本地模拟退火证据和上机证据分别登记。[硬件账本](handoff/final/quantum/spqc_hardware_ledger.csv) · [局限性](handoff/final/paper/LIMITATIONS.md)
+
+## 查看与复现
+
+在待核的科学提交根目录执行以下命令。第二条需要锁定的兼容分析环境。硬件历史回执的阅读和哈希校验不需平台账户，复跑硬件另需授权。论文构建与重绘说明见固定发布目录。[科学复现与环境](handoff/final/reproducibility/REPRODUCIBILITY.md) · [论文编译与复绘](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/blob/526c1e4bbc0fd927791306ed09ba54cca3c6a5bc/paper_v2/release/final-candidate/README.md)
 
 ```bash
-python -B audit/reviews/scripts/verify_v22_fix_acceptance.py
-python -B -m v2_2.final_acceptance
+python3 -B audit/reviews/scripts/verify_v22_fix_acceptance.py
+python3 -B -m v2_2.final_acceptance
 ```
 
-依赖、派生交付重建和历史研究用途见 [复现说明](handoff/final/reproducibility/REPRODUCIBILITY.md)。
-
----
-
-## 三、历史归档与溯源说明（非并列正式交付）
-
-- **V2.0 历史快照（`v2.0.0`, `6e05421`）**：完整保留于 [handoff/v2/](handoff/v2/)、`experiments/q2/`、`experiments/q3/` 与 `v2_source.bundle`。
-- **Q1 V2历史副本**：[handoff/q1_v2/](handoff/q1_v2/)仅用于保留Q1阶段交付历史，不是并列正式入口。其中`q1_holdout_predictions.csv`与`handoff/v2/`、`handoff/final/predictions/`副本逐字节相同（SHA-256 `bf005d9475c15c5be169ee36784ba9a168f821bdf5f5d46af62cad06780e7a3b`），B2备份预测亦相同（SHA-256 `df75b543dd9b7008ea7d301cc8407e891d1ef51d8244b37304c55ef17181ed75`）；论文与竞赛交付只使用`handoff/final/`。
-- **V2.1 研究归档（`v2.1.0`, `4ca52a8`）**：保留于 `v2_1/` 与 [experiments/v2_1/](experiments/v2_1/)，对应探索成果已完成评估，正式采纳部分已整合进 V2.2，淘汰及未上真机部分已在 [FINAL_MODULE_INTEGRATION_MATRIX.csv](handoff/final/evaluation/final_module_integration_matrix.csv) 与 [LIMITATIONS.md](handoff/final/paper/LIMITATIONS.md) 中严格降格标注。
-- **V1.2 历史归档**：保留于 [handoff/v1/](handoff/v1/)、[handoff/v1_2/](handoff/v1_2/) 与 [handoff/manifest.json](handoff/manifest.json) 供历史对照。
+Q1 阶段预测另有[历史副本](handoff/q1_v2/)。正式使用与引用以 `handoff/final/predictions/` 为准。P0–P7 阶段记录、早期版本、AI 使用与人工复核及撤回结论见[历史归档索引](archive/README.md)。正式审计历史保存在 [PR #1](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/pull/1) 和 [PR #3](https://github.com/w4487997-a11y/APMCM-2026-Problem-D-V2/pull/3)。
